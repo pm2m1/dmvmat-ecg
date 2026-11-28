@@ -1,0 +1,21 @@
+% Aggregate-only; requires booktabs and graphicx. Fractional counts are means over fits.
+\begin{table}[htbp]
+\centering
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllll}
+\toprule
+contrast & dataset & metric & budget & difference & CI95 & CI99\_375 & valid & verdict & exposure \\
+\midrule
+P1 & PTB-XL & AUROC & N/A & 0.003811 & [0.0012795450712769138, 0.006464389635696976] & [0.0002833615145633871, 0.007441964150638555] & 10000 & Positive difference supported within the eight-primary family. & previously exposed test cohort \\
+P2 & PTB-XL & AUROC & N/A & 0.015560 & [0.011257919491040887, 0.019866861013433896] & [0.009470942073283188, 0.021585256383141457] & 10000 & Positive difference supported within the eight-primary family. & previously exposed test cohort \\
+P3 & CPSC & AP & 128 & 0.031993 & [0.024596291622165034, 0.03911574042290008] & [0.02172447439620547, 0.0418319552785151] & 10000 & Positive difference supported within the eight-primary family. & previously exposed test cohort \\
+P4 & CPSC & AP & 128 & 0.112415 & [0.09846546831638416, 0.12604529596521954] & [0.0923258173363878, 0.1315082646286567] & 10000 & Positive difference supported within the eight-primary family. & previously exposed test cohort \\
+P5 & Georgia & AP & 128 & 0.013066 & [0.0066304120130722234, 0.019829693976279393] & [0.003910731807966179, 0.022276983867986856] & 10000 & Positive difference supported within the eight-primary family. & previously exposed test cohort \\
+P6 & Georgia & AP & 128 & 0.033846 & [0.018946898791953038, 0.04926029132208015] & [0.012723615926405729, 0.05508011658650906] & 10000 & Positive difference supported within the eight-primary family. & previously exposed test cohort \\
+P7 & Chapman-Ningbo & AP & 128 & 0.002012 & [-0.0028307079348300805, 0.0069037804818241864] & [-0.004678590093689495, 0.008691254313968735] & 10000 & No superiority established; interval includes zero. & unexposed external test (N = 18,025) \\
+P8 & Chapman-Ningbo & AP & 128 & 0.078296 & [0.06947745761034045, 0.08683899948540245] & [0.06639116319936922, 0.0901262422847689] & 10000 & Positive difference supported within the eight-primary family. & unexposed external test (N = 18,025) \\
+\bottomrule
+\end{tabular}}
+\caption{Exactly eight primary contrasts; paired95\% and Bonferroni99.375\% intervals.}
+\end{table}

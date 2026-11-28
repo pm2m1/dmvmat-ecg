@@ -1,0 +1,649 @@
+dataset,exposure,model,budget,seed,draw,label,threshold,N,TP,TN,FP,FN
+CPSC,previously exposed test cohort,Base,128,15101,16101,CD,0.5,3860,646,2632,200,382
+CPSC,previously exposed test cohort,Base,128,15101,16101,STTC,0.5,3860,365,2408,510,577
+CPSC,previously exposed test cohort,Base,128,15101,16102,CD,0.5,3860,740,2492,340,288
+CPSC,previously exposed test cohort,Base,128,15101,16102,STTC,0.5,3860,193,2636,282,749
+CPSC,previously exposed test cohort,Base,128,15101,16103,CD,0.5,3860,680,2594,238,348
+CPSC,previously exposed test cohort,Base,128,15101,16103,STTC,0.5,3860,351,2348,570,591
+CPSC,previously exposed test cohort,Base,128,15102,16101,CD,0.5,3860,632,2617,215,396
+CPSC,previously exposed test cohort,Base,128,15102,16101,STTC,0.5,3860,378,2402,516,564
+CPSC,previously exposed test cohort,Base,128,15102,16102,CD,0.5,3860,755,2448,384,273
+CPSC,previously exposed test cohort,Base,128,15102,16102,STTC,0.5,3860,165,2677,241,777
+CPSC,previously exposed test cohort,Base,128,15102,16103,CD,0.5,3860,662,2596,236,366
+CPSC,previously exposed test cohort,Base,128,15102,16103,STTC,0.5,3860,293,2469,449,649
+CPSC,previously exposed test cohort,Base,128,15103,16101,CD,0.5,3860,644,2652,180,384
+CPSC,previously exposed test cohort,Base,128,15103,16101,STTC,0.5,3860,367,2410,508,575
+CPSC,previously exposed test cohort,Base,128,15103,16102,CD,0.5,3860,743,2447,385,285
+CPSC,previously exposed test cohort,Base,128,15103,16102,STTC,0.5,3860,139,2724,194,803
+CPSC,previously exposed test cohort,Base,128,15103,16103,CD,0.5,3860,644,2635,197,384
+CPSC,previously exposed test cohort,Base,128,15103,16103,STTC,0.5,3860,318,2443,475,624
+CPSC,previously exposed test cohort,Flat CNN,128,15101,16101,CD,0.5,3860,634,2732,100,394
+CPSC,previously exposed test cohort,Flat CNN,128,15101,16101,STTC,0.5,3860,487,2544,374,455
+CPSC,previously exposed test cohort,Flat CNN,128,15101,16102,CD,0.5,3860,834,2530,302,194
+CPSC,previously exposed test cohort,Flat CNN,128,15101,16102,STTC,0.5,3860,281,2711,207,661
+CPSC,previously exposed test cohort,Flat CNN,128,15101,16103,CD,0.5,3860,686,2684,148,342
+CPSC,previously exposed test cohort,Flat CNN,128,15101,16103,STTC,0.5,3860,379,2534,384,563
+CPSC,previously exposed test cohort,Flat CNN,128,15102,16101,CD,0.5,3860,735,2617,215,293
+CPSC,previously exposed test cohort,Flat CNN,128,15102,16101,STTC,0.5,3860,453,2476,442,489
+CPSC,previously exposed test cohort,Flat CNN,128,15102,16102,CD,0.5,3860,831,2426,406,197
+CPSC,previously exposed test cohort,Flat CNN,128,15102,16102,STTC,0.5,3860,305,2632,286,637
+CPSC,previously exposed test cohort,Flat CNN,128,15102,16103,CD,0.5,3860,757,2581,251,271
+CPSC,previously exposed test cohort,Flat CNN,128,15102,16103,STTC,0.5,3860,443,2384,534,499
+CPSC,previously exposed test cohort,Flat CNN,128,15103,16101,CD,0.5,3860,697,2682,150,331
+CPSC,previously exposed test cohort,Flat CNN,128,15103,16101,STTC,0.5,3860,447,2502,416,495
+CPSC,previously exposed test cohort,Flat CNN,128,15103,16102,CD,0.5,3860,833,2509,323,195
+CPSC,previously exposed test cohort,Flat CNN,128,15103,16102,STTC,0.5,3860,298,2666,252,644
+CPSC,previously exposed test cohort,Flat CNN,128,15103,16103,CD,0.5,3860,704,2650,182,324
+CPSC,previously exposed test cohort,Flat CNN,128,15103,16103,STTC,0.5,3860,358,2495,423,584
+CPSC,previously exposed test cohort,Five-view,128,15101,16101,CD,0.5,3860,665,2672,160,363
+CPSC,previously exposed test cohort,Five-view,128,15101,16101,STTC,0.5,3860,526,2402,516,416
+CPSC,previously exposed test cohort,Five-view,128,15101,16102,CD,0.5,3860,847,2518,314,181
+CPSC,previously exposed test cohort,Five-view,128,15101,16102,STTC,0.5,3860,294,2711,207,648
+CPSC,previously exposed test cohort,Five-view,128,15101,16103,CD,0.5,3860,735,2604,228,293
+CPSC,previously exposed test cohort,Five-view,128,15101,16103,STTC,0.5,3860,494,2422,496,448
+CPSC,previously exposed test cohort,Five-view,128,15102,16101,CD,0.5,3860,692,2685,147,336
+CPSC,previously exposed test cohort,Five-view,128,15102,16101,STTC,0.5,3860,515,2471,447,427
+CPSC,previously exposed test cohort,Five-view,128,15102,16102,CD,0.5,3860,826,2530,302,202
+CPSC,previously exposed test cohort,Five-view,128,15102,16102,STTC,0.5,3860,270,2732,186,672
+CPSC,previously exposed test cohort,Five-view,128,15102,16103,CD,0.5,3860,707,2649,183,321
+CPSC,previously exposed test cohort,Five-view,128,15102,16103,STTC,0.5,3860,530,2402,516,412
+CPSC,previously exposed test cohort,Five-view,128,15103,16101,CD,0.5,3860,685,2644,188,343
+CPSC,previously exposed test cohort,Five-view,128,15103,16101,STTC,0.5,3860,478,2392,526,464
+CPSC,previously exposed test cohort,Five-view,128,15103,16102,CD,0.5,3860,808,2530,302,220
+CPSC,previously exposed test cohort,Five-view,128,15103,16102,STTC,0.5,3860,135,2774,144,807
+CPSC,previously exposed test cohort,Five-view,128,15103,16103,CD,0.5,3860,736,2587,245,292
+CPSC,previously exposed test cohort,Five-view,128,15103,16103,STTC,0.5,3860,371,2503,415,571
+CPSC,previously exposed test cohort,Transfer Proposed,128,15101,16101,CD,0.5,3860,653,2692,140,375
+CPSC,previously exposed test cohort,Transfer Proposed,128,15101,16101,STTC,0.5,3860,462,2519,399,480
+CPSC,previously exposed test cohort,Transfer Proposed,128,15101,16102,CD,0.5,3860,854,2507,325,174
+CPSC,previously exposed test cohort,Transfer Proposed,128,15101,16102,STTC,0.5,3860,274,2748,170,668
+CPSC,previously exposed test cohort,Transfer Proposed,128,15101,16103,CD,0.5,3860,666,2648,184,362
+CPSC,previously exposed test cohort,Transfer Proposed,128,15101,16103,STTC,0.5,3860,459,2405,513,483
+CPSC,previously exposed test cohort,Transfer Proposed,128,15102,16101,CD,0.5,3860,693,2670,162,335
+CPSC,previously exposed test cohort,Transfer Proposed,128,15102,16101,STTC,0.5,3860,415,2632,286,527
+CPSC,previously exposed test cohort,Transfer Proposed,128,15102,16102,CD,0.5,3860,835,2515,317,193
+CPSC,previously exposed test cohort,Transfer Proposed,128,15102,16102,STTC,0.5,3860,190,2800,118,752
+CPSC,previously exposed test cohort,Transfer Proposed,128,15102,16103,CD,0.5,3860,772,2602,230,256
+CPSC,previously exposed test cohort,Transfer Proposed,128,15102,16103,STTC,0.5,3860,588,2307,611,354
+CPSC,previously exposed test cohort,Transfer Proposed,128,15103,16101,CD,0.5,3860,670,2650,182,358
+CPSC,previously exposed test cohort,Transfer Proposed,128,15103,16101,STTC,0.5,3860,511,2598,320,431
+CPSC,previously exposed test cohort,Transfer Proposed,128,15103,16102,CD,0.5,3860,842,2522,310,186
+CPSC,previously exposed test cohort,Transfer Proposed,128,15103,16102,STTC,0.5,3860,266,2777,141,676
+CPSC,previously exposed test cohort,Transfer Proposed,128,15103,16103,CD,0.5,3860,739,2600,232,289
+CPSC,previously exposed test cohort,Transfer Proposed,128,15103,16103,STTC,0.5,3860,452,2574,344,490
+CPSC,previously exposed test cohort,Base,64,15101,16101,CD,0.5,3860,643,2635,197,385
+CPSC,previously exposed test cohort,Base,64,15101,16101,STTC,0.5,3860,459,2268,650,483
+CPSC,previously exposed test cohort,Base,64,15101,16102,CD,0.5,3860,728,2497,335,300
+CPSC,previously exposed test cohort,Base,64,15101,16102,STTC,0.5,3860,318,2485,433,624
+CPSC,previously exposed test cohort,Base,64,15101,16103,CD,0.5,3860,625,2654,178,403
+CPSC,previously exposed test cohort,Base,64,15101,16103,STTC,0.5,3860,318,2399,519,624
+CPSC,previously exposed test cohort,Base,64,15102,16101,CD,0.5,3860,633,2633,199,395
+CPSC,previously exposed test cohort,Base,64,15102,16101,STTC,0.5,3860,468,2279,639,474
+CPSC,previously exposed test cohort,Base,64,15102,16102,CD,0.5,3860,724,2480,352,304
+CPSC,previously exposed test cohort,Base,64,15102,16102,STTC,0.5,3860,344,2467,451,598
+CPSC,previously exposed test cohort,Base,64,15102,16103,CD,0.5,3860,582,2682,150,446
+CPSC,previously exposed test cohort,Base,64,15102,16103,STTC,0.5,3860,287,2459,459,655
+CPSC,previously exposed test cohort,Base,64,15103,16101,CD,0.5,3860,627,2668,164,401
+CPSC,previously exposed test cohort,Base,64,15103,16101,STTC,0.5,3860,448,2313,605,494
+CPSC,previously exposed test cohort,Base,64,15103,16102,CD,0.5,3860,741,2433,399,287
+CPSC,previously exposed test cohort,Base,64,15103,16102,STTC,0.5,3860,282,2539,379,660
+CPSC,previously exposed test cohort,Base,64,15103,16103,CD,0.5,3860,625,2667,165,403
+CPSC,previously exposed test cohort,Base,64,15103,16103,STTC,0.5,3860,252,2517,401,690
+CPSC,previously exposed test cohort,Flat CNN,64,15101,16101,CD,0.5,3860,674,2621,211,354
+CPSC,previously exposed test cohort,Flat CNN,64,15101,16101,STTC,0.5,3860,541,2345,573,401
+CPSC,previously exposed test cohort,Flat CNN,64,15101,16102,CD,0.5,3860,851,2251,581,177
+CPSC,previously exposed test cohort,Flat CNN,64,15101,16102,STTC,0.5,3860,401,2544,374,541
+CPSC,previously exposed test cohort,Flat CNN,64,15101,16103,CD,0.5,3860,717,2626,206,311
+CPSC,previously exposed test cohort,Flat CNN,64,15101,16103,STTC,0.5,3860,253,2642,276,689
+CPSC,previously exposed test cohort,Flat CNN,64,15102,16101,CD,0.5,3860,710,2573,259,318
+CPSC,previously exposed test cohort,Flat CNN,64,15102,16101,STTC,0.5,3860,568,2177,741,374
+CPSC,previously exposed test cohort,Flat CNN,64,15102,16102,CD,0.5,3860,831,2350,482,197
+CPSC,previously exposed test cohort,Flat CNN,64,15102,16102,STTC,0.5,3860,377,2506,412,565
+CPSC,previously exposed test cohort,Flat CNN,64,15102,16103,CD,0.5,3860,773,2519,313,255
+CPSC,previously exposed test cohort,Flat CNN,64,15102,16103,STTC,0.5,3860,306,2532,386,636
+CPSC,previously exposed test cohort,Flat CNN,64,15103,16101,CD,0.5,3860,716,2568,264,312
+CPSC,previously exposed test cohort,Flat CNN,64,15103,16101,STTC,0.5,3860,575,2261,657,367
+CPSC,previously exposed test cohort,Flat CNN,64,15103,16102,CD,0.5,3860,851,2368,464,177
+CPSC,previously exposed test cohort,Flat CNN,64,15103,16102,STTC,0.5,3860,411,2508,410,531
+CPSC,previously exposed test cohort,Flat CNN,64,15103,16103,CD,0.5,3860,787,2550,282,241
+CPSC,previously exposed test cohort,Flat CNN,64,15103,16103,STTC,0.5,3860,216,2670,248,726
+CPSC,previously exposed test cohort,Five-view,64,15101,16101,CD,0.5,3860,669,2628,204,359
+CPSC,previously exposed test cohort,Five-view,64,15101,16101,STTC,0.5,3860,584,2174,744,358
+CPSC,previously exposed test cohort,Five-view,64,15101,16102,CD,0.5,3860,846,2460,372,182
+CPSC,previously exposed test cohort,Five-view,64,15101,16102,STTC,0.5,3860,499,2467,451,443
+CPSC,previously exposed test cohort,Five-view,64,15101,16103,CD,0.5,3860,743,2600,232,285
+CPSC,previously exposed test cohort,Five-view,64,15101,16103,STTC,0.5,3860,385,2500,418,557
+CPSC,previously exposed test cohort,Five-view,64,15102,16101,CD,0.5,3860,659,2683,149,369
+CPSC,previously exposed test cohort,Five-view,64,15102,16101,STTC,0.5,3860,621,2178,740,321
+CPSC,previously exposed test cohort,Five-view,64,15102,16102,CD,0.5,3860,809,2480,352,219
+CPSC,previously exposed test cohort,Five-view,64,15102,16102,STTC,0.5,3860,406,2498,420,536
+CPSC,previously exposed test cohort,Five-view,64,15102,16103,CD,0.5,3860,691,2621,211,337
+CPSC,previously exposed test cohort,Five-view,64,15102,16103,STTC,0.5,3860,382,2529,389,560
+CPSC,previously exposed test cohort,Five-view,64,15103,16101,CD,0.5,3860,676,2612,220,352
+CPSC,previously exposed test cohort,Five-view,64,15103,16101,STTC,0.5,3860,568,2215,703,374
+CPSC,previously exposed test cohort,Five-view,64,15103,16102,CD,0.5,3860,797,2453,379,231
+CPSC,previously exposed test cohort,Five-view,64,15103,16102,STTC,0.5,3860,282,2603,315,660
+CPSC,previously exposed test cohort,Five-view,64,15103,16103,CD,0.5,3860,752,2549,283,276
+CPSC,previously exposed test cohort,Five-view,64,15103,16103,STTC,0.5,3860,295,2521,397,647
+CPSC,previously exposed test cohort,Transfer Proposed,64,15101,16101,CD,0.5,3860,679,2619,213,349
+CPSC,previously exposed test cohort,Transfer Proposed,64,15101,16101,STTC,0.5,3860,578,2216,702,364
+CPSC,previously exposed test cohort,Transfer Proposed,64,15101,16102,CD,0.5,3860,856,2432,400,172
+CPSC,previously exposed test cohort,Transfer Proposed,64,15101,16102,STTC,0.5,3860,391,2583,335,551
+CPSC,previously exposed test cohort,Transfer Proposed,64,15101,16103,CD,0.5,3860,676,2688,144,352
+CPSC,previously exposed test cohort,Transfer Proposed,64,15101,16103,STTC,0.5,3860,399,2465,453,543
+CPSC,previously exposed test cohort,Transfer Proposed,64,15102,16101,CD,0.5,3860,677,2652,180,351
+CPSC,previously exposed test cohort,Transfer Proposed,64,15102,16101,STTC,0.5,3860,574,2319,599,368
+CPSC,previously exposed test cohort,Transfer Proposed,64,15102,16102,CD,0.5,3860,823,2495,337,205
+CPSC,previously exposed test cohort,Transfer Proposed,64,15102,16102,STTC,0.5,3860,381,2534,384,561
+CPSC,previously exposed test cohort,Transfer Proposed,64,15102,16103,CD,0.5,3860,685,2669,163,343
+CPSC,previously exposed test cohort,Transfer Proposed,64,15102,16103,STTC,0.5,3860,378,2544,374,564
+CPSC,previously exposed test cohort,Transfer Proposed,64,15103,16101,CD,0.5,3860,676,2609,223,352
+CPSC,previously exposed test cohort,Transfer Proposed,64,15103,16101,STTC,0.5,3860,654,2341,577,288
+CPSC,previously exposed test cohort,Transfer Proposed,64,15103,16102,CD,0.5,3860,856,2385,447,172
+CPSC,previously exposed test cohort,Transfer Proposed,64,15103,16102,STTC,0.5,3860,448,2543,375,494
+CPSC,previously exposed test cohort,Transfer Proposed,64,15103,16103,CD,0.5,3860,749,2610,222,279
+CPSC,previously exposed test cohort,Transfer Proposed,64,15103,16103,STTC,0.5,3860,379,2566,352,563
+CPSC,previously exposed test cohort,Base,256,15101,16101,CD,0.5,3860,691,2563,269,337
+CPSC,previously exposed test cohort,Base,256,15101,16101,STTC,0.5,3860,326,2473,445,616
+CPSC,previously exposed test cohort,Base,256,15101,16102,CD,0.5,3860,686,2589,243,342
+CPSC,previously exposed test cohort,Base,256,15101,16102,STTC,0.5,3860,322,2480,438,620
+CPSC,previously exposed test cohort,Base,256,15101,16103,CD,0.5,3860,685,2580,252,343
+CPSC,previously exposed test cohort,Base,256,15101,16103,STTC,0.5,3860,351,2353,565,591
+CPSC,previously exposed test cohort,Base,256,15102,16101,CD,0.5,3860,652,2583,249,376
+CPSC,previously exposed test cohort,Base,256,15102,16101,STTC,0.5,3860,361,2444,474,581
+CPSC,previously exposed test cohort,Base,256,15102,16102,CD,0.5,3860,681,2563,269,347
+CPSC,previously exposed test cohort,Base,256,15102,16102,STTC,0.5,3860,316,2475,443,626
+CPSC,previously exposed test cohort,Base,256,15102,16103,CD,0.5,3860,644,2619,213,384
+CPSC,previously exposed test cohort,Base,256,15102,16103,STTC,0.5,3860,278,2461,457,664
+CPSC,previously exposed test cohort,Base,256,15103,16101,CD,0.5,3860,679,2578,254,349
+CPSC,previously exposed test cohort,Base,256,15103,16101,STTC,0.5,3860,312,2502,416,630
+CPSC,previously exposed test cohort,Base,256,15103,16102,CD,0.5,3860,690,2554,278,338
+CPSC,previously exposed test cohort,Base,256,15103,16102,STTC,0.5,3860,306,2503,415,636
+CPSC,previously exposed test cohort,Base,256,15103,16103,CD,0.5,3860,673,2595,237,355
+CPSC,previously exposed test cohort,Base,256,15103,16103,STTC,0.5,3860,306,2451,467,636
+CPSC,previously exposed test cohort,Flat CNN,256,15101,16101,CD,0.5,3860,710,2688,144,318
+CPSC,previously exposed test cohort,Flat CNN,256,15101,16101,STTC,0.5,3860,495,2573,345,447
+CPSC,previously exposed test cohort,Flat CNN,256,15101,16102,CD,0.5,3860,775,2644,188,253
+CPSC,previously exposed test cohort,Flat CNN,256,15101,16102,STTC,0.5,3860,484,2546,372,458
+CPSC,previously exposed test cohort,Flat CNN,256,15101,16103,CD,0.5,3860,664,2722,110,364
+CPSC,previously exposed test cohort,Flat CNN,256,15101,16103,STTC,0.5,3860,547,2392,526,395
+CPSC,previously exposed test cohort,Flat CNN,256,15102,16101,CD,0.5,3860,774,2640,192,254
+CPSC,previously exposed test cohort,Flat CNN,256,15102,16101,STTC,0.5,3860,445,2510,408,497
+CPSC,previously exposed test cohort,Flat CNN,256,15102,16102,CD,0.5,3860,795,2584,248,233
+CPSC,previously exposed test cohort,Flat CNN,256,15102,16102,STTC,0.5,3860,434,2535,383,508
+CPSC,previously exposed test cohort,Flat CNN,256,15102,16103,CD,0.5,3860,768,2596,236,260
+CPSC,previously exposed test cohort,Flat CNN,256,15102,16103,STTC,0.5,3860,443,2411,507,499
+CPSC,previously exposed test cohort,Flat CNN,256,15103,16101,CD,0.5,3860,745,2658,174,283
+CPSC,previously exposed test cohort,Flat CNN,256,15103,16101,STTC,0.5,3860,412,2611,307,530
+CPSC,previously exposed test cohort,Flat CNN,256,15103,16102,CD,0.5,3860,794,2610,222,234
+CPSC,previously exposed test cohort,Flat CNN,256,15103,16102,STTC,0.5,3860,349,2616,302,593
+CPSC,previously exposed test cohort,Flat CNN,256,15103,16103,CD,0.5,3860,733,2646,186,295
+CPSC,previously exposed test cohort,Flat CNN,256,15103,16103,STTC,0.5,3860,378,2475,443,564
+CPSC,previously exposed test cohort,Five-view,256,15101,16101,CD,0.5,3860,723,2659,173,305
+CPSC,previously exposed test cohort,Five-view,256,15101,16101,STTC,0.5,3860,527,2524,394,415
+CPSC,previously exposed test cohort,Five-view,256,15101,16102,CD,0.5,3860,772,2632,200,256
+CPSC,previously exposed test cohort,Five-view,256,15101,16102,STTC,0.5,3860,434,2624,294,508
+CPSC,previously exposed test cohort,Five-view,256,15101,16103,CD,0.5,3860,745,2649,183,283
+CPSC,previously exposed test cohort,Five-view,256,15101,16103,STTC,0.5,3860,520,2411,507,422
+CPSC,previously exposed test cohort,Five-view,256,15102,16101,CD,0.5,3860,748,2663,169,280
+CPSC,previously exposed test cohort,Five-view,256,15102,16101,STTC,0.5,3860,491,2532,386,451
+CPSC,previously exposed test cohort,Five-view,256,15102,16102,CD,0.5,3860,790,2623,209,238
+CPSC,previously exposed test cohort,Five-view,256,15102,16102,STTC,0.5,3860,429,2600,318,513
+CPSC,previously exposed test cohort,Five-view,256,15102,16103,CD,0.5,3860,722,2656,176,306
+CPSC,previously exposed test cohort,Five-view,256,15102,16103,STTC,0.5,3860,461,2525,393,481
+CPSC,previously exposed test cohort,Five-view,256,15103,16101,CD,0.5,3860,731,2631,201,297
+CPSC,previously exposed test cohort,Five-view,256,15103,16101,STTC,0.5,3860,474,2487,431,468
+CPSC,previously exposed test cohort,Five-view,256,15103,16102,CD,0.5,3860,745,2645,187,283
+CPSC,previously exposed test cohort,Five-view,256,15103,16102,STTC,0.5,3860,341,2603,315,601
+CPSC,previously exposed test cohort,Five-view,256,15103,16103,CD,0.5,3860,715,2615,217,313
+CPSC,previously exposed test cohort,Five-view,256,15103,16103,STTC,0.5,3860,359,2526,392,583
+CPSC,previously exposed test cohort,Transfer Proposed,256,15101,16101,CD,0.5,3860,730,2632,200,298
+CPSC,previously exposed test cohort,Transfer Proposed,256,15101,16101,STTC,0.5,3860,462,2584,334,480
+CPSC,previously exposed test cohort,Transfer Proposed,256,15101,16102,CD,0.5,3860,798,2612,220,230
+CPSC,previously exposed test cohort,Transfer Proposed,256,15101,16102,STTC,0.5,3860,421,2645,273,521
+CPSC,previously exposed test cohort,Transfer Proposed,256,15101,16103,CD,0.5,3860,723,2600,232,305
+CPSC,previously exposed test cohort,Transfer Proposed,256,15101,16103,STTC,0.5,3860,472,2464,454,470
+CPSC,previously exposed test cohort,Transfer Proposed,256,15102,16101,CD,0.5,3860,771,2665,167,257
+CPSC,previously exposed test cohort,Transfer Proposed,256,15102,16101,STTC,0.5,3860,496,2588,330,446
+CPSC,previously exposed test cohort,Transfer Proposed,256,15102,16102,CD,0.5,3860,816,2615,217,212
+CPSC,previously exposed test cohort,Transfer Proposed,256,15102,16102,STTC,0.5,3860,401,2637,281,541
+CPSC,previously exposed test cohort,Transfer Proposed,256,15102,16103,CD,0.5,3860,785,2642,190,243
+CPSC,previously exposed test cohort,Transfer Proposed,256,15102,16103,STTC,0.5,3860,480,2450,468,462
+CPSC,previously exposed test cohort,Transfer Proposed,256,15103,16101,CD,0.5,3860,722,2641,191,306
+CPSC,previously exposed test cohort,Transfer Proposed,256,15103,16101,STTC,0.5,3860,542,2601,317,400
+CPSC,previously exposed test cohort,Transfer Proposed,256,15103,16102,CD,0.5,3860,811,2596,236,217
+CPSC,previously exposed test cohort,Transfer Proposed,256,15103,16102,STTC,0.5,3860,523,2574,344,419
+CPSC,previously exposed test cohort,Transfer Proposed,256,15103,16103,CD,0.5,3860,770,2589,243,258
+CPSC,previously exposed test cohort,Transfer Proposed,256,15103,16103,STTC,0.5,3860,480,2513,405,462
+Georgia,previously exposed test cohort,Base,128,15101,16101,CD,0.5,4081,394,2997,364,326
+Georgia,previously exposed test cohort,Base,128,15101,16101,STTC,0.5,4081,1171,1675,630,605
+Georgia,previously exposed test cohort,Base,128,15101,16102,CD,0.5,4081,438,2897,464,282
+Georgia,previously exposed test cohort,Base,128,15101,16102,STTC,0.5,4081,1005,1858,447,771
+Georgia,previously exposed test cohort,Base,128,15101,16103,CD,0.5,4081,378,3036,325,342
+Georgia,previously exposed test cohort,Base,128,15101,16103,STTC,0.5,4081,1222,1596,709,554
+Georgia,previously exposed test cohort,Base,128,15102,16101,CD,0.5,4081,372,3025,336,348
+Georgia,previously exposed test cohort,Base,128,15102,16101,STTC,0.5,4081,1253,1643,662,523
+Georgia,previously exposed test cohort,Base,128,15102,16102,CD,0.5,4081,453,2871,490,267
+Georgia,previously exposed test cohort,Base,128,15102,16102,STTC,0.5,4081,1038,1844,461,738
+Georgia,previously exposed test cohort,Base,128,15102,16103,CD,0.5,4081,366,3009,352,354
+Georgia,previously exposed test cohort,Base,128,15102,16103,STTC,0.5,4081,1297,1560,745,479
+Georgia,previously exposed test cohort,Base,128,15103,16101,CD,0.5,4081,325,3100,261,395
+Georgia,previously exposed test cohort,Base,128,15103,16101,STTC,0.5,4081,1269,1715,590,507
+Georgia,previously exposed test cohort,Base,128,15103,16102,CD,0.5,4081,457,2902,459,263
+Georgia,previously exposed test cohort,Base,128,15103,16102,STTC,0.5,4081,1119,1848,457,657
+Georgia,previously exposed test cohort,Base,128,15103,16103,CD,0.5,4081,402,2995,366,318
+Georgia,previously exposed test cohort,Base,128,15103,16103,STTC,0.5,4081,1312,1672,633,464
+Georgia,previously exposed test cohort,Flat CNN,128,15101,16101,CD,0.5,4081,454,2993,368,266
+Georgia,previously exposed test cohort,Flat CNN,128,15101,16101,STTC,0.5,4081,1218,1755,550,558
+Georgia,previously exposed test cohort,Flat CNN,128,15101,16102,CD,0.5,4081,422,2978,383,298
+Georgia,previously exposed test cohort,Flat CNN,128,15101,16102,STTC,0.5,4081,1124,1886,419,652
+Georgia,previously exposed test cohort,Flat CNN,128,15101,16103,CD,0.5,4081,432,3005,356,288
+Georgia,previously exposed test cohort,Flat CNN,128,15101,16103,STTC,0.5,4081,1327,1651,654,449
+Georgia,previously exposed test cohort,Flat CNN,128,15102,16101,CD,0.5,4081,442,2983,378,278
+Georgia,previously exposed test cohort,Flat CNN,128,15102,16101,STTC,0.5,4081,1222,1655,650,554
+Georgia,previously exposed test cohort,Flat CNN,128,15102,16102,CD,0.5,4081,500,2836,525,220
+Georgia,previously exposed test cohort,Flat CNN,128,15102,16102,STTC,0.5,4081,1195,1708,597,581
+Georgia,previously exposed test cohort,Flat CNN,128,15102,16103,CD,0.5,4081,396,3062,299,324
+Georgia,previously exposed test cohort,Flat CNN,128,15102,16103,STTC,0.5,4081,1327,1606,699,449
+Georgia,previously exposed test cohort,Flat CNN,128,15103,16101,CD,0.5,4081,446,3001,360,274
+Georgia,previously exposed test cohort,Flat CNN,128,15103,16101,STTC,0.5,4081,1238,1705,600,538
+Georgia,previously exposed test cohort,Flat CNN,128,15103,16102,CD,0.5,4081,460,2939,422,260
+Georgia,previously exposed test cohort,Flat CNN,128,15103,16102,STTC,0.5,4081,1182,1816,489,594
+Georgia,previously exposed test cohort,Flat CNN,128,15103,16103,CD,0.5,4081,421,3062,299,299
+Georgia,previously exposed test cohort,Flat CNN,128,15103,16103,STTC,0.5,4081,1308,1680,625,468
+Georgia,previously exposed test cohort,Five-view,128,15101,16101,CD,0.5,4081,480,2994,367,240
+Georgia,previously exposed test cohort,Five-view,128,15101,16101,STTC,0.5,4081,1226,1640,665,550
+Georgia,previously exposed test cohort,Five-view,128,15101,16102,CD,0.5,4081,486,2976,385,234
+Georgia,previously exposed test cohort,Five-view,128,15101,16102,STTC,0.5,4081,1152,1789,516,624
+Georgia,previously exposed test cohort,Five-view,128,15101,16103,CD,0.5,4081,400,3070,291,320
+Georgia,previously exposed test cohort,Five-view,128,15101,16103,STTC,0.5,4081,1365,1545,760,411
+Georgia,previously exposed test cohort,Five-view,128,15102,16101,CD,0.5,4081,469,2976,385,251
+Georgia,previously exposed test cohort,Five-view,128,15102,16101,STTC,0.5,4081,1220,1684,621,556
+Georgia,previously exposed test cohort,Five-view,128,15102,16102,CD,0.5,4081,487,2898,463,233
+Georgia,previously exposed test cohort,Five-view,128,15102,16102,STTC,0.5,4081,1151,1780,525,625
+Georgia,previously exposed test cohort,Five-view,128,15102,16103,CD,0.5,4081,378,3082,279,342
+Georgia,previously exposed test cohort,Five-view,128,15102,16103,STTC,0.5,4081,1396,1515,790,380
+Georgia,previously exposed test cohort,Five-view,128,15103,16101,CD,0.5,4081,469,2957,404,251
+Georgia,previously exposed test cohort,Five-view,128,15103,16101,STTC,0.5,4081,1233,1686,619,543
+Georgia,previously exposed test cohort,Five-view,128,15103,16102,CD,0.5,4081,532,2872,489,188
+Georgia,previously exposed test cohort,Five-view,128,15103,16102,STTC,0.5,4081,1136,1824,481,640
+Georgia,previously exposed test cohort,Five-view,128,15103,16103,CD,0.5,4081,409,3028,333,311
+Georgia,previously exposed test cohort,Five-view,128,15103,16103,STTC,0.5,4081,1288,1628,677,488
+Georgia,previously exposed test cohort,Transfer Proposed,128,15101,16101,CD,0.5,4081,512,2940,421,208
+Georgia,previously exposed test cohort,Transfer Proposed,128,15101,16101,STTC,0.5,4081,1214,1720,585,562
+Georgia,previously exposed test cohort,Transfer Proposed,128,15101,16102,CD,0.5,4081,492,2919,442,228
+Georgia,previously exposed test cohort,Transfer Proposed,128,15101,16102,STTC,0.5,4081,1122,1814,491,654
+Georgia,previously exposed test cohort,Transfer Proposed,128,15101,16103,CD,0.5,4081,428,3066,295,292
+Georgia,previously exposed test cohort,Transfer Proposed,128,15101,16103,STTC,0.5,4081,1392,1476,829,384
+Georgia,previously exposed test cohort,Transfer Proposed,128,15102,16101,CD,0.5,4081,508,2997,364,212
+Georgia,previously exposed test cohort,Transfer Proposed,128,15102,16101,STTC,0.5,4081,1307,1604,701,469
+Georgia,previously exposed test cohort,Transfer Proposed,128,15102,16102,CD,0.5,4081,557,2912,449,163
+Georgia,previously exposed test cohort,Transfer Proposed,128,15102,16102,STTC,0.5,4081,1232,1734,571,544
+Georgia,previously exposed test cohort,Transfer Proposed,128,15102,16103,CD,0.5,4081,481,3011,350,239
+Georgia,previously exposed test cohort,Transfer Proposed,128,15102,16103,STTC,0.5,4081,1397,1478,827,379
+Georgia,previously exposed test cohort,Transfer Proposed,128,15103,16101,CD,0.5,4081,459,3023,338,261
+Georgia,previously exposed test cohort,Transfer Proposed,128,15103,16101,STTC,0.5,4081,1193,1782,523,583
+Georgia,previously exposed test cohort,Transfer Proposed,128,15103,16102,CD,0.5,4081,471,2928,433,249
+Georgia,previously exposed test cohort,Transfer Proposed,128,15103,16102,STTC,0.5,4081,1145,1792,513,631
+Georgia,previously exposed test cohort,Transfer Proposed,128,15103,16103,CD,0.5,4081,437,3036,325,283
+Georgia,previously exposed test cohort,Transfer Proposed,128,15103,16103,STTC,0.5,4081,1317,1619,686,459
+Georgia,previously exposed test cohort,Base,64,15101,16101,CD,0.5,4081,497,2865,496,223
+Georgia,previously exposed test cohort,Base,64,15101,16101,STTC,0.5,4081,1061,1873,432,715
+Georgia,previously exposed test cohort,Base,64,15101,16102,CD,0.5,4081,433,2889,472,287
+Georgia,previously exposed test cohort,Base,64,15101,16102,STTC,0.5,4081,1259,1736,569,517
+Georgia,previously exposed test cohort,Base,64,15101,16103,CD,0.5,4081,399,3045,316,321
+Georgia,previously exposed test cohort,Base,64,15101,16103,STTC,0.5,4081,1051,1807,498,725
+Georgia,previously exposed test cohort,Base,64,15102,16101,CD,0.5,4081,496,2813,548,224
+Georgia,previously exposed test cohort,Base,64,15102,16101,STTC,0.5,4081,1100,1827,478,676
+Georgia,previously exposed test cohort,Base,64,15102,16102,CD,0.5,4081,408,2961,400,312
+Georgia,previously exposed test cohort,Base,64,15102,16102,STTC,0.5,4081,1260,1713,592,516
+Georgia,previously exposed test cohort,Base,64,15102,16103,CD,0.5,4081,410,3021,340,310
+Georgia,previously exposed test cohort,Base,64,15102,16103,STTC,0.5,4081,997,1794,511,779
+Georgia,previously exposed test cohort,Base,64,15103,16101,CD,0.5,4081,492,2829,532,228
+Georgia,previously exposed test cohort,Base,64,15103,16101,STTC,0.5,4081,1359,1568,737,417
+Georgia,previously exposed test cohort,Base,64,15103,16102,CD,0.5,4081,406,3016,345,314
+Georgia,previously exposed test cohort,Base,64,15103,16102,STTC,0.5,4081,1312,1685,620,464
+Georgia,previously exposed test cohort,Base,64,15103,16103,CD,0.5,4081,351,3072,289,369
+Georgia,previously exposed test cohort,Base,64,15103,16103,STTC,0.5,4081,1108,1862,443,668
+Georgia,previously exposed test cohort,Flat CNN,64,15101,16101,CD,0.5,4081,530,2720,641,190
+Georgia,previously exposed test cohort,Flat CNN,64,15101,16101,STTC,0.5,4081,1245,1637,668,531
+Georgia,previously exposed test cohort,Flat CNN,64,15101,16102,CD,0.5,4081,338,3102,259,382
+Georgia,previously exposed test cohort,Flat CNN,64,15101,16102,STTC,0.5,4081,1420,1489,816,356
+Georgia,previously exposed test cohort,Flat CNN,64,15101,16103,CD,0.5,4081,455,2984,377,265
+Georgia,previously exposed test cohort,Flat CNN,64,15101,16103,STTC,0.5,4081,1234,1771,534,542
+Georgia,previously exposed test cohort,Flat CNN,64,15102,16101,CD,0.5,4081,548,2734,627,172
+Georgia,previously exposed test cohort,Flat CNN,64,15102,16101,STTC,0.5,4081,1237,1623,682,539
+Georgia,previously exposed test cohort,Flat CNN,64,15102,16102,CD,0.5,4081,426,2956,405,294
+Georgia,previously exposed test cohort,Flat CNN,64,15102,16102,STTC,0.5,4081,1412,1454,851,364
+Georgia,previously exposed test cohort,Flat CNN,64,15102,16103,CD,0.5,4081,384,3089,272,336
+Georgia,previously exposed test cohort,Flat CNN,64,15102,16103,STTC,0.5,4081,1194,1694,611,582
+Georgia,previously exposed test cohort,Flat CNN,64,15103,16101,CD,0.5,4081,566,2697,664,154
+Georgia,previously exposed test cohort,Flat CNN,64,15103,16101,STTC,0.5,4081,1231,1675,630,545
+Georgia,previously exposed test cohort,Flat CNN,64,15103,16102,CD,0.5,4081,410,2988,373,310
+Georgia,previously exposed test cohort,Flat CNN,64,15103,16102,STTC,0.5,4081,1379,1601,704,397
+Georgia,previously exposed test cohort,Flat CNN,64,15103,16103,CD,0.5,4081,418,3061,300,302
+Georgia,previously exposed test cohort,Flat CNN,64,15103,16103,STTC,0.5,4081,1208,1739,566,568
+Georgia,previously exposed test cohort,Five-view,64,15101,16101,CD,0.5,4081,563,2810,551,157
+Georgia,previously exposed test cohort,Five-view,64,15101,16101,STTC,0.5,4081,1272,1560,745,504
+Georgia,previously exposed test cohort,Five-view,64,15101,16102,CD,0.5,4081,440,3045,316,280
+Georgia,previously exposed test cohort,Five-view,64,15101,16102,STTC,0.5,4081,1308,1660,645,468
+Georgia,previously exposed test cohort,Five-view,64,15101,16103,CD,0.5,4081,418,3031,330,302
+Georgia,previously exposed test cohort,Five-view,64,15101,16103,STTC,0.5,4081,1271,1642,663,505
+Georgia,previously exposed test cohort,Five-view,64,15102,16101,CD,0.5,4081,571,2739,622,149
+Georgia,previously exposed test cohort,Five-view,64,15102,16101,STTC,0.5,4081,1263,1622,683,513
+Georgia,previously exposed test cohort,Five-view,64,15102,16102,CD,0.5,4081,446,2963,398,274
+Georgia,previously exposed test cohort,Five-view,64,15102,16102,STTC,0.5,4081,1298,1610,695,478
+Georgia,previously exposed test cohort,Five-view,64,15102,16103,CD,0.5,4081,409,3043,318,311
+Georgia,previously exposed test cohort,Five-view,64,15102,16103,STTC,0.5,4081,1339,1573,732,437
+Georgia,previously exposed test cohort,Five-view,64,15103,16101,CD,0.5,4081,587,2713,648,133
+Georgia,previously exposed test cohort,Five-view,64,15103,16101,STTC,0.5,4081,1302,1639,666,474
+Georgia,previously exposed test cohort,Five-view,64,15103,16102,CD,0.5,4081,478,2946,415,242
+Georgia,previously exposed test cohort,Five-view,64,15103,16102,STTC,0.5,4081,1301,1676,629,475
+Georgia,previously exposed test cohort,Five-view,64,15103,16103,CD,0.5,4081,403,3051,310,317
+Georgia,previously exposed test cohort,Five-view,64,15103,16103,STTC,0.5,4081,1225,1679,626,551
+Georgia,previously exposed test cohort,Transfer Proposed,64,15101,16101,CD,0.5,4081,581,2724,637,139
+Georgia,previously exposed test cohort,Transfer Proposed,64,15101,16101,STTC,0.5,4081,1267,1637,668,509
+Georgia,previously exposed test cohort,Transfer Proposed,64,15101,16102,CD,0.5,4081,438,3002,359,282
+Georgia,previously exposed test cohort,Transfer Proposed,64,15101,16102,STTC,0.5,4081,1343,1596,709,433
+Georgia,previously exposed test cohort,Transfer Proposed,64,15101,16103,CD,0.5,4081,478,2988,373,242
+Georgia,previously exposed test cohort,Transfer Proposed,64,15101,16103,STTC,0.5,4081,1277,1609,696,499
+Georgia,previously exposed test cohort,Transfer Proposed,64,15102,16101,CD,0.5,4081,599,2801,560,121
+Georgia,previously exposed test cohort,Transfer Proposed,64,15102,16101,STTC,0.5,4081,1299,1533,772,477
+Georgia,previously exposed test cohort,Transfer Proposed,64,15102,16102,CD,0.5,4081,482,3006,355,238
+Georgia,previously exposed test cohort,Transfer Proposed,64,15102,16102,STTC,0.5,4081,1342,1571,734,434
+Georgia,previously exposed test cohort,Transfer Proposed,64,15102,16103,CD,0.5,4081,483,3026,335,237
+Georgia,previously exposed test cohort,Transfer Proposed,64,15102,16103,STTC,0.5,4081,1316,1553,752,460
+Georgia,previously exposed test cohort,Transfer Proposed,64,15103,16101,CD,0.5,4081,580,2738,623,140
+Georgia,previously exposed test cohort,Transfer Proposed,64,15103,16101,STTC,0.5,4081,1240,1646,659,536
+Georgia,previously exposed test cohort,Transfer Proposed,64,15103,16102,CD,0.5,4081,410,2999,362,310
+Georgia,previously exposed test cohort,Transfer Proposed,64,15103,16102,STTC,0.5,4081,1296,1651,654,480
+Georgia,previously exposed test cohort,Transfer Proposed,64,15103,16103,CD,0.5,4081,445,3011,350,275
+Georgia,previously exposed test cohort,Transfer Proposed,64,15103,16103,STTC,0.5,4081,1208,1725,580,568
+Georgia,previously exposed test cohort,Base,256,15101,16101,CD,0.5,4081,410,2960,401,310
+Georgia,previously exposed test cohort,Base,256,15101,16101,STTC,0.5,4081,1200,1669,636,576
+Georgia,previously exposed test cohort,Base,256,15101,16102,CD,0.5,4081,388,3000,361,332
+Georgia,previously exposed test cohort,Base,256,15101,16102,STTC,0.5,4081,1219,1659,646,557
+Georgia,previously exposed test cohort,Base,256,15101,16103,CD,0.5,4081,367,3039,322,353
+Georgia,previously exposed test cohort,Base,256,15101,16103,STTC,0.5,4081,1188,1654,651,588
+Georgia,previously exposed test cohort,Base,256,15102,16101,CD,0.5,4081,381,3001,360,339
+Georgia,previously exposed test cohort,Base,256,15102,16101,STTC,0.5,4081,1257,1647,658,519
+Georgia,previously exposed test cohort,Base,256,15102,16102,CD,0.5,4081,370,3014,347,350
+Georgia,previously exposed test cohort,Base,256,15102,16102,STTC,0.5,4081,1155,1765,540,621
+Georgia,previously exposed test cohort,Base,256,15102,16103,CD,0.5,4081,354,3032,329,366
+Georgia,previously exposed test cohort,Base,256,15102,16103,STTC,0.5,4081,1165,1749,556,611
+Georgia,previously exposed test cohort,Base,256,15103,16101,CD,0.5,4081,351,3073,288,369
+Georgia,previously exposed test cohort,Base,256,15103,16101,STTC,0.5,4081,1321,1675,630,455
+Georgia,previously exposed test cohort,Base,256,15103,16102,CD,0.5,4081,365,3045,316,355
+Georgia,previously exposed test cohort,Base,256,15103,16102,STTC,0.5,4081,1214,1780,525,562
+Georgia,previously exposed test cohort,Base,256,15103,16103,CD,0.5,4081,340,3076,285,380
+Georgia,previously exposed test cohort,Base,256,15103,16103,STTC,0.5,4081,1293,1704,601,483
+Georgia,previously exposed test cohort,Flat CNN,256,15101,16101,CD,0.5,4081,384,3092,269,336
+Georgia,previously exposed test cohort,Flat CNN,256,15101,16101,STTC,0.5,4081,1250,1795,510,526
+Georgia,previously exposed test cohort,Flat CNN,256,15101,16102,CD,0.5,4081,357,3147,214,363
+Georgia,previously exposed test cohort,Flat CNN,256,15101,16102,STTC,0.5,4081,1245,1849,456,531
+Georgia,previously exposed test cohort,Flat CNN,256,15101,16103,CD,0.5,4081,384,3148,213,336
+Georgia,previously exposed test cohort,Flat CNN,256,15101,16103,STTC,0.5,4081,1341,1702,603,435
+Georgia,previously exposed test cohort,Flat CNN,256,15102,16101,CD,0.5,4081,417,3029,332,303
+Georgia,previously exposed test cohort,Flat CNN,256,15102,16101,STTC,0.5,4081,1315,1606,699,461
+Georgia,previously exposed test cohort,Flat CNN,256,15102,16102,CD,0.5,4081,394,3073,288,326
+Georgia,previously exposed test cohort,Flat CNN,256,15102,16102,STTC,0.5,4081,1246,1791,514,530
+Georgia,previously exposed test cohort,Flat CNN,256,15102,16103,CD,0.5,4081,426,3045,316,294
+Georgia,previously exposed test cohort,Flat CNN,256,15102,16103,STTC,0.5,4081,1316,1659,646,460
+Georgia,previously exposed test cohort,Flat CNN,256,15103,16101,CD,0.5,4081,393,3079,282,327
+Georgia,previously exposed test cohort,Flat CNN,256,15103,16101,STTC,0.5,4081,1274,1711,594,502
+Georgia,previously exposed test cohort,Flat CNN,256,15103,16102,CD,0.5,4081,383,3094,267,337
+Georgia,previously exposed test cohort,Flat CNN,256,15103,16102,STTC,0.5,4081,1198,1859,446,578
+Georgia,previously exposed test cohort,Flat CNN,256,15103,16103,CD,0.5,4081,374,3145,216,346
+Georgia,previously exposed test cohort,Flat CNN,256,15103,16103,STTC,0.5,4081,1344,1671,634,432
+Georgia,previously exposed test cohort,Five-view,256,15101,16101,CD,0.5,4081,407,3064,297,313
+Georgia,previously exposed test cohort,Five-view,256,15101,16101,STTC,0.5,4081,1269,1673,632,507
+Georgia,previously exposed test cohort,Five-view,256,15101,16102,CD,0.5,4081,389,3120,241,331
+Georgia,previously exposed test cohort,Five-view,256,15101,16102,STTC,0.5,4081,1296,1693,612,480
+Georgia,previously exposed test cohort,Five-view,256,15101,16103,CD,0.5,4081,361,3141,220,359
+Georgia,previously exposed test cohort,Five-view,256,15101,16103,STTC,0.5,4081,1315,1637,668,461
+Georgia,previously exposed test cohort,Five-view,256,15102,16101,CD,0.5,4081,406,3050,311,314
+Georgia,previously exposed test cohort,Five-view,256,15102,16101,STTC,0.5,4081,1294,1698,607,482
+Georgia,previously exposed test cohort,Five-view,256,15102,16102,CD,0.5,4081,372,3122,239,348
+Georgia,previously exposed test cohort,Five-view,256,15102,16102,STTC,0.5,4081,1180,1850,455,596
+Georgia,previously exposed test cohort,Five-view,256,15102,16103,CD,0.5,4081,385,3091,270,335
+Georgia,previously exposed test cohort,Five-view,256,15102,16103,STTC,0.5,4081,1305,1692,613,471
+Georgia,previously exposed test cohort,Five-view,256,15103,16101,CD,0.5,4081,447,3013,348,273
+Georgia,previously exposed test cohort,Five-view,256,15103,16101,STTC,0.5,4081,1276,1672,633,500
+Georgia,previously exposed test cohort,Five-view,256,15103,16102,CD,0.5,4081,435,3036,325,285
+Georgia,previously exposed test cohort,Five-view,256,15103,16102,STTC,0.5,4081,1233,1783,522,543
+Georgia,previously exposed test cohort,Five-view,256,15103,16103,CD,0.5,4081,394,3079,282,326
+Georgia,previously exposed test cohort,Five-view,256,15103,16103,STTC,0.5,4081,1334,1649,656,442
+Georgia,previously exposed test cohort,Transfer Proposed,256,15101,16101,CD,0.5,4081,414,3059,302,306
+Georgia,previously exposed test cohort,Transfer Proposed,256,15101,16101,STTC,0.5,4081,1252,1747,558,524
+Georgia,previously exposed test cohort,Transfer Proposed,256,15101,16102,CD,0.5,4081,401,3075,286,319
+Georgia,previously exposed test cohort,Transfer Proposed,256,15101,16102,STTC,0.5,4081,1273,1762,543,503
+Georgia,previously exposed test cohort,Transfer Proposed,256,15101,16103,CD,0.5,4081,388,3119,242,332
+Georgia,previously exposed test cohort,Transfer Proposed,256,15101,16103,STTC,0.5,4081,1358,1642,663,418
+Georgia,previously exposed test cohort,Transfer Proposed,256,15102,16101,CD,0.5,4081,439,3074,287,281
+Georgia,previously exposed test cohort,Transfer Proposed,256,15102,16101,STTC,0.5,4081,1316,1712,593,460
+Georgia,previously exposed test cohort,Transfer Proposed,256,15102,16102,CD,0.5,4081,447,3059,302,273
+Georgia,previously exposed test cohort,Transfer Proposed,256,15102,16102,STTC,0.5,4081,1200,1859,446,576
+Georgia,previously exposed test cohort,Transfer Proposed,256,15102,16103,CD,0.5,4081,447,3067,294,273
+Georgia,previously exposed test cohort,Transfer Proposed,256,15102,16103,STTC,0.5,4081,1366,1629,676,410
+Georgia,previously exposed test cohort,Transfer Proposed,256,15103,16101,CD,0.5,4081,410,3062,299,310
+Georgia,previously exposed test cohort,Transfer Proposed,256,15103,16101,STTC,0.5,4081,1204,1799,506,572
+Georgia,previously exposed test cohort,Transfer Proposed,256,15103,16102,CD,0.5,4081,426,3042,319,294
+Georgia,previously exposed test cohort,Transfer Proposed,256,15103,16102,STTC,0.5,4081,1095,1938,367,681
+Georgia,previously exposed test cohort,Transfer Proposed,256,15103,16103,CD,0.5,4081,404,3102,259,316
+Georgia,previously exposed test cohort,Transfer Proposed,256,15103,16103,STTC,0.5,4081,1293,1702,603,483
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15101,16101,CD,0.5,18025,974,15397,930,724
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15101,16101,STTC,0.5,18025,1929,12261,1763,2072
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15101,16102,CD,0.5,18025,957,15525,802,741
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15101,16102,STTC,0.5,18025,1827,12216,1808,2174
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15101,16103,CD,0.5,18025,903,15663,664,795
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15101,16103,STTC,0.5,18025,2020,12280,1744,1981
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15102,16101,CD,0.5,18025,952,15516,811,746
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15102,16101,STTC,0.5,18025,1644,12261,1763,2357
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15102,16102,CD,0.5,18025,929,15512,815,769
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15102,16102,STTC,0.5,18025,1888,12280,1744,2113
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15102,16103,CD,0.5,18025,932,15569,758,766
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15102,16103,STTC,0.5,18025,1477,12420,1604,2524
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15103,16101,CD,0.5,18025,1031,15289,1038,667
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15103,16101,STTC,0.5,18025,2010,12218,1806,1991
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15103,16102,CD,0.5,18025,1061,15182,1145,637
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15103,16102,STTC,0.5,18025,1882,12334,1690,2119
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15103,16103,CD,0.5,18025,981,15430,897,717
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,128,15103,16103,STTC,0.5,18025,2224,11742,2282,1777
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15101,16101,CD,0.5,18025,971,15598,729,727
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15101,16101,STTC,0.5,18025,2103,12246,1778,1898
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15101,16102,CD,0.5,18025,958,15569,758,740
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15101,16102,STTC,0.5,18025,2355,12153,1871,1646
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15101,16103,CD,0.5,18025,908,15785,542,790
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15101,16103,STTC,0.5,18025,2316,12176,1848,1685
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15102,16101,CD,0.5,18025,1044,15370,957,654
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15102,16101,STTC,0.5,18025,2259,11901,2123,1742
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15102,16102,CD,0.5,18025,941,15625,702,757
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15102,16102,STTC,0.5,18025,2011,12233,1791,1990
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15102,16103,CD,0.5,18025,877,15875,452,821
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15102,16103,STTC,0.5,18025,2191,12104,1920,1810
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15103,16101,CD,0.5,18025,1068,15217,1110,630
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15103,16101,STTC,0.5,18025,2068,12335,1689,1933
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15103,16102,CD,0.5,18025,965,15646,681,733
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15103,16102,STTC,0.5,18025,1811,12723,1301,2190
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15103,16103,CD,0.5,18025,939,15748,579,759
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,128,15103,16103,STTC,0.5,18025,2174,12314,1710,1827
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15101,16101,CD,0.5,18025,932,15669,658,766
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15101,16101,STTC,0.5,18025,2232,12108,1916,1769
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15101,16102,CD,0.5,18025,962,15521,806,736
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15101,16102,STTC,0.5,18025,2204,11973,2051,1797
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15101,16103,CD,0.5,18025,850,15820,507,848
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15101,16103,STTC,0.5,18025,2048,12414,1610,1953
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15102,16101,CD,0.5,18025,991,15454,873,707
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15102,16101,STTC,0.5,18025,2432,11933,2091,1569
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15102,16102,CD,0.5,18025,931,15434,893,767
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15102,16102,STTC,0.5,18025,2246,12516,1508,1755
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15102,16103,CD,0.5,18025,780,15925,402,918
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15102,16103,STTC,0.5,18025,2164,12507,1517,1837
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15103,16101,CD,0.5,18025,1018,15475,852,680
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15103,16101,STTC,0.5,18025,2299,12062,1962,1702
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15103,16102,CD,0.5,18025,950,15525,802,748
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15103,16102,STTC,0.5,18025,1885,12658,1366,2116
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15103,16103,CD,0.5,18025,885,15863,464,813
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,128,15103,16103,STTC,0.5,18025,2311,12219,1805,1690
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15101,16101,CD,0.5,18025,1005,15432,895,693
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15101,16101,STTC,0.5,18025,2674,11720,2304,1327
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15101,16102,CD,0.5,18025,972,15466,861,726
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15101,16102,STTC,0.5,18025,2351,12192,1832,1650
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15101,16103,CD,0.5,18025,871,15872,455,827
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15101,16103,STTC,0.5,18025,2272,12582,1442,1729
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15102,16101,CD,0.5,18025,1018,15523,804,680
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15102,16101,STTC,0.5,18025,2552,11972,2052,1449
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15102,16102,CD,0.5,18025,944,15453,874,754
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15102,16102,STTC,0.5,18025,2429,12257,1767,1572
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15102,16103,CD,0.5,18025,850,15939,388,848
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15102,16103,STTC,0.5,18025,2313,12517,1507,1688
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15103,16101,CD,0.5,18025,1049,15251,1076,649
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15103,16101,STTC,0.5,18025,2548,12074,1950,1453
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15103,16102,CD,0.5,18025,985,15434,893,713
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15103,16102,STTC,0.5,18025,2073,12605,1419,1928
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15103,16103,CD,0.5,18025,919,15683,644,779
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,128,15103,16103,STTC,0.5,18025,2630,11903,2121,1371
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15101,16101,CD,0.5,18025,922,15466,861,776
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15101,16101,STTC,0.5,18025,1929,12333,1691,2072
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15101,16102,CD,0.5,18025,952,15520,807,746
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15101,16102,STTC,0.5,18025,1927,12360,1664,2074
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15101,16103,CD,0.5,18025,1016,15218,1109,682
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15101,16103,STTC,0.5,18025,2197,11996,2028,1804
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15102,16101,CD,0.5,18025,906,15651,676,792
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15102,16101,STTC,0.5,18025,1468,12516,1508,2533
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15102,16102,CD,0.5,18025,879,15717,610,819
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15102,16102,STTC,0.5,18025,1787,11953,2071,2214
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15102,16103,CD,0.5,18025,985,15395,932,713
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15102,16103,STTC,0.5,18025,1567,12279,1745,2434
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15103,16101,CD,0.5,18025,1039,15252,1075,659
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15103,16101,STTC,0.5,18025,1824,12287,1737,2177
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15103,16102,CD,0.5,18025,1051,15142,1185,647
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15103,16102,STTC,0.5,18025,2008,12175,1849,1993
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15103,16103,CD,0.5,18025,987,15247,1080,711
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,64,15103,16103,STTC,0.5,18025,1910,12377,1647,2091
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15101,16101,CD,0.5,18025,980,15533,794,718
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15101,16101,STTC,0.5,18025,1848,12290,1734,2153
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15101,16102,CD,0.5,18025,933,15673,654,765
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15101,16102,STTC,0.5,18025,2407,11933,2091,1594
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15101,16103,CD,0.5,18025,1004,15358,969,694
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15101,16103,STTC,0.5,18025,2250,12344,1680,1751
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15102,16101,CD,0.5,18025,966,15666,661,732
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15102,16101,STTC,0.5,18025,2026,11752,2272,1975
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15102,16102,CD,0.5,18025,986,15386,941,712
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15102,16102,STTC,0.5,18025,2314,11444,2580,1687
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15102,16103,CD,0.5,18025,1012,15514,813,686
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15102,16103,STTC,0.5,18025,2180,12217,1807,1821
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15103,16101,CD,0.5,18025,1057,15194,1133,641
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15103,16101,STTC,0.5,18025,1673,12729,1295,2328
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15103,16102,CD,0.5,18025,1006,15401,926,692
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15103,16102,STTC,0.5,18025,2117,12224,1800,1884
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15103,16103,CD,0.5,18025,1111,15036,1291,587
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,64,15103,16103,STTC,0.5,18025,2218,12374,1650,1783
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15101,16101,CD,0.5,18025,932,15655,672,766
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15101,16101,STTC,0.5,18025,2276,11862,2162,1725
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15101,16102,CD,0.5,18025,1013,15272,1055,685
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15101,16102,STTC,0.5,18025,2089,12103,1921,1912
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15101,16103,CD,0.5,18025,1059,15392,935,639
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15101,16103,STTC,0.5,18025,2157,11954,2070,1844
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15102,16101,CD,0.5,18025,996,15438,889,702
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15102,16101,STTC,0.5,18025,2282,11602,2422,1719
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15102,16102,CD,0.5,18025,971,15119,1208,727
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15102,16102,STTC,0.5,18025,2590,11937,2087,1411
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15102,16103,CD,0.5,18025,1024,15474,853,674
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15102,16103,STTC,0.5,18025,2309,12184,1840,1692
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15103,16101,CD,0.5,18025,1057,15378,949,641
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15103,16101,STTC,0.5,18025,2280,11887,2137,1721
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15103,16102,CD,0.5,18025,1045,14839,1488,653
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15103,16102,STTC,0.5,18025,2134,12092,1932,1867
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15103,16103,CD,0.5,18025,1052,15444,883,646
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,64,15103,16103,STTC,0.5,18025,2231,12128,1896,1770
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15101,16101,CD,0.5,18025,1022,15336,991,676
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15101,16101,STTC,0.5,18025,2504,11583,2441,1497
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15101,16102,CD,0.5,18025,1059,15082,1245,639
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15101,16102,STTC,0.5,18025,2350,12080,1944,1651
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15101,16103,CD,0.5,18025,1041,15436,891,657
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15101,16103,STTC,0.5,18025,2153,12582,1442,1848
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15102,16101,CD,0.5,18025,1107,15342,985,591
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15102,16101,STTC,0.5,18025,2351,11806,2218,1650
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15102,16102,CD,0.5,18025,1093,14693,1634,605
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15102,16102,STTC,0.5,18025,2542,11888,2136,1459
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15102,16103,CD,0.5,18025,1055,15495,832,643
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15102,16103,STTC,0.5,18025,2345,12138,1886,1656
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15103,16101,CD,0.5,18025,1057,15240,1087,641
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15103,16101,STTC,0.5,18025,2146,12130,1894,1855
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15103,16102,CD,0.5,18025,1126,14463,1864,572
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15103,16102,STTC,0.5,18025,2378,12094,1930,1623
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15103,16103,CD,0.5,18025,1118,14956,1371,580
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,64,15103,16103,STTC,0.5,18025,2450,12031,1993,1551
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15101,16101,CD,0.5,18025,983,15400,927,715
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15101,16101,STTC,0.5,18025,1737,12406,1618,2264
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15101,16102,CD,0.5,18025,916,15660,667,782
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15101,16102,STTC,0.5,18025,1864,12346,1678,2137
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15101,16103,CD,0.5,18025,896,15722,605,802
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15101,16103,STTC,0.5,18025,1990,12164,1860,2011
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15102,16101,CD,0.5,18025,948,15548,779,750
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15102,16101,STTC,0.5,18025,1562,12314,1710,2439
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15102,16102,CD,0.5,18025,899,15674,653,799
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15102,16102,STTC,0.5,18025,1392,12532,1492,2609
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15102,16103,CD,0.5,18025,740,15966,361,958
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15102,16103,STTC,0.5,18025,1392,12445,1579,2609
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15103,16101,CD,0.5,18025,1007,15388,939,691
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15103,16101,STTC,0.5,18025,1973,12013,2011,2028
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15103,16102,CD,0.5,18025,931,15552,775,767
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15103,16102,STTC,0.5,18025,1805,12294,1730,2196
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15103,16103,CD,0.5,18025,848,15747,580,850
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Base,256,15103,16103,STTC,0.5,18025,1911,12094,1930,2090
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15101,16101,CD,0.5,18025,931,15739,588,767
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15101,16101,STTC,0.5,18025,2224,12558,1466,1777
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15101,16102,CD,0.5,18025,792,16082,245,906
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15101,16102,STTC,0.5,18025,2205,12587,1437,1796
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15101,16103,CD,0.5,18025,747,16149,178,951
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15101,16103,STTC,0.5,18025,2130,12627,1397,1871
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15102,16101,CD,0.5,18025,990,15627,700,708
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15102,16101,STTC,0.5,18025,1913,12408,1616,2088
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15102,16102,CD,0.5,18025,933,15797,530,765
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15102,16102,STTC,0.5,18025,1826,12531,1493,2175
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15102,16103,CD,0.5,18025,750,16134,193,948
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15102,16103,STTC,0.5,18025,1988,12378,1646,2013
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15103,16101,CD,0.5,18025,1003,15595,732,695
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15103,16101,STTC,0.5,18025,1914,12681,1343,2087
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15103,16102,CD,0.5,18025,927,15797,530,771
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15103,16102,STTC,0.5,18025,1593,12947,1077,2408
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15103,16103,CD,0.5,18025,763,16081,246,935
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Flat CNN,256,15103,16103,STTC,0.5,18025,2044,12541,1483,1957
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15101,16101,CD,0.5,18025,910,15776,551,788
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15101,16101,STTC,0.5,18025,1945,12629,1395,2056
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15101,16102,CD,0.5,18025,831,15895,432,867
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15101,16102,STTC,0.5,18025,2285,12155,1869,1716
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15101,16103,CD,0.5,18025,720,16054,273,978
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15101,16103,STTC,0.5,18025,1916,12576,1448,2085
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15102,16101,CD,0.5,18025,970,15562,765,728
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15102,16101,STTC,0.5,18025,2276,12467,1557,1725
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15102,16102,CD,0.5,18025,876,15811,516,822
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15102,16102,STTC,0.5,18025,2050,12721,1303,1951
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15102,16103,CD,0.5,18025,706,16067,260,992
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15102,16103,STTC,0.5,18025,1909,12828,1196,2092
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15103,16101,CD,0.5,18025,1057,15453,874,641
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15103,16101,STTC,0.5,18025,2361,12232,1792,1640
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15103,16102,CD,0.5,18025,903,15770,557,795
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15103,16102,STTC,0.5,18025,2404,12028,1996,1597
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15103,16103,CD,0.5,18025,744,16088,239,954
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Five-view,256,15103,16103,STTC,0.5,18025,1834,12605,1419,2167
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15101,16101,CD,0.5,18025,966,15618,709,732
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15101,16101,STTC,0.5,18025,2429,12424,1600,1572
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15101,16102,CD,0.5,18025,830,15963,364,868
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15101,16102,STTC,0.5,18025,2503,12310,1714,1498
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15101,16103,CD,0.5,18025,752,16111,216,946
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15101,16103,STTC,0.5,18025,2138,12688,1336,1863
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15102,16101,CD,0.5,18025,947,15778,549,751
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15102,16101,STTC,0.5,18025,2389,12464,1560,1612
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15102,16102,CD,0.5,18025,943,15804,523,755
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15102,16102,STTC,0.5,18025,2521,12378,1646,1480
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15102,16103,CD,0.5,18025,749,16085,242,949
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15102,16103,STTC,0.5,18025,2158,12683,1341,1843
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15103,16101,CD,0.5,18025,1032,15362,965,666
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15103,16101,STTC,0.5,18025,2459,12148,1876,1542
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15103,16102,CD,0.5,18025,985,15532,795,713
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15103,16102,STTC,0.5,18025,2517,11949,2075,1484
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15103,16103,CD,0.5,18025,742,16090,237,956
+Chapman-Ningbo,"unexposed external test (N = 18,025)",Transfer Proposed,256,15103,16103,STTC,0.5,18025,2183,12658,1366,1818

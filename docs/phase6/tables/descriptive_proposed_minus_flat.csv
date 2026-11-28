@@ -1,0 +1,4 @@
+dataset,metric,budget,difference,CI95,valid,verdict
+CPSC,AP,128,0.020669120847764177,"[0.01161971291014422, 0.029525634262237695]",10000,Descriptive only; positive95% interval.
+Georgia,AP,128,-0.0017795959855262389,"[-0.011407680918268399, 0.0077005078075101305]",10000,Descriptive only; interval includes zero.
+Chapman-Ningbo,AP,128,0.001625611542511729,"[-0.0050780580761664385, 0.008591434909465942]",10000,Descriptive only; interval includes zero.

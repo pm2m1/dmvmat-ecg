@@ -1,0 +1,85 @@
+% Aggregate-only; requires booktabs and graphicx. Fractional counts are means over fits.
+\begin{table}[htbp]
+\centering
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllllllllll}
+\toprule
+dataset & exposure & model & budget & aggregation & label & N & TP & TN & FP & FN \\
+\midrule
+CPSC & previously exposed test cohort & Base & 128 & mean over 9 fits & CD & 3860 & 6146/9 & 23113/9 & 2375/9 & 3106/9 \\
+CPSC & previously exposed test cohort & Base & 128 & mean over 9 fits & STTC & 3860 & 2569/9 & 22517/9 & 3745/9 & 5909/9 \\
+CPSC & previously exposed test cohort & Flat CNN & 128 & mean over 9 fits & CD & 3860 & 2237/3 & 23411/9 & 2077/9 & 847/3 \\
+CPSC & previously exposed test cohort & Flat CNN & 128 & mean over 9 fits & STTC & 3860 & 3451/9 & 7648/3 & 1106/3 & 5027/9 \\
+CPSC & previously exposed test cohort & Five-view & 128 & mean over 9 fits & CD & 3860 & 6701/9 & 23419/9 & 2069/9 & 2551/9 \\
+CPSC & previously exposed test cohort & Five-view & 128 & mean over 9 fits & STTC & 3860 & 3613/9 & 7603/3 & 1151/3 & 4865/9 \\
+CPSC & previously exposed test cohort & Transfer Proposed & 128 & mean over 9 fits & CD & 3860 & 6724/9 & 7802/3 & 694/3 & 2528/9 \\
+CPSC & previously exposed test cohort & Transfer Proposed & 128 & mean over 9 fits & STTC & 3860 & 3617/9 & 23360/9 & 2902/9 & 4861/9 \\
+CPSC & previously exposed test cohort & Base & 64 & mean over 9 fits & CD & 3860 & 1976/3 & 7783/3 & 713/3 & 1108/3 \\
+CPSC & previously exposed test cohort & Base & 64 & mean over 9 fits & STTC & 3860 & 3176/9 & 2414 & 504 & 5302/9 \\
+CPSC & previously exposed test cohort & Flat CNN & 64 & mean over 9 fits & CD & 3860 & 6910/9 & 22426/9 & 3062/9 & 2342/9 \\
+CPSC & previously exposed test cohort & Flat CNN & 64 & mean over 9 fits & STTC & 3860 & 1216/3 & 2465 & 453 & 1610/3 \\
+CPSC & previously exposed test cohort & Five-view & 64 & mean over 9 fits & CD & 3860 & 738 & 23086/9 & 2402/9 & 290 \\
+CPSC & previously exposed test cohort & Five-view & 64 & mean over 9 fits & STTC & 3860 & 4022/9 & 21685/9 & 4577/9 & 4456/9 \\
+CPSC & previously exposed test cohort & Transfer Proposed & 64 & mean over 9 fits & CD & 3860 & 6677/9 & 23159/9 & 2329/9 & 2575/9 \\
+CPSC & previously exposed test cohort & Transfer Proposed & 64 & mean over 9 fits & STTC & 3860 & 1394/3 & 22111/9 & 4151/9 & 1432/3 \\
+CPSC & previously exposed test cohort & Base & 256 & mean over 9 fits & CD & 3860 & 2027/3 & 23224/9 & 2264/9 & 1057/3 \\
+CPSC & previously exposed test cohort & Base & 256 & mean over 9 fits & STTC & 3860 & 2878/9 & 22142/9 & 4120/9 & 5600/9 \\
+CPSC & previously exposed test cohort & Flat CNN & 256 & mean over 9 fits & CD & 3860 & 6758/9 & 23788/9 & 1700/9 & 2494/9 \\
+CPSC & previously exposed test cohort & Flat CNN & 256 & mean over 9 fits & STTC & 3860 & 443 & 22669/9 & 3593/9 & 499 \\
+CPSC & previously exposed test cohort & Five-view & 256 & mean over 9 fits & CD & 3860 & 6691/9 & 23773/9 & 1715/9 & 2561/9 \\
+CPSC & previously exposed test cohort & Five-view & 256 & mean over 9 fits & STTC & 3860 & 4036/9 & 22832/9 & 3430/9 & 4442/9 \\
+CPSC & previously exposed test cohort & Transfer Proposed & 256 & mean over 9 fits & CD & 3860 & 6926/9 & 7864/3 & 632/3 & 2326/9 \\
+CPSC & previously exposed test cohort & Transfer Proposed & 256 & mean over 9 fits & STTC & 3860 & 4277/9 & 23056/9 & 3206/9 & 4201/9 \\
+Georgia & previously exposed test cohort & Base & 128 & mean over 9 fits & CD & 4081 & 1195/3 & 8944/3 & 1139/3 & 965/3 \\
+Georgia & previously exposed test cohort & Base & 128 & mean over 9 fits & STTC & 4081 & 3562/3 & 5137/3 & 1778/3 & 1766/3 \\
+Georgia & previously exposed test cohort & Flat CNN & 128 & mean over 9 fits & CD & 4081 & 3973/9 & 8953/3 & 1130/3 & 2507/9 \\
+Georgia & previously exposed test cohort & Flat CNN & 128 & mean over 9 fits & STTC & 4081 & 11141/9 & 1718 & 587 & 4843/9 \\
+Georgia & previously exposed test cohort & Five-view & 128 & mean over 9 fits & CD & 4081 & 1370/3 & 8951/3 & 1132/3 & 790/3 \\
+Georgia & previously exposed test cohort & Five-view & 128 & mean over 9 fits & STTC & 4081 & 11167/9 & 15091/9 & 5654/9 & 4817/9 \\
+Georgia & previously exposed test cohort & Transfer Proposed & 128 & mean over 9 fits & CD & 4081 & 4345/9 & 8944/3 & 1139/3 & 2135/9 \\
+Georgia & previously exposed test cohort & Transfer Proposed & 128 & mean over 9 fits & STTC & 4081 & 3773/3 & 15019/9 & 5726/9 & 1555/3 \\
+Georgia & previously exposed test cohort & Base & 64 & mean over 9 fits & CD & 4081 & 3892/9 & 8837/3 & 1246/3 & 2588/9 \\
+Georgia & previously exposed test cohort & Base & 64 & mean over 9 fits & STTC & 4081 & 10507/9 & 15865/9 & 4880/9 & 5477/9 \\
+Georgia & previously exposed test cohort & Flat CNN & 64 & mean over 9 fits & CD & 4081 & 4075/9 & 8777/3 & 1306/3 & 2405/9 \\
+Georgia & previously exposed test cohort & Flat CNN & 64 & mean over 9 fits & STTC & 4081 & 11560/9 & 14683/9 & 6062/9 & 4424/9 \\
+Georgia & previously exposed test cohort & Five-view & 64 & mean over 9 fits & CD & 4081 & 4315/9 & 26341/9 & 3908/9 & 2165/9 \\
+Georgia & previously exposed test cohort & Five-view & 64 & mean over 9 fits & STTC & 4081 & 11579/9 & 1629 & 676 & 4405/9 \\
+Georgia & previously exposed test cohort & Transfer Proposed & 64 & mean over 9 fits & CD & 4081 & 4496/9 & 8765/3 & 1318/3 & 1984/9 \\
+Georgia & previously exposed test cohort & Transfer Proposed & 64 & mean over 9 fits & STTC & 4081 & 11588/9 & 14521/9 & 6224/9 & 4396/9 \\
+Georgia & previously exposed test cohort & Base & 256 & mean over 9 fits & CD & 4081 & 3326/9 & 9080/3 & 1003/3 & 3154/9 \\
+Georgia & previously exposed test cohort & Base & 256 & mean over 9 fits & STTC & 4081 & 11012/9 & 15302/9 & 5443/9 & 4972/9 \\
+Georgia & previously exposed test cohort & Flat CNN & 256 & mean over 9 fits & CD & 4081 & 3512/9 & 9284/3 & 799/3 & 2968/9 \\
+Georgia & previously exposed test cohort & Flat CNN & 256 & mean over 9 fits & STTC & 4081 & 1281 & 15643/9 & 5102/9 & 495 \\
+Georgia & previously exposed test cohort & Five-view & 256 & mean over 9 fits & CD & 4081 & 3596/9 & 27716/9 & 2533/9 & 2884/9 \\
+Georgia & previously exposed test cohort & Five-view & 256 & mean over 9 fits & STTC & 4081 & 1278 & 15347/9 & 5398/9 & 498 \\
+Georgia & previously exposed test cohort & Transfer Proposed & 256 & mean over 9 fits & CD & 4081 & 3776/9 & 27659/9 & 2590/9 & 2704/9 \\
+Georgia & previously exposed test cohort & Transfer Proposed & 256 & mean over 9 fits & STTC & 4081 & 11357/9 & 15790/9 & 4955/9 & 4627/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Base & 128 & mean over 9 fits & CD & 18025 & 8720/9 & 46361/3 & 2620/3 & 6562/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Base & 128 & mean over 9 fits & STTC & 18025 & 16901/9 & 110012/9 & 16204/9 & 19108/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Flat CNN & 128 & mean over 9 fits & CD & 18025 & 8671/9 & 46811/3 & 2170/3 & 6611/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Flat CNN & 128 & mean over 9 fits & STTC & 18025 & 19288/9 & 110185/9 & 16031/9 & 16721/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Five-view & 128 & mean over 9 fits & CD & 18025 & 8299/9 & 140686/9 & 6257/9 & 6983/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Five-view & 128 & mean over 9 fits & STTC & 18025 & 6607/3 & 110390/9 & 15826/9 & 5396/3 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Transfer Proposed & 128 & mean over 9 fits & CD & 18025 & 957 & 140053/9 & 6890/9 & 741 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Transfer Proposed & 128 & mean over 9 fits & STTC & 18025 & 21842/9 & 109822/9 & 16394/9 & 14167/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Base & 64 & mean over 9 fits & CD & 18025 & 8737/9 & 138608/9 & 8335/9 & 6545/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Base & 64 & mean over 9 fits & STTC & 18025 & 5539/3 & 110276/9 & 15940/9 & 6464/3 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Flat CNN & 64 & mean over 9 fits & CD & 18025 & 9055/9 & 138761/9 & 8182/9 & 6227/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Flat CNN & 64 & mean over 9 fits & STTC & 18025 & 19033/9 & 109307/9 & 16909/9 & 16976/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Five-view & 64 & mean over 9 fits & CD & 18025 & 9149/9 & 138011/9 & 8932/9 & 6133/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Five-view & 64 & mean over 9 fits & STTC & 18025 & 20348/9 & 107749/9 & 18467/9 & 15661/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Transfer Proposed & 64 & mean over 9 fits & CD & 18025 & 3226/3 & 136043/9 & 10900/9 & 1868/3 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Transfer Proposed & 64 & mean over 9 fits & STTC & 18025 & 7073/3 & 108332/9 & 17884/9 & 4930/3 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Base & 256 & mean over 9 fits & CD & 18025 & 8168/9 & 140657/9 & 6286/9 & 7114/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Base & 256 & mean over 9 fits & STTC & 18025 & 15626/9 & 110608/9 & 15608/9 & 20383/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Flat CNN & 256 & mean over 9 fits & CD & 18025 & 2612/3 & 15889 & 438 & 2482/3 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Flat CNN & 256 & mean over 9 fits & STTC & 18025 & 17837/9 & 113258/9 & 12958/9 & 18172/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Five-view & 256 & mean over 9 fits & CD & 18025 & 7717/9 & 47492/3 & 1489/3 & 7565/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Five-view & 256 & mean over 9 fits & STTC & 18025 & 18980/9 & 112241/9 & 13975/9 & 17029/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Transfer Proposed & 256 & mean over 9 fits & CD & 18025 & 7946/9 & 142343/9 & 4600/9 & 7336/9 \\
+Chapman-Ningbo & unexposed external test (N = 18,025) & Transfer Proposed & 256 & mean over 9 fits & STTC & 18025 & 7099/3 & 37234/3 & 4838/3 & 4904/3 \\
+\bottomrule
+\end{tabular}}
+\caption{Table5: TEST transfer counts; fractions are exact means over nine fits.}
+\end{table}

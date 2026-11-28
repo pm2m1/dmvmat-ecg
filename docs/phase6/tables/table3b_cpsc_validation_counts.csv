@@ -1,0 +1,21 @@
+dataset,variant,label,aggregation,N,TP,TN,FP,FN
+CPSC A,Base/MAT,CD,mean over 9 fits,500,88,983/3,139/3,38
+CPSC A,Base/MAT,STTC,mean over 9 fits,500,253/9,323,42,962/9
+CPSC B,Base/MAT,CD,mean over 9 fits,500,232/3,3028/9,329/9,149/3
+CPSC B,Base/MAT,STTC,mean over 9 fits,500,389/9,2783/9,502/9,826/9
+CPSC A,M1-M4/MAT,CD,mean over 9 fits,500,613/9,338,36,521/9
+CPSC A,M1-M4/MAT,STTC,mean over 9 fits,500,155/9,3052/9,233/9,1060/9
+CPSC B,M1-M4/MAT,CD,mean over 9 fits,500,505/9,3092/9,265/9,638/9
+CPSC B,M1-M4/MAT,STTC,mean over 9 fits,500,59/3,3035/9,250/9,346/3
+CPSC A,+M7,CD,mean over 9 fits,500,238/3,3107/9,259/9,140/3
+CPSC A,+M7,STTC,mean over 9 fits,500,224/9,3058/9,227/9,991/9
+CPSC B,+M7,CD,mean over 9 fits,500,69,3074/9,283/9,58
+CPSC B,+M7,STTC,mean over 9 fits,500,29,3028/9,257/9,106
+CPSC A,+M5,CD,mean over 9 fits,500,803/9,3061/9,305/9,331/9
+CPSC A,+M5,STTC,mean over 9 fits,500,377/9,2930/9,355/9,838/9
+CPSC B,+M5,CD,mean over 9 fits,500,709/9,3056/9,301/9,434/9
+CPSC B,+M5,STTC,mean over 9 fits,500,440/9,962/3,133/3,775/9
+CPSC A,M6 replacement,CD,mean over 9 fits,500,904/9,2996/9,370/9,230/9
+CPSC A,M6 replacement,STTC,mean over 9 fits,500,337/9,980/3,115/3,878/9
+CPSC B,M6 replacement,CD,mean over 9 fits,500,814/9,1016/3,103/3,329/9
+CPSC B,M6 replacement,STTC,mean over 9 fits,500,425/9,2843/9,442/9,790/9
