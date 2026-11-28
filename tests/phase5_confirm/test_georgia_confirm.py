@@ -21,6 +21,16 @@ from dmvmat_ecg.phase5_confirm.provider import Provider
 from dmvmat_ecg.phase5_confirm.statistics import analyze, verdict
 
 
+@pytest.fixture(autouse=True)
+def isolate_live_operation_paths(tmp_path, monkeypatch):
+    """Unit tests must not consult the actual consumed test-operation marker."""
+    from dmvmat_ecg.phase5_confirm import contract, provider
+
+    destination = tmp_path / "invented_phase5_operation"
+    monkeypatch.setattr(contract, "RUN", destination)
+    monkeypatch.setattr(provider, "RUN", destination)
+
+
 def test_roster_complete_and_only_source_only_aliases():
     r = roster()
     assert len(r) == 270 and len(set(r.values())) == 190
