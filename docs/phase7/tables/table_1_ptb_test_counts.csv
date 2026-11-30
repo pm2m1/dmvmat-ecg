@@ -1,0 +1,91 @@
+dataset,model,budget,source_seed,draw_seed,aggregation,fits,physical_N,label,TP,TN,FP,FN,N
+PTB-XL,scratch_M4,N/A,101,N/A,per seed,1,2158,NORM,857,1019,176,106,2158
+PTB-XL,scratch_M4,N/A,101,N/A,per seed,1,2158,MI,406,1449,159,144,2158
+PTB-XL,scratch_M4,N/A,101,N/A,per seed,1,2158,STTC,412,1493,144,109,2158
+PTB-XL,scratch_M4,N/A,101,N/A,per seed,1,2158,CD,372,1517,145,124,2158
+PTB-XL,scratch_M4,N/A,101,N/A,per seed,1,2158,HYP,155,1798,98,107,2158
+PTB-XL,scratch_M4,N/A,202,N/A,per seed,1,2158,NORM,880,992,203,83,2158
+PTB-XL,scratch_M4,N/A,202,N/A,per seed,1,2158,MI,396,1492,116,154,2158
+PTB-XL,scratch_M4,N/A,202,N/A,per seed,1,2158,STTC,431,1474,163,90,2158
+PTB-XL,scratch_M4,N/A,202,N/A,per seed,1,2158,CD,350,1576,86,146,2158
+PTB-XL,scratch_M4,N/A,202,N/A,per seed,1,2158,HYP,162,1790,106,100,2158
+PTB-XL,scratch_M4,N/A,303,N/A,per seed,1,2158,NORM,873,986,209,90,2158
+PTB-XL,scratch_M4,N/A,303,N/A,per seed,1,2158,MI,408,1447,161,142,2158
+PTB-XL,scratch_M4,N/A,303,N/A,per seed,1,2158,STTC,425,1460,177,96,2158
+PTB-XL,scratch_M4,N/A,303,N/A,per seed,1,2158,CD,371,1509,153,125,2158
+PTB-XL,scratch_M4,N/A,303,N/A,per seed,1,2158,HYP,161,1779,117,101,2158
+PTB-XL,scratch_flat,N/A,101,N/A,per seed,1,2158,NORM,867,998,197,96,2158
+PTB-XL,scratch_flat,N/A,101,N/A,per seed,1,2158,MI,447,1417,191,103,2158
+PTB-XL,scratch_flat,N/A,101,N/A,per seed,1,2158,STTC,424,1466,171,97,2158
+PTB-XL,scratch_flat,N/A,101,N/A,per seed,1,2158,CD,363,1536,126,133,2158
+PTB-XL,scratch_flat,N/A,101,N/A,per seed,1,2158,HYP,153,1768,128,109,2158
+PTB-XL,scratch_flat,N/A,202,N/A,per seed,1,2158,NORM,877,983,212,86,2158
+PTB-XL,scratch_flat,N/A,202,N/A,per seed,1,2158,MI,443,1393,215,107,2158
+PTB-XL,scratch_flat,N/A,202,N/A,per seed,1,2158,STTC,435,1461,176,86,2158
+PTB-XL,scratch_flat,N/A,202,N/A,per seed,1,2158,CD,342,1567,95,154,2158
+PTB-XL,scratch_flat,N/A,202,N/A,per seed,1,2158,HYP,163,1764,132,99,2158
+PTB-XL,scratch_xresnet,N/A,101,N/A,per seed,1,2158,NORM,887,988,207,76,2158
+PTB-XL,scratch_xresnet,N/A,101,N/A,per seed,1,2158,MI,463,1415,193,87,2158
+PTB-XL,scratch_xresnet,N/A,101,N/A,per seed,1,2158,STTC,458,1381,256,63,2158
+PTB-XL,scratch_xresnet,N/A,101,N/A,per seed,1,2158,CD,374,1545,117,122,2158
+PTB-XL,scratch_xresnet,N/A,101,N/A,per seed,1,2158,HYP,176,1733,163,86,2158
+PTB-XL,scratch_xresnet,N/A,202,N/A,per seed,1,2158,NORM,902,980,215,61,2158
+PTB-XL,scratch_xresnet,N/A,202,N/A,per seed,1,2158,MI,461,1403,205,89,2158
+PTB-XL,scratch_xresnet,N/A,202,N/A,per seed,1,2158,STTC,421,1468,169,100,2158
+PTB-XL,scratch_xresnet,N/A,202,N/A,per seed,1,2158,CD,336,1603,59,160,2158
+PTB-XL,scratch_xresnet,N/A,202,N/A,per seed,1,2158,HYP,172,1756,140,90,2158
+PTB-XL,pretrained_M4,N/A,101,N/A,per seed,1,2158,NORM,867,1013,182,96,2158
+PTB-XL,pretrained_M4,N/A,101,N/A,per seed,1,2158,MI,437,1429,179,113,2158
+PTB-XL,pretrained_M4,N/A,101,N/A,per seed,1,2158,STTC,415,1519,118,106,2158
+PTB-XL,pretrained_M4,N/A,101,N/A,per seed,1,2158,CD,375,1531,131,121,2158
+PTB-XL,pretrained_M4,N/A,101,N/A,per seed,1,2158,HYP,167,1789,107,95,2158
+PTB-XL,pretrained_M4,N/A,202,N/A,per seed,1,2158,NORM,863,1011,184,100,2158
+PTB-XL,pretrained_M4,N/A,202,N/A,per seed,1,2158,MI,404,1496,112,146,2158
+PTB-XL,pretrained_M4,N/A,202,N/A,per seed,1,2158,STTC,440,1445,192,81,2158
+PTB-XL,pretrained_M4,N/A,202,N/A,per seed,1,2158,CD,352,1558,104,144,2158
+PTB-XL,pretrained_M4,N/A,202,N/A,per seed,1,2158,HYP,158,1814,82,104,2158
+PTB-XL,pretrained_M4,N/A,303,N/A,per seed,1,2158,NORM,867,994,201,96,2158
+PTB-XL,pretrained_M4,N/A,303,N/A,per seed,1,2158,MI,412,1477,131,138,2158
+PTB-XL,pretrained_M4,N/A,303,N/A,per seed,1,2158,STTC,433,1454,183,88,2158
+PTB-XL,pretrained_M4,N/A,303,N/A,per seed,1,2158,CD,368,1545,117,128,2158
+PTB-XL,pretrained_M4,N/A,303,N/A,per seed,1,2158,HYP,148,1807,89,114,2158
+PTB-XL,pretrained_flat,N/A,101,N/A,per seed,1,2158,NORM,894,971,224,69,2158
+PTB-XL,pretrained_flat,N/A,101,N/A,per seed,1,2158,MI,402,1478,130,148,2158
+PTB-XL,pretrained_flat,N/A,101,N/A,per seed,1,2158,STTC,444,1433,204,77,2158
+PTB-XL,pretrained_flat,N/A,101,N/A,per seed,1,2158,CD,339,1566,96,157,2158
+PTB-XL,pretrained_flat,N/A,101,N/A,per seed,1,2158,HYP,145,1813,83,117,2158
+PTB-XL,pretrained_flat,N/A,202,N/A,per seed,1,2158,NORM,847,1007,188,116,2158
+PTB-XL,pretrained_flat,N/A,202,N/A,per seed,1,2158,MI,404,1461,147,146,2158
+PTB-XL,pretrained_flat,N/A,202,N/A,per seed,1,2158,STTC,429,1484,153,92,2158
+PTB-XL,pretrained_flat,N/A,202,N/A,per seed,1,2158,CD,362,1537,125,134,2158
+PTB-XL,pretrained_flat,N/A,202,N/A,per seed,1,2158,HYP,181,1687,209,81,2158
+PTB-XL,pretrained_flat,N/A,303,N/A,per seed,1,2158,NORM,866,997,198,97,2158
+PTB-XL,pretrained_flat,N/A,303,N/A,per seed,1,2158,MI,386,1463,145,164,2158
+PTB-XL,pretrained_flat,N/A,303,N/A,per seed,1,2158,STTC,410,1495,142,111,2158
+PTB-XL,pretrained_flat,N/A,303,N/A,per seed,1,2158,CD,378,1515,147,118,2158
+PTB-XL,pretrained_flat,N/A,303,N/A,per seed,1,2158,HYP,175,1719,177,87,2158
+PTB-XL,scratch_M4,N/A,mean,mean,mean,3,2158,NORM,870,999,196,93,2158
+PTB-XL,scratch_M4,N/A,mean,mean,mean,3,2158,MI,1210/3,4388/3,436/3,440/3,2158
+PTB-XL,scratch_M4,N/A,mean,mean,mean,3,2158,STTC,1268/3,4427/3,484/3,295/3,2158
+PTB-XL,scratch_M4,N/A,mean,mean,mean,3,2158,CD,1093/3,1534,128,395/3,2158
+PTB-XL,scratch_M4,N/A,mean,mean,mean,3,2158,HYP,478/3,1789,107,308/3,2158
+PTB-XL,scratch_flat,N/A,mean,mean,mean,2,2158,NORM,872,1981/2,409/2,91,2158
+PTB-XL,scratch_flat,N/A,mean,mean,mean,2,2158,MI,445,1405,203,105,2158
+PTB-XL,scratch_flat,N/A,mean,mean,mean,2,2158,STTC,859/2,2927/2,347/2,183/2,2158
+PTB-XL,scratch_flat,N/A,mean,mean,mean,2,2158,CD,705/2,3103/2,221/2,287/2,2158
+PTB-XL,scratch_flat,N/A,mean,mean,mean,2,2158,HYP,158,1766,130,104,2158
+PTB-XL,scratch_xresnet,N/A,mean,mean,mean,2,2158,NORM,1789/2,984,211,137/2,2158
+PTB-XL,scratch_xresnet,N/A,mean,mean,mean,2,2158,MI,462,1409,199,88,2158
+PTB-XL,scratch_xresnet,N/A,mean,mean,mean,2,2158,STTC,879/2,2849/2,425/2,163/2,2158
+PTB-XL,scratch_xresnet,N/A,mean,mean,mean,2,2158,CD,355,1574,88,141,2158
+PTB-XL,scratch_xresnet,N/A,mean,mean,mean,2,2158,HYP,174,3489/2,303/2,88,2158
+PTB-XL,pretrained_M4,N/A,mean,mean,mean,3,2158,NORM,2597/3,1006,189,292/3,2158
+PTB-XL,pretrained_M4,N/A,mean,mean,mean,3,2158,MI,1253/3,4402/3,422/3,397/3,2158
+PTB-XL,pretrained_M4,N/A,mean,mean,mean,3,2158,STTC,1288/3,4418/3,493/3,275/3,2158
+PTB-XL,pretrained_M4,N/A,mean,mean,mean,3,2158,CD,365,4634/3,352/3,131,2158
+PTB-XL,pretrained_M4,N/A,mean,mean,mean,3,2158,HYP,473/3,5410/3,278/3,313/3,2158
+PTB-XL,pretrained_flat,N/A,mean,mean,mean,3,2158,NORM,869,2975/3,610/3,94,2158
+PTB-XL,pretrained_flat,N/A,mean,mean,mean,3,2158,MI,1192/3,4402/3,422/3,458/3,2158
+PTB-XL,pretrained_flat,N/A,mean,mean,mean,3,2158,STTC,1283/3,4412/3,499/3,280/3,2158
+PTB-XL,pretrained_flat,N/A,mean,mean,mean,3,2158,CD,1079/3,4618/3,368/3,409/3,2158
+PTB-XL,pretrained_flat,N/A,mean,mean,mean,3,2158,HYP,167,5219/3,469/3,95,2158

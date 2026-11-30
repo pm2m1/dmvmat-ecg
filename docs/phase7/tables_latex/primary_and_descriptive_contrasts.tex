@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllllllllllllllll}
+\toprule
+contrast\_id & analysis\_role & dataset & metric & budget & episodes & draw\_seed & left & right & difference & CI95\_low & CI95\_high & Bonferroni\_low & Bonferroni\_high & valid\_bootstrap & verdict & interpretation \\
+\midrule
+P1 & primary & CODE-15\% & AP & 128 & 9 & all registered & pretrained\_M4\_full & scratch\_M4\_full & -0.0356399235 & -0.0429724019 & -0.0280266905 & -0.0460272397 & -0.025091279 & 10000 & FAMILY\_WISE\_NEGATIVE\_CONTRAST & The contrast is negative under the Bonferroni interval. \\
+P2 & primary & CODE-15\% & AP & 128 & 9 & all registered & pretrained\_M4\_head & pretrained\_M4\_full & -0.134556828 & -0.145819975 & -0.123458454 & -0.149559206 & -0.119525336 & 10000 & FAMILY\_WISE\_NEGATIVE\_CONTRAST & The contrast is negative under the Bonferroni interval. \\
+P3 & primary & CODE-15\% & AP & 128 & 9 & all registered & pretrained\_M4\_full & pretrained\_flat\_full & -0.0226395941 & -0.0342712342 & -0.0108538194 & -0.0378562184 & -0.00654278723 & 10000 & FAMILY\_WISE\_NEGATIVE\_CONTRAST & The contrast is negative under the Bonferroni interval. \\
+P4 & primary & Chapman-Ningbo & AP & 128 & 9 & all registered & pretrained\_M4\_full & scratch\_M4\_full & -0.00966607448 & -0.0147843671 & -0.00455645995 & -0.0167448819 & -0.00276924122 & 10000 & FAMILY\_WISE\_NEGATIVE\_CONTRAST & The contrast is negative under the Bonferroni interval. \\
+P5 & primary & Chapman-Ningbo & AP & 128 & 9 & all registered & pretrained\_M4\_head & pretrained\_M4\_full & -0.040390012 & -0.0459014147 & -0.0350362193 & -0.0480014791 & -0.0330657205 & 10000 & FAMILY\_WISE\_NEGATIVE\_CONTRAST & The contrast is negative under the Bonferroni interval. \\
+P6 & primary & Chapman-Ningbo & AP & 128 & 9 & all registered & pretrained\_M4\_full & pretrained\_flat\_full & -0.0168859377 & -0.0242079901 & -0.00968172858 & -0.0267651306 & -0.00720107924 & 10000 & FAMILY\_WISE\_NEGATIVE\_CONTRAST & The contrast is negative under the Bonferroni interval. \\
+P7 & primary & PTB-XL & AUROC & N/A & 3 & all registered & pretrained\_M4 & scratch\_M4 & 0.00195989746 & -0.000306799538 & 0.00417225318 & -0.00112126165 & 0.00498097933 & 10000 & POSITIVE\_SUPPORT\_NOT\_ESTABLISHED & Positive support was not established under the registered family-wise rule. \\
+S1 & secondary, descriptive & CODE-15\% & AP & 128 & 3 & 16101 & pretrained\_M4\_oracle\_A & pretrained\_M4\_full & -0.0401898224 & -0.0501082063 & -0.0305319309 & N/A & N/A & 10000 & DESCRIPTIVE\_ONLY & Secondary, descriptive; no confirmatory claim. \\
+S2 & secondary, descriptive & Chapman-Ningbo & AP & 128 & 3 & 16101 & pretrained\_M4\_oracle\_A & pretrained\_M4\_full & 0.00129495069 & -0.000634473703 & 0.00322408218 & N/A & N/A & 10000 & DESCRIPTIVE\_ONLY & Secondary, descriptive; no confirmatory claim. \\
+\bottomrule
+\end{tabular}}
+\caption{Seven registered primaries plus S1/S2 secondary, descriptive; Bonferroni fields N/A for secondaries.}
+\end{table}
