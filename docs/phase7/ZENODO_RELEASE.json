@@ -1,0 +1,121 @@
+{
+  "record": 4916206,
+  "doi": "10.5281/zenodo.4916206",
+  "licence": "cc-by-4.0",
+  "files": [
+    {
+      "name": "exams.csv",
+      "size": 35500900,
+      "checksum": "md5:0107516d3f63864498fb77d15799cc95",
+      "url": "https://zenodo.org/api/records/4916206/files/exams.csv/content"
+    },
+    {
+      "name": "exams_part0.zip",
+      "size": 2672786404,
+      "checksum": "md5:2bed0dc753d16beef8c2f7627e2b6ea4",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part0.zip/content"
+    },
+    {
+      "name": "exams_part1.zip",
+      "size": 2668177892,
+      "checksum": "md5:b32446cdb93247d07550509a204a061d",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part1.zip/content"
+    },
+    {
+      "name": "exams_part10.zip",
+      "size": 2672404916,
+      "checksum": "md5:26bf9e387289dabbb140c0453853872b",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part10.zip/content"
+    },
+    {
+      "name": "exams_part11.zip",
+      "size": 2665653597,
+      "checksum": "md5:dd99137b6c199c9558bc2c2b6ae0e4dc",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part11.zip/content"
+    },
+    {
+      "name": "exams_part12.zip",
+      "size": 2674194718,
+      "checksum": "md5:c25b38260fb46edff089fa56eb442ddb",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part12.zip/content"
+    },
+    {
+      "name": "exams_part13.zip",
+      "size": 2667409911,
+      "checksum": "md5:5472ba3186e39bd03e888e486143bf7a",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part13.zip/content"
+    },
+    {
+      "name": "exams_part14.zip",
+      "size": 2671739754,
+      "checksum": "md5:0a0458779f5e795df20cb07db6e50682",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part14.zip/content"
+    },
+    {
+      "name": "exams_part15.zip",
+      "size": 2695359122,
+      "checksum": "md5:cf99b9c54cf7c15b9b683511cd5e6d5a",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part15.zip/content"
+    },
+    {
+      "name": "exams_part16.zip",
+      "size": 2725249232,
+      "checksum": "md5:64c210e19cf1c0abac3e643f88708ebd",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part16.zip/content"
+    },
+    {
+      "name": "exams_part17.zip",
+      "size": 782633664,
+      "checksum": "md5:6e9ac2e36197c4d301df91d7dc6877c0",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part17.zip/content"
+    },
+    {
+      "name": "exams_part2.zip",
+      "size": 2675394813,
+      "checksum": "md5:e2862a75eeb6245b148c6c520245c0e0",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part2.zip/content"
+    },
+    {
+      "name": "exams_part3.zip",
+      "size": 2676107654,
+      "checksum": "md5:623e073c1e1323cb69a219e5f9bedaf3",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part3.zip/content"
+    },
+    {
+      "name": "exams_part4.zip",
+      "size": 2673870870,
+      "checksum": "md5:e5f958b7c31bd82a6bc76fcf6aed5713",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part4.zip/content"
+    },
+    {
+      "name": "exams_part5.zip",
+      "size": 2673013182,
+      "checksum": "md5:2730cb080d03d61681ded6609c18c9d8",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part5.zip/content"
+    },
+    {
+      "name": "exams_part6.zip",
+      "size": 2667377774,
+      "checksum": "md5:4cd7537330f0a62ffcc6cc40c63774eb",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part6.zip/content"
+    },
+    {
+      "name": "exams_part7.zip",
+      "size": 2671653394,
+      "checksum": "md5:aec8d97e8dde9ac15f5c671c168fdfbe",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part7.zip/content"
+    },
+    {
+      "name": "exams_part8.zip",
+      "size": 2666112083,
+      "checksum": "md5:96adb16ee032e4e41528c04fd7b582ee",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part8.zip/content"
+    },
+    {
+      "name": "exams_part9.zip",
+      "size": 2668370881,
+      "checksum": "md5:8d74d7032396298304b51e447b73d40f",
+      "url": "https://zenodo.org/api/records/4916206/files/exams_part9.zip/content"
+    }
+  ]
+}
