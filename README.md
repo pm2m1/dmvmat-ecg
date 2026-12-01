@@ -76,7 +76,7 @@ below are rounded from the committed results; cohorts and endpoints differ.
 | Study | Published finding | Results |
 |---|---|---|
 | Experiment 1: PTB-XL, five classes | Two-seed Five-view AUROC **0.921**, AP **0.814**; Flat **0.917 / 0.807**; larger XResNet **0.930 / 0.828** | [Report](docs/EXPERIMENT_RESULTS.md) |
-| Experiment 2: internal age transfer | At 128 labels, raw selective-A AP **0.797067** versus matched-label Full-F **0.797096**; no selective benefit established | [Locked pilot](docs/phase2/INTERNAL_PILOT_LOCKED_EVALUATION_RESULTS.md) |
+| Experiment 2: internal age transfer | Pre-specified primary at 512 labels: selective A AP 0.798059 vs full fine-tuning (Full-cost) 0.804339; ΔAP −0.006279, 95% CI [−0.009009, −0.003350]: full fine-tuning better; no selective benefit. | [Locked pilot](docs/phase2/INTERNAL_PILOT_LOCKED_EVALUATION_RESULTS.md) |
 | Experiment 3: zero-shot hospital shift | Threshold-free survey of **1,930 CPSC**, **9,013 Chapman–Ningbo**, **2,040 Georgia** ECGs; annotation and signal shifts limit interpretation | [Feasibility results](docs/phase3/CROSS_HOSPITAL_FEASIBILITY.md) |
 | Experiment 4: CPSC adaptation | At 128 labels, full FT AP **0.651** versus selective **0.604**; selective − full **−0.047**, 95% CI **[−0.053, −0.041]** | [Verified V2 results](docs/phase3/PHASE3B_LOCKED_EVALUATION_RESULTS_V2.md) |
 | Phase 4A: 128-label oracle | **1,152 fits**, all 128 masks; full FT ranked **1/128 on A and B**, B AP **0.645089** | [Oracle](docs/phase4/ORACLE_MASK_RESULTS.md) |
