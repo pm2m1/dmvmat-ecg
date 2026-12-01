@@ -1,0 +1,4 @@
+# Isolated optional metrics dependencies; do not replace the Phase 7 environment.
+scikit-survival==0.28.0
+ecos==2.0.14
+numexpr==2.14.2

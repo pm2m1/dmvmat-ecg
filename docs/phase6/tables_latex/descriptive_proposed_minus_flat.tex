@@ -1,0 +1,16 @@
+% Aggregate-only; requires booktabs and graphicx. Fractional counts are means over fits.
+\begin{table}[htbp]
+\centering
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+dataset & metric & budget & difference & CI95 & valid & verdict \\
+\midrule
+CPSC & AP & 128 & 0.020669 & [0.01161971291014422, 0.029525634262237695] & 10000 & Descriptive only; positive95\% interval. \\
+Georgia & AP & 128 & -0.001780 & [-0.011407680918268399, 0.0077005078075101305] & 10000 & Descriptive only; interval includes zero. \\
+Chapman-Ningbo & AP & 128 & 0.001626 & [-0.0050780580761664385, 0.008591434909465942] & 10000 & Descriptive only; interval includes zero. \\
+\bottomrule
+\end{tabular}}
+\caption{Descriptive only, outside the eight-primary family.}
+\end{table}

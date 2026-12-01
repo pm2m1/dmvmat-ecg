@@ -21,6 +21,16 @@ from dmvmat_ecg.phase5_confirm.provider import Provider
 from dmvmat_ecg.phase5_confirm.statistics import analyze, verdict
 
 
+@pytest.fixture(autouse=True)
+def isolate_live_operation_paths(tmp_path, monkeypatch):
+    """Unit tests must not consult the actual consumed test-operation marker."""
+    from dmvmat_ecg.phase5_confirm import contract, provider
+
+    destination = tmp_path / "invented_phase5_operation"
+    monkeypatch.setattr(contract, "RUN", destination)
+    monkeypatch.setattr(provider, "RUN", destination)
+
+
 def test_roster_complete_and_only_source_only_aliases():
     r = roster()
     assert len(r) == 270 and len(set(r.values())) == 190
@@ -42,11 +52,7 @@ def test_fixed_primary_rule(lower, valid, bounds, expected):
     assert verdict(0.01, dict(interval=[lower, 0.02] if bounds else None, valid=valid)) == expected
 
 
-def test_no_test_capability_before_all180_replays(tmp_path, monkeypatch):
-    import dmvmat_ecg.phase5_confirm.contract as contract
-
-    # The completed real operation must never influence this invented fixture.
-    monkeypatch.setattr(contract, "RUN", tmp_path / "invented_run")
+def test_no_test_capability_before_all180_replays():
     s = Scope()
     for count in (0, 108, 179):
         with pytest.raises(PermissionError):

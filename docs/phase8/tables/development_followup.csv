@@ -1,0 +1,3 @@
+split,allocated,N,events,zero_followup,followup_Q25,followup_median,followup_Q75,followup_max,known_3y,events_by_3y,censored_before_3y
+train,149612,145299,5208,25,2.104108,3.460271,5.224653,7.676706,89507,3848,55792
+validation,37404,36294,1326,6,2.112327,3.443833,5.219174,7.676706,22391,992,13903

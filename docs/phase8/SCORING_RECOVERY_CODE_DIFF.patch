@@ -1,0 +1,669 @@
+--- failed-adapter/score.py
++++ src/dmvmat_ecg/phase8/recovery_scoring.py
+@@ -1,4 +1,4 @@
+-"""One-shot mortality scoring, fixed contrasts, and aggregate exports."""
++"""Committed scoring recovery 1: original contrasts and exports, sealed inputs."""
+ 
+ import csv
+ import json
+@@ -7,24 +7,25 @@
+ from fractions import Fraction
+ 
+ import numpy as np
+-from finish import CODE, COMMIT, DEV, OP, RAW, project_test
+-
+-from dmvmat_ecg.phase4.safety import digest, new_json, sha
++
++from dmvmat_ecg.phase4.safety import new_json, sha
+ from dmvmat_ecg.phase6.metrics import strict
+ from dmvmat_ecg.phase7.tables import export
+ from dmvmat_ecg.phase8.bootstrap import WeightedAUC, WeightedC, interval
+-from dmvmat_ecg.phase8.cohort import first_exams
+ from dmvmat_ecg.phase8.data import Development
+ from dmvmat_ecg.phase8.report import BINARY, SURVIVAL, mean_counts
+ from dmvmat_ecg.phase8.safety import DOCS, dependencies
+ from dmvmat_ecg.phase8.survival import (
+     censor_model,
+-    evaluate,
+     horizon_status,
+     ipcw_weights,
+     structured,
+ )
+ from dmvmat_ecg.phase8.train import train_indices
++
++from .recovery_inputs import ORIGINAL_COMMIT
++from .safety import RUN as DEV
++from .sealed_evaluation import evaluate_sealed
+ 
+ PRIMARY = {
+     "P1": ("M4 E2 P-patient", "B0"),
+@@ -197,56 +198,13 @@
+     plt.close(figure)
+ 
+ 
+-def score(scope):
+-    seal = json.loads((OP / "SEALED_NO_LABELS_READ.json").read_text())
+-    manifest_path = OP / "PREDICTION_MANIFEST.json"
+-    manifest = json.loads(manifest_path.read_text())
+-    manifest_hash = sha(manifest_path)
+-    if (
+-        manifest_hash != seal["manifest_sha256"]
+-        or manifest["commit"] != COMMIT
+-        or manifest["unique_prediction_arrays"] != 14
+-    ):
+-        raise PermissionError("Complete prediction seal required before scoring")
+-    if sha(OP / "TEST_SIGNAL_INDEX.json") != manifest["signal_index_sha256"]:
+-        raise PermissionError("Frozen signal row order changed")
+-    signal = json.loads((OP / "TEST_SIGNAL_INDEX.json").read_text())
+-    signal_rows = signal["rows"]
+-    if (
+-        digest([r["exam_id"] for r in signal_rows]) != manifest["row_order_sha256"]
+-        or digest([r["patient_id"] for r in signal_rows]) != manifest["patient_order_sha256"]
+-    ):
+-        raise PermissionError("Prediction row/patient identity differs")
+-    for entry in manifest["entries"]:
+-        if sha(OP / entry["file"]) != entry["sha256"]:
+-            raise PermissionError("Frozen prediction array changed")
+-    if sha(RAW / "exams.csv") != manifest["csv_sha256"]:
+-        raise PermissionError("Frozen outcome/covariate source changed")
+-    if (DOCS / "FINAL_RESULTS_TABLES.md").exists():
+-        raise FileExistsError("Test report already exists")
+-    new_json(
+-        OP / "SCORING_STARTED.json",
+-        dict(
+-            commit=COMMIT,
+-            manifest_sha256=manifest_hash,
+-            started_unix=time.time(),
+-            draws=10000,
+-            seed=98211,
+-            one_shot=True,
+-        ),
+-    )
+-    scope.allow_outcomes()
+-    assignment = json.loads((CODE / "ASSIGNMENT.json").read_text())
+-    # Only invocation that decodes test mortality. No diagnostic columns are selected.
+-    selected, exclusions = first_exams(
+-        project_test(RAW / "exams.csv", assignment, scope, outcomes=True),
+-        sorted(assignment["patients"]["test"]),
+-        {r["exam_id"] for r in signal_rows},
+-    )
+-    new_json(
+-        OP / "MORTALITY_COHORT.json",
+-        dict(rows=selected, exclusions=exclusions, labels_read_once=True),
+-    )
++def run(validated, cohort, development, recovery, protocol_commit, manifest_hash, replay):
++    """Only the driver may call this after whole-roster probability validation."""
++    global DEV
++    DEV = development
++    selected, exclusions = cohort["rows"], cohort["exclusions"]
++    signal_rows = validated.signal_rows
++    manifest = validated.manifest
+     if not selected:
+         raise ValueError("Empty fixed mortality cohort")
+     lookup = {r["exam_id"]: i for i, r in enumerate(signal_rows)}
+@@ -260,33 +218,27 @@
+     training = train_indices(data, benchmark)
+     train_y = structured(data.event[training], data.time[training])
+     predicted = defaultdict(list)
+-    cp_bases = json.loads((DEV / "BASELINES.json").read_text())
+     for entry in manifest["entries"]:
+         name = entry["model"]
+         seed = entry["seed"]
+-        with np.load(OP / entry["file"], allow_pickle=False) as a:
+-            eta, risk3 = a["eta"][ix], a["risk3"][ix]
++        all_eta, all_risk3 = validated.vectors[(name, seed)]
++        eta, risk3 = all_eta[ix], all_risk3[ix]
+         use = np.ones(len(ix), bool)
+         if name == "external_age_gap":
+             use = np.array([r["age_gap"] is not None for r in selected])
+         if not np.isfinite(eta[use]).all() or not np.isfinite(risk3[use]).all():
+             raise ArithmeticError("Nonfinite prediction in fixed scored cohort")
+-        if name in cp_bases:
+-            base = cp_bases[name]["baseline"]
+-        else:
+-            import torch
+-
+-            arch, mode, init = name.split()
+-            base = torch.load(
+-                DEV / "fits" / f"{arch}_{mode}_{init}_{seed}.pt",
+-                map_location="cpu",
+-                weights_only=True,
+-            )["baseline"]
+-        metrics, verified_risk = evaluate(
+-            train_y, event[use], durations[use], eta[use], base, data.horizons, entry["threshold"]
+-        )
+-        if not np.array_equal(risk3[use], verified_risk):
+-            raise ArithmeticError("Frozen 3-year probabilities differ from authenticated baseline")
++        base = validated.baselines[(name, seed)]
++        metrics, _ = evaluate_sealed(
++            train_y,
++            event[use],
++            durations[use],
++            eta[use],
++            base,
++            data.horizons,
++            entry["threshold"],
++            risk3[use],
++        )
+         predicted[name].append(
+             dict(
+                 seed=seed,
+@@ -308,7 +260,7 @@
+     }
+     intervals, contrasts = bootstrap_primary(event, durations, bootstrap_models, train_y)
+     new_json(
+-        OP / "PRIMARY_BOOTSTRAP.json",
++        recovery / "PRIMARY_BOOTSTRAP.json",
+         dict(marginal=intervals, contrasts=contrasts, draws=10000, seed=98211),
+     )
+     count_rows, metric_rows = [], []
+@@ -332,7 +284,7 @@
+                     continue
+                 subevent = event[item["use"]][local]
+                 subtime = durations[item["use"]][local]
+-                metrics, _ = evaluate(
++                metrics, _ = evaluate_sealed(
+                     train_y,
+                     subevent,
+                     subtime,
+@@ -340,6 +292,7 @@
+                     item["base"],
+                     data.horizons,
+                     item["threshold"],
++                    item["risk3"][local],
+                 )
+                 subitems.append(
+                     dict(
+@@ -377,9 +330,9 @@
+                 verdict=verdict,
+             )
+         )
+-    text = "# Phase 8 — single pre-registered mortality test evaluation\n\n"
+-    text += f"Protocol commit: `{COMMIT}`. Prediction manifest SHA-256: `{manifest_hash}`.\n\n"
+-    text += "CODE patients were previously scored for CD in Phase7; mortality was unread until this sealed operation. "
++    text = "# Phase 8 — scoring recovery 1 (disclosed)\n\n"
++    text += f"Recovery amendment commit: `{protocol_commit}`. Original protocol commit: `{ORIGINAL_COMMIT}`. Prediction manifest SHA-256: `{manifest_hash}`.\n\n"
++    text += "CODE patients were previously scored for CD in Phase7. Mortality was first decoded after the original prediction seal in the failed scoring attempt. "
+     text += "The pretrained encoder had unlabelled development-validation ECG exposure; test patients were excluded from SSL. "
+     text += "Three downstream seeds do not estimate independent SSL-seed variability. No tuning or changed thresholds after outcomes.\n\n"
+     text += f"Fixed first-exam mortality cohort: **N={len(selected)}**, observed deaths={int(event.sum())}. "
+@@ -478,9 +431,14 @@
+     text += "![TEST KM curves](figures/test_risk_tertiles.svg)\n\n"
+     text += "Validation risk-tertile cutpoints are unchanged; grouping uses descriptive mean-seed3year risk. "
+     text += "IPCW dynamic AUC differs from ordinary known-status3year AUC/AP; training-only censoring estimates and tau5years retained.\n\n"
+-    replay = json.loads((OP / "REPLAY_COMPLETE.json").read_text())
+     text += f"Replay authentication: {replay['neural_matches']}/12 neural,2/2 deterministic Cox. "
+-    text += "This was the single authorized mortality test-scoring operation. No scientific fit or setting was changed; only exact replay was performed.\n"
++    text += (
++        "The original failed attempt decoded outcomes and computed one model's metrics in memory, "
++        "but no metric values were exported; the author reports that no results were viewed. "
++        "This is scoring recovery 1 (disclosed), using the unchanged cached cohort and sealed predictions. "
++        "No raw mortality CSV re-decoding, model fitting, inference, threshold selection, or replay was performed in this recovery. "
++        "Earlier bitwise replay evidence was reverified.\n"
++    )
+     km_figure(
+         event,
+         durations,
+@@ -489,9 +447,10 @@
+     with (DOCS / "FINAL_RESULTS_TABLES.md").open("x") as f:
+         f.write(text)
+     new_json(
+-        OP / "SCORING_COMPLETE.json",
++        recovery / "SCORING_COMPLETE.json",
+         dict(
+-            commit=COMMIT,
++            commit=protocol_commit,
++            label="scoring recovery 1 (disclosed)",
+             manifest_sha256=manifest_hash,
+             cohort_N=len(selected),
+             deaths=int(event.sum()),
+@@ -502,7 +461,7 @@
+             one_shot=True,
+         ),
+     )
+-    print("PHASE8_SINGLE_SCORING_COMPLETE", flush=True)
++    print("PHASE8_SCORING_RECOVERY_1_COMPLETE", flush=True)
+     for row in contrast_rows:
+         print(
+             row["contrast"],
+--- /dev/null
++++ src/dmvmat_ecg/phase8/sealed_evaluation.py
+@@ -0,0 +1,97 @@
++"""Disclosed recovery: validate generating precision; score frozen probabilities."""
++
++import numpy as np
++from sklearn.metrics import roc_auc_score
++
++from .safety import dependencies
++from .survival import (
++    calibration,
++    censor_model,
++    cindex,
++    classification,
++    ipcw_weights,
++    structured,
++    survival_probability,
++)
++
++
++def validate_generating_probabilities(eta, sealed_risk3, baseline, *, allow_missing=False):
++    """No outcomes accepted. Preserve the generating eta dtype; require exact bits."""
++    eta, sealed_risk3 = np.asarray(eta), np.asarray(sealed_risk3)
++    if (
++        eta.ndim != 1
++        or eta.shape != sealed_risk3.shape
++        or eta.dtype not in (np.dtype("float32"), np.dtype("float64"))
++    ):
++        raise ValueError("Aligned float32/float64 frozen vectors required")
++    if np.isinf(eta).any() or np.isinf(sealed_risk3).any():
++        raise ArithmeticError("Infinite frozen prediction")
++    valid = np.isfinite(eta) & np.isfinite(sealed_risk3)
++    if not np.array_equal(np.isfinite(eta), np.isfinite(sealed_risk3)):
++        raise ArithmeticError("Frozen score/probability missingness differs")
++    if not allow_missing and not valid.all():
++        raise ArithmeticError("Missing primary prediction")
++    if ((sealed_risk3[valid] < 0) | (sealed_risk3[valid] > 1)).any():
++        raise ArithmeticError("Probability outside [0,1]")
++    # Deliberately no astype(float): prediction generation used the stored dtype.
++    generated = 1 - survival_probability(baseline, eta[valid], [3])[:, 0]
++    if generated.dtype != sealed_risk3.dtype or not np.array_equal(generated, sealed_risk3[valid]):
++        raise ArithmeticError("Sealed probabilities fail generating-dtype bitwise validation")
++    return dict(N=len(eta), valid=int(valid.sum()), eta_dtype=str(eta.dtype), bitwise=True)
++
++
++def evaluate_sealed(train, event, time, eta, base, horizons, threshold, sealed_risk3):
++    """Same estimators/settings; frozen risk3 supplies every three-year input.
++
++    Call only after all-roster, outcome-free preflight. No threshold selection,
++    calibration of predictions, or inference is performed here. The calibration
++    slope remains an evaluation statistic. Existing development evaluate() stays
++    unchanged, so historical fits and replay evidence are preserved.
++    """
++    dependencies()
++    from sksurv.metrics import concordance_index_ipcw
++
++    event, time = np.asarray(event, bool), np.asarray(time)
++    eta = np.asarray(eta, float)  # Lossless float32 -> float64 for the original estimators.
++    risk3 = np.asarray(sealed_risk3)
++    if threshold is None or eta.ndim != 1 or risk3.shape != eta.shape:
++        raise ValueError("A frozen validation threshold and aligned sealed vectors are required")
++    if not np.isfinite(eta).all() or not np.isfinite(risk3).all():
++        raise ValueError("Finite scored vectors required")
++    result = dict(
++        Harrell_C=cindex(event, time, eta),
++        Uno_C=float(
++            concordance_index_ipcw(train, structured(event, time), eta, tau=horizons["tau"])[0]
++        ),
++        threshold=threshold,
++        counts=classification(event, time, risk3, threshold),
++    )
++    censor = censor_model(train)
++    for h in (1, 3):
++        if not horizons[f"supported_{h}y"]:
++            result[f"time_AUROC_{h}y"] = None
++            continue
++        cases, controls, w = ipcw_weights(censor, event, time, h)
++        use = cases | controls
++        result[f"time_AUROC_{h}y"] = (
++            float(roc_auc_score(cases[use], eta[use], sample_weight=w[use]))
++            if cases.any() and controls.any()
++            else None
++        )
++    if horizons["supported_3y"]:
++        cases, controls, w = ipcw_weights(censor, event, time, 3)
++        use = cases | controls
++        result["calibration_slope_3y"] = calibration(cases[use], risk3[use], w[use])
++    else:
++        result["calibration_slope_3y"] = None
++    grid = np.array(horizons["ibs_grid"])
++    surv = survival_probability(base, eta, grid)
++    # The grid/formula do not change; its t=3 input must agree with the sealed risk.
++    surv[:, grid == 3] = (1 - risk3)[:, None]
++    brier = []
++    for j, h in enumerate(grid):
++        cases, controls, w = ipcw_weights(censor, event, time, h)
++        error = np.where(cases, surv[:, j] ** 2, np.where(controls, (1 - surv[:, j]) ** 2, 0))
++        brier.append(float(np.mean(error * w)))
++    result["IBS"] = float(np.trapezoid(brier, grid) / (grid[-1] - grid[0]))
++    return result, risk3
+--- /dev/null
++++ src/dmvmat_ecg/phase8/recovery_inputs.py
+@@ -0,0 +1,119 @@
++"""Outcome-free frozen prediction validation for disclosed scoring recovery 1."""
++
++import json
++from dataclasses import dataclass
++from pathlib import Path
++
++import numpy as np
++import torch
++
++from dmvmat_ecg.phase4.safety import digest, sha
++
++from .sealed_evaluation import validate_generating_probabilities
++
++ORIGINAL_COMMIT = "99af645b8719c25c199451585c6ea8ab5bca573f"
++MANIFEST_SHA256 = "7aaf1af07cd5640ea4a76ed44d78591fcb5d2f4fde73b9e63f266ac353ab7af3"
++
++
++@dataclass(frozen=True)
++class ValidatedPredictions:
++    manifest: dict
++    signal_rows: list
++    vectors: dict
++    baselines: dict
++    checks: tuple
++
++
++def confined(path, root):
++    path, root = Path(path).absolute(), Path(root).resolve()
++    if not path.is_relative_to(root) or path.resolve() != path:
++        raise PermissionError("Prediction/checkpoint outside frozen root or symlinked")
++    return path
++
++
++def validate_predictions(operation, development, *, expected_manifest=MANIFEST_SHA256):
++    """Never open MORTALITY_COHORT.json, raw CSV, outcome arrays, or signals."""
++    op, dev = Path(operation), Path(development)
++    manifest_path = confined(op / "PREDICTION_MANIFEST.json", op)
++    if sha(manifest_path) != expected_manifest:
++        raise PermissionError("Original sealed manifest changed")
++    manifest = json.loads(manifest_path.read_text())
++    if (
++        manifest["commit"] != ORIGINAL_COMMIT
++        or manifest["unique_prediction_arrays"] != 14
++        or len(manifest["entries"]) != 14
++    ):
++        raise PermissionError("Original prediction roster incomplete")
++    expected = {
++        (r["model"], r["seed"])
++        for r in json.loads((dev / "TEST_ROSTER.json").read_text())["roster"]
++        if r["model"] != "B0"
++    } | {("B0", "deterministic"), ("external_age_gap", "deterministic")}
++    actual = {(r["model"], r["seed"]) for r in manifest["entries"]}
++    if actual != expected or len(actual) != 14:
++        raise PermissionError("Duplicate or unexpected model/seed entry")
++    if manifest["aliases"] != {f"B0_{s}": "B0" for s in (101, 202, 303)}:
++        raise PermissionError("B0 aliases changed")
++    index_path = confined(op / "TEST_SIGNAL_INDEX.json", op)
++    if sha(index_path) != manifest["signal_index_sha256"]:
++        raise PermissionError("Signal identity index changed")
++    rows = json.loads(index_path.read_text())["rows"]
++    if (
++        digest([r["exam_id"] for r in rows]) != manifest["row_order_sha256"]
++        or digest([r["patient_id"] for r in rows]) != manifest["patient_order_sha256"]
++    ):
++        raise PermissionError("Frozen row/group order changed")
++    reference = json.loads((dev / "BASELINES.json").read_text())
++    vectors, baselines, checks = {}, {}, []
++    for entry in manifest["entries"]:
++        key = (entry["model"], entry["seed"])
++        path = confined(op / entry["file"], op)
++        if sha(path) != entry["sha256"]:
++            raise PermissionError("Frozen prediction bytes changed")
++        with np.load(path, allow_pickle=False) as values:
++            if set(values.files) != {"eta", "risk3"}:
++                raise PermissionError("Unexpected prediction fields")
++            eta, p = values["eta"].copy(), values["risk3"].copy()
++        if len(eta) != len(rows) or entry["N"] != len(rows):
++            raise PermissionError("Prediction row count differs")
++        if entry["model"] in reference:
++            source = reference[entry["model"]]
++            base = source["baseline"]
++            if source["metrics"]["threshold"] != entry["threshold"]:
++                raise PermissionError("Frozen Cox threshold changed")
++        else:
++            arch, mode, init = entry["model"].split()
++            cp = confined(dev / "fits" / f"{arch}_{mode}_{init}_{entry['seed']}.pt", dev)
++            if sha(cp) != entry["source_checkpoint_sha256"]:
++                raise PermissionError("Authenticated best-epoch checkpoint changed")
++            saved = torch.load(cp, map_location="cpu", weights_only=True)
++            base = saved["baseline"]
++            if saved["threshold"] != entry["threshold"]:
++                raise PermissionError("Frozen validation threshold changed")
++        check = validate_generating_probabilities(
++            eta, p, base, allow_missing=entry["model"] == "external_age_gap"
++        )
++        eta.setflags(write=False)
++        p.setflags(write=False)
++        vectors[key], baselines[key] = (eta, p), base
++        checks.append(dict(model=entry["model"], seed=entry["seed"], **check))
++    return ValidatedPredictions(manifest, rows, vectors, baselines, tuple(checks))
++
++
++def load_existing_cohort(path, expected_hash, validated):
++    """First permitted outcome-cache open, after every probability check passed."""
++    if not isinstance(validated, ValidatedPredictions) or len(validated.checks) != 14:
++        raise PermissionError("Complete pre-outcome probability validation required")
++    if not all(r["bitwise"] for r in validated.checks):
++        raise PermissionError("Probability preflight failed")
++    path = Path(path)
++    if sha(path) != expected_hash:
++        raise PermissionError("Existing cohort bytes changed; never reselect or decode CSV")
++    cohort = json.loads(path.read_text())
++    rows = cohort["rows"]
++    if len({r["patient_id"] for r in rows}) != len(rows):
++        raise PermissionError("Cached cohort is not one exam per patient")
++    known = {r["exam_id"]: r["patient_id"] for r in validated.signal_rows}
++    if any(known.get(r["exam_id"]) != r["patient_id"] for r in rows):
++        raise PermissionError("Cached cohort does not match sealed exam/group order")
++    return cohort
+--- /dev/null
++++ src/dmvmat_ecg/phase8/recovery.py
+@@ -0,0 +1,190 @@
++"""One disclosed scoring recovery, locked until a new author-committed CONTINUE.
++
++No training, replay, inference, raw-CSV decoding, or prediction rewriting. The
++original failed attempt and every original artifact remain read-only.
++"""
++
++import argparse
++import json
++import os
++import re
++import subprocess
++import sys
++import time
++from pathlib import Path
++
++from dmvmat_ecg.phase4.safety import new_json, sha
++
++from . import recovery_inputs
++from .safety import DOCS, ROOT, RUN
++
++PREPARATION = ROOT / "private/phase8_scoring_recovery_1_preparation"
++ORIGINAL_OPERATION = RUN / "confirm_99af645"
++RECOVERY_OUTPUT = RUN / "scoring_recovery_1"
++LABEL = "scoring recovery 1 (disclosed)"
++
++
++def command(*args):
++    return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
++
++
++def require_author_commit(commit):
++    if not re.fullmatch("[0-9a-f]{40}", commit) or commit == recovery_inputs.ORIGINAL_COMMIT:
++        raise PermissionError("A NEW author-committed 40-character hash is required")
++    if command("rev-parse", "HEAD") != commit or command("status", "--porcelain"):
++        raise PermissionError("HEAD must match the new author commit with a clean tree")
++    path = "docs/phase8/SCORING_RECOVERY_AMENDMENT.md"
++    if command("show", f"{commit}:{path}") != (ROOT / path).read_text().strip():
++        raise PermissionError("Recovery amendment is not the committed version")
++    from .hashes import verify
++
++    verify()
++    manifest = json.loads((DOCS / "PROTOCOL_HASHES.json").read_text())
++    if manifest.get("test_outcomes_accessed") is not True:
++        raise PermissionError("Recovery must disclose prior outcome access")
++
++
++class RecoveryScope:
++    def __init__(self):
++        self.test_outcomes_allowed = False
++        cohort = ORIGINAL_OPERATION / "MORTALITY_COHORT.json"
++        dependencies = ROOT / "private/phase8_survival_dependencies"
++
++        def audit(event, args):
++            if event == "socket.connect":
++                raise PermissionError("No network during scoring recovery")
++            if event not in {"open", "os.listdir", "os.scandir"} or not args:
++                return
++            if not isinstance(args[0], (str, bytes, os.PathLike)):
++                return
++            p = Path(os.fsdecode(args[0])).absolute()
++            if p == cohort and not self.test_outcomes_allowed:
++                raise PermissionError("Test outcome-cache access before probability validation")
++            if p.is_relative_to(ROOT / "data"):
++                raise PermissionError("Recovery cannot read raw signals or raw outcome CSV")
++            if not p.is_relative_to(ROOT / "private"):
++                return
++            if p.resolve() != p:
++                raise PermissionError("Symlinked private input")
++            if not (p.is_relative_to(RUN) or p.is_relative_to(dependencies)):
++                raise PermissionError("Outside existing Phase8 artifacts")
++            if event == "open" and args[2] & (os.O_WRONLY | os.O_RDWR | os.O_CREAT | os.O_TRUNC):
++                if not p.is_relative_to(RECOVERY_OUTPUT):
++                    raise PermissionError("All original private artifacts are read-only")
++                if p.suffix in {".npy", ".npz", ".pt", ".pth"}:
++                    raise PermissionError("No new/replaced arrays or checkpoints")
++
++        sys.addaudithook(audit)
++
++
++def verify_original_evidence(binding):
++    replay = json.loads((ORIGINAL_OPERATION / "REPLAY_COMPLETE.json").read_text())
++    if (
++        replay["commit"] != recovery_inputs.ORIGINAL_COMMIT
++        or replay["neural_matches"] != 12
++        or not all(replay["baselines"].values())
++        or len(replay["matches"]) != 12
++    ):
++        raise PermissionError("Original bitwise replay evidence incomplete")
++    for match in replay["matches"]:
++        if not all(
++            match[k]
++            for k in (
++                "validation_eta_bitwise",
++                "validation_risk3_bitwise",
++                "train_eta_bitwise",
++                "history_bitwise",
++            )
++        ):
++            raise PermissionError("Original replay mismatch")
++    # Closed fitting roster: recovery modules are new and do not change old fits.
++    frozen = json.loads((RUN / "FITTING_CODE_FREEZE_RECOVERY_1.json").read_text())["files"]
++    if any(sha(ROOT / name) != expected for name, expected in frozen.items()):
++        raise PermissionError("Original numerical fitting code changed")
++    for name, expected in binding["files"].items():
++        p = ROOT / name
++        if p == ORIGINAL_OPERATION / "MORTALITY_COHORT.json":
++            continue  # Do not even open/hash the test outcome cache before preflight.
++        if sha(p) != expected:
++            raise PermissionError("Original failed-operation evidence changed")
++    return replay
++
++
++def execute(commit):
++    require_author_commit(commit)
++    binding = json.loads((PREPARATION / "INPUT_BINDING.json").read_text())
++    if binding["original_manifest_sha256"] != recovery_inputs.MANIFEST_SHA256:
++        raise PermissionError("Wrong preserved prediction seal")
++    if not binding["transient_test_metrics_not_persisted"]:
++        raise PermissionError("Metric non-persistence audit did not pass")
++    if (DOCS / "FINAL_RESULTS_TABLES.md").exists():
++        raise FileExistsError("Test result report already exists")
++    # Exclusive directory consumes this one recovery operation; no automatic retry.
++    RECOVERY_OUTPUT.mkdir(mode=0o700)
++    new_json(
++        RECOVERY_OUTPUT / "STARTED.json",
++        dict(
++            label=LABEL,
++            commit=commit,
++            continuation="CONTINUE " + commit,
++            started_unix=time.time(),
++            original_manifest_sha256=recovery_inputs.MANIFEST_SHA256,
++        ),
++    )
++    scope = RecoveryScope()
++    stage = "verify preserved evidence"
++    try:
++        replay = verify_original_evidence(binding)
++        stage = "whole-roster outcome-free probability validation"
++        validated = recovery_inputs.validate_predictions(ORIGINAL_OPERATION, RUN)
++        new_json(
++            RECOVERY_OUTPUT / "PRE_OUTCOME_VALIDATION_COMPLETE.json",
++            dict(
++                checks=validated.checks,
++                manifest_sha256=recovery_inputs.MANIFEST_SHA256,
++                test_outcome_cache_opened=False,
++                completed_unix=time.time(),
++            ),
++        )
++        print(
++            "SCORING_RECOVERY_1_ORIGINAL_MANIFEST_SHA256",
++            recovery_inputs.MANIFEST_SHA256,
++            flush=True,
++        )
++        stage = "read unchanged existing cohort cache"
++        scope.test_outcomes_allowed = True
++        cohort_path = ORIGINAL_OPERATION / "MORTALITY_COHORT.json"
++        cohort = recovery_inputs.load_existing_cohort(
++            cohort_path, binding["files"][str(cohort_path.relative_to(ROOT))], validated
++        )
++        stage = "one disclosed scoring recovery and exports"
++        from .recovery_scoring import run
++
++        run(
++            validated, cohort, RUN, RECOVERY_OUTPUT, commit, recovery_inputs.MANIFEST_SHA256, replay
++        )
++    except BaseException as error:
++        new_json(
++            RECOVERY_OUTPUT / "FAILED_NO_RETRY.json",
++            dict(
++                label=LABEL,
++                stage=stage,
++                error_type=type(error).__name__,
++                error=str(error),
++                failed_unix=time.time(),
++                no_retry=True,
++            ),
++        )
++        raise
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--commit", required=True)
++    parser.add_argument("--execute-scoring-recovery-1", action="store_true", required=True)
++    args = parser.parse_args()
++    execute(args.commit)
++
++
++if __name__ == "__main__":
++    main()
+--- a/src/dmvmat_ecg/phase8/hashes.py
++++ b/src/dmvmat_ecg/phase8/hashes.py
+@@ -23,6 +23,7 @@
+                 ".csv",
+                 ".tex",
+                 ".svg",
++                ".patch",
+             }:
+                 if "__pycache__" not in p.parts and p != MANIFEST:
+                     paths.add(p)
+@@ -34,11 +35,13 @@
+ 
+ def write():
+     previous_hashes()
++    recovery = (DOCS / "SCORING_RECOVERY_AMENDMENT.md").exists()
+     data = dict(
+-        schema="phase8-public-hashes-v1",
++        schema="phase8-public-hashes-v2-recovery" if recovery else "phase8-public-hashes-v1",
+         files=roster(),
+         self_hash_excluded=True,
+-        test_outcomes_accessed=False,
++        test_outcomes_accessed=recovery,
++        scoring_recovery_authorized=False,
+         part_b_authorized=False,
+         author_commit_required=True,
+         continuation="CONTINUE <40-character hash>",

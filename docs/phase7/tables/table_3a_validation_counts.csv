@@ -1,0 +1,116 @@
+family,architecture,source_seed,role,aggregation,fits,label,TP,TN,FP,FN,N
+scratch,M4,101,"fold9 validation, not test",per seed,1,NORM,847,1046,145,108,2146
+scratch,M4,101,"fold9 validation, not test",per seed,1,MI,419,1440,166,121,2146
+scratch,M4,101,"fold9 validation, not test",per seed,1,STTC,413,1448,170,115,2146
+scratch,M4,101,"fold9 validation, not test",per seed,1,CD,386,1530,121,109,2146
+scratch,M4,101,"fold9 validation, not test",per seed,1,HYP,160,1776,102,108,2146
+scratch,M4,202,"fold9 validation, not test",per seed,1,NORM,871,1015,176,84,2146
+scratch,M4,202,"fold9 validation, not test",per seed,1,MI,402,1480,126,138,2146
+scratch,M4,202,"fold9 validation, not test",per seed,1,STTC,426,1439,179,102,2146
+scratch,M4,202,"fold9 validation, not test",per seed,1,CD,364,1571,80,131,2146
+scratch,M4,202,"fold9 validation, not test",per seed,1,HYP,158,1778,100,110,2146
+scratch,M4,303,"fold9 validation, not test",per seed,1,NORM,867,1009,182,88,2146
+scratch,M4,303,"fold9 validation, not test",per seed,1,MI,413,1461,145,127,2146
+scratch,M4,303,"fold9 validation, not test",per seed,1,STTC,416,1441,177,112,2146
+scratch,M4,303,"fold9 validation, not test",per seed,1,CD,397,1504,147,98,2146
+scratch,M4,303,"fold9 validation, not test",per seed,1,HYP,171,1762,116,97,2146
+scratch,flat,101,"fold9 validation, not test",per seed,1,NORM,855,1001,190,100,2146
+scratch,flat,101,"fold9 validation, not test",per seed,1,MI,438,1410,196,102,2146
+scratch,flat,101,"fold9 validation, not test",per seed,1,STTC,420,1463,155,108,2146
+scratch,flat,101,"fold9 validation, not test",per seed,1,CD,383,1534,117,112,2146
+scratch,flat,101,"fold9 validation, not test",per seed,1,HYP,166,1759,119,102,2146
+scratch,flat,202,"fold9 validation, not test",per seed,1,NORM,867,991,200,88,2146
+scratch,flat,202,"fold9 validation, not test",per seed,1,MI,444,1402,204,96,2146
+scratch,flat,202,"fold9 validation, not test",per seed,1,STTC,424,1435,183,104,2146
+scratch,flat,202,"fold9 validation, not test",per seed,1,CD,363,1558,93,132,2146
+scratch,flat,202,"fold9 validation, not test",per seed,1,HYP,174,1755,123,94,2146
+P-inst,M4,101,"fold9 validation, not test",per seed,1,NORM,860,1033,158,95,2146
+P-inst,M4,101,"fold9 validation, not test",per seed,1,MI,433,1429,177,107,2146
+P-inst,M4,101,"fold9 validation, not test",per seed,1,STTC,436,1433,185,92,2146
+P-inst,M4,101,"fold9 validation, not test",per seed,1,CD,364,1561,90,131,2146
+P-inst,M4,101,"fold9 validation, not test",per seed,1,HYP,150,1810,68,118,2146
+P-inst,M4,202,"fold9 validation, not test",per seed,1,NORM,835,1063,128,120,2146
+P-inst,M4,202,"fold9 validation, not test",per seed,1,MI,402,1490,116,138,2146
+P-inst,M4,202,"fold9 validation, not test",per seed,1,STTC,411,1465,153,117,2146
+P-inst,M4,202,"fold9 validation, not test",per seed,1,CD,378,1537,114,117,2146
+P-inst,M4,202,"fold9 validation, not test",per seed,1,HYP,164,1785,93,104,2146
+P-inst,M4,303,"fold9 validation, not test",per seed,1,NORM,849,1049,142,106,2146
+P-inst,M4,303,"fold9 validation, not test",per seed,1,MI,432,1438,168,108,2146
+P-inst,M4,303,"fold9 validation, not test",per seed,1,STTC,430,1442,176,98,2146
+P-inst,M4,303,"fold9 validation, not test",per seed,1,CD,402,1489,162,93,2146
+P-inst,M4,303,"fold9 validation, not test",per seed,1,HYP,186,1739,139,82,2146
+P-inst,flat,101,"fold9 validation, not test",per seed,1,NORM,855,997,194,100,2146
+P-inst,flat,101,"fold9 validation, not test",per seed,1,MI,411,1445,161,129,2146
+P-inst,flat,101,"fold9 validation, not test",per seed,1,STTC,418,1470,148,110,2146
+P-inst,flat,101,"fold9 validation, not test",per seed,1,CD,371,1531,120,124,2146
+P-inst,flat,101,"fold9 validation, not test",per seed,1,HYP,180,1740,138,88,2146
+P-inst,flat,202,"fold9 validation, not test",per seed,1,NORM,838,1040,151,117,2146
+P-inst,flat,202,"fold9 validation, not test",per seed,1,MI,434,1446,160,106,2146
+P-inst,flat,202,"fold9 validation, not test",per seed,1,STTC,424,1441,177,104,2146
+P-inst,flat,202,"fold9 validation, not test",per seed,1,CD,351,1577,74,144,2146
+P-inst,flat,202,"fold9 validation, not test",per seed,1,HYP,172,1759,119,96,2146
+P-inst,flat,303,"fold9 validation, not test",per seed,1,NORM,834,1032,159,121,2146
+P-inst,flat,303,"fold9 validation, not test",per seed,1,MI,443,1407,199,97,2146
+P-inst,flat,303,"fold9 validation, not test",per seed,1,STTC,429,1424,194,99,2146
+P-inst,flat,303,"fold9 validation, not test",per seed,1,CD,380,1533,118,115,2146
+P-inst,flat,303,"fold9 validation, not test",per seed,1,HYP,148,1815,63,120,2146
+P-patient,M4,101,"fold9 validation, not test",per seed,1,NORM,851,1023,168,104,2146
+P-patient,M4,101,"fold9 validation, not test",per seed,1,MI,447,1424,182,93,2146
+P-patient,M4,101,"fold9 validation, not test",per seed,1,STTC,397,1482,136,131,2146
+P-patient,M4,101,"fold9 validation, not test",per seed,1,CD,392,1527,124,103,2146
+P-patient,M4,101,"fold9 validation, not test",per seed,1,HYP,162,1776,102,106,2146
+P-patient,M4,202,"fold9 validation, not test",per seed,1,NORM,849,1039,152,106,2146
+P-patient,M4,202,"fold9 validation, not test",per seed,1,MI,420,1465,141,120,2146
+P-patient,M4,202,"fold9 validation, not test",per seed,1,STTC,442,1406,212,86,2146
+P-patient,M4,202,"fold9 validation, not test",per seed,1,CD,372,1543,108,123,2146
+P-patient,M4,202,"fold9 validation, not test",per seed,1,HYP,152,1787,91,116,2146
+P-patient,M4,303,"fold9 validation, not test",per seed,1,NORM,865,1010,181,90,2146
+P-patient,M4,303,"fold9 validation, not test",per seed,1,MI,406,1480,126,134,2146
+P-patient,M4,303,"fold9 validation, not test",per seed,1,STTC,421,1436,182,107,2146
+P-patient,M4,303,"fold9 validation, not test",per seed,1,CD,383,1536,115,112,2146
+P-patient,M4,303,"fold9 validation, not test",per seed,1,HYP,159,1800,78,109,2146
+P-patient,flat,101,"fold9 validation, not test",per seed,1,NORM,885,988,203,70,2146
+P-patient,flat,101,"fold9 validation, not test",per seed,1,MI,411,1483,123,129,2146
+P-patient,flat,101,"fold9 validation, not test",per seed,1,STTC,438,1405,213,90,2146
+P-patient,flat,101,"fold9 validation, not test",per seed,1,CD,371,1554,97,124,2146
+P-patient,flat,101,"fold9 validation, not test",per seed,1,HYP,155,1794,84,113,2146
+P-patient,flat,202,"fold9 validation, not test",per seed,1,NORM,834,1034,157,121,2146
+P-patient,flat,202,"fold9 validation, not test",per seed,1,MI,417,1458,148,123,2146
+P-patient,flat,202,"fold9 validation, not test",per seed,1,STTC,420,1446,172,108,2146
+P-patient,flat,202,"fold9 validation, not test",per seed,1,CD,372,1538,113,123,2146
+P-patient,flat,202,"fold9 validation, not test",per seed,1,HYP,194,1691,187,74,2146
+P-patient,flat,303,"fold9 validation, not test",per seed,1,NORM,860,1007,184,95,2146
+P-patient,flat,303,"fold9 validation, not test",per seed,1,MI,405,1453,153,135,2146
+P-patient,flat,303,"fold9 validation, not test",per seed,1,STTC,407,1477,141,121,2146
+P-patient,flat,303,"fold9 validation, not test",per seed,1,CD,393,1518,133,102,2146
+P-patient,flat,303,"fold9 validation, not test",per seed,1,HYP,188,1725,153,80,2146
+scratch,M4,N/A,"fold9 validation, not test",mean,3,NORM,2585/3,3070/3,503/3,280/3,2146
+scratch,M4,N/A,"fold9 validation, not test",mean,3,MI,1234/3,4381/3,437/3,386/3,2146
+scratch,M4,N/A,"fold9 validation, not test",mean,3,STTC,1255/3,4328/3,526/3,329/3,2146
+scratch,M4,N/A,"fold9 validation, not test",mean,3,CD,1147/3,1535,116,338/3,2146
+scratch,M4,N/A,"fold9 validation, not test",mean,3,HYP,163,1772,106,105,2146
+scratch,flat,N/A,"fold9 validation, not test",mean,2,NORM,861,996,195,94,2146
+scratch,flat,N/A,"fold9 validation, not test",mean,2,MI,441,1406,200,99,2146
+scratch,flat,N/A,"fold9 validation, not test",mean,2,STTC,422,1449,169,106,2146
+scratch,flat,N/A,"fold9 validation, not test",mean,2,CD,373,1546,105,122,2146
+scratch,flat,N/A,"fold9 validation, not test",mean,2,HYP,170,1757,121,98,2146
+P-inst,M4,N/A,"fold9 validation, not test",mean,3,NORM,848,3145/3,428/3,107,2146
+P-inst,M4,N/A,"fold9 validation, not test",mean,3,MI,1267/3,4357/3,461/3,353/3,2146
+P-inst,M4,N/A,"fold9 validation, not test",mean,3,STTC,1277/3,4340/3,514/3,307/3,2146
+P-inst,M4,N/A,"fold9 validation, not test",mean,3,CD,1144/3,1529,122,341/3,2146
+P-inst,M4,N/A,"fold9 validation, not test",mean,3,HYP,500/3,1778,100,304/3,2146
+P-inst,flat,N/A,"fold9 validation, not test",mean,3,NORM,2527/3,1023,168,338/3,2146
+P-inst,flat,N/A,"fold9 validation, not test",mean,3,MI,1288/3,4298/3,520/3,332/3,2146
+P-inst,flat,N/A,"fold9 validation, not test",mean,3,STTC,1271/3,1445,173,313/3,2146
+P-inst,flat,N/A,"fold9 validation, not test",mean,3,CD,1102/3,1547,104,383/3,2146
+P-inst,flat,N/A,"fold9 validation, not test",mean,3,HYP,500/3,5314/3,320/3,304/3,2146
+P-patient,M4,N/A,"fold9 validation, not test",mean,3,NORM,855,1024,167,100,2146
+P-patient,M4,N/A,"fold9 validation, not test",mean,3,MI,1273/3,4369/3,449/3,347/3,2146
+P-patient,M4,N/A,"fold9 validation, not test",mean,3,STTC,420,4324/3,530/3,108,2146
+P-patient,M4,N/A,"fold9 validation, not test",mean,3,CD,1147/3,4606/3,347/3,338/3,2146
+P-patient,M4,N/A,"fold9 validation, not test",mean,3,HYP,473/3,5363/3,271/3,331/3,2146
+P-patient,flat,N/A,"fold9 validation, not test",mean,3,NORM,2579/3,3029/3,544/3,286/3,2146
+P-patient,flat,N/A,"fold9 validation, not test",mean,3,MI,411,4394/3,424/3,129,2146
+P-patient,flat,N/A,"fold9 validation, not test",mean,3,STTC,1265/3,4328/3,526/3,319/3,2146
+P-patient,flat,N/A,"fold9 validation, not test",mean,3,CD,1136/3,4610/3,343/3,349/3,2146
+P-patient,flat,N/A,"fold9 validation, not test",mean,3,HYP,179,5210/3,424/3,89,2146

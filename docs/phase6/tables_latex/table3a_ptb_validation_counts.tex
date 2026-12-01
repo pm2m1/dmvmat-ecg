@@ -1,0 +1,43 @@
+% Aggregate-only; requires booktabs and graphicx. Fractional counts are means over fits.
+\begin{table}[htbp]
+\centering
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+variant & label & aggregation & N & TP & TN & FP & FN \\
+\midrule
+Base & NORM & mean over 3 fits & 2146 & 868 & 2932/3 & 641/3 & 87 \\
+Base & MI & mean over 3 fits & 2146 & 1223/3 & 4294/3 & 524/3 & 397/3 \\
+Base & STTC & mean over 3 fits & 2146 & 421 & 4312/3 & 542/3 & 107 \\
+Base & CD & mean over 3 fits & 2146 & 1132/3 & 4589/3 & 364/3 & 353/3 \\
+Base & HYP & mean over 3 fits & 2146 & 488/3 & 5251/3 & 383/3 & 316/3 \\
++M1 & NORM & mean over 3 fits & 2146 & 883 & 2954/3 & 619/3 & 72 \\
++M1 & MI & mean over 3 fits & 2146 & 449 & 1386 & 220 & 91 \\
++M1 & STTC & mean over 3 fits & 2146 & 421 & 1442 & 176 & 107 \\
++M1 & CD & mean over 3 fits & 2146 & 366 & 4663/3 & 290/3 & 129 \\
++M1 & HYP & mean over 3 fits & 2146 & 174 & 5321/3 & 313/3 & 94 \\
++M1-M2 & NORM & mean over 3 fits & 2146 & 2563/3 & 1024 & 167 & 302/3 \\
++M1-M2 & MI & mean over 3 fits & 2146 & 1282/3 & 4316/3 & 502/3 & 338/3 \\
++M1-M2 & STTC & mean over 3 fits & 2146 & 1247/3 & 4372/3 & 482/3 & 337/3 \\
++M1-M2 & CD & mean over 3 fits & 2146 & 376 & 4645/3 & 308/3 & 119 \\
++M1-M2 & HYP & mean over 3 fits & 2146 & 170 & 5299/3 & 335/3 & 98 \\
++M1-M3 & NORM & mean over 3 fits & 2146 & 863 & 3062/3 & 511/3 & 92 \\
++M1-M3 & MI & mean over 3 fits & 2146 & 420 & 4369/3 & 449/3 & 120 \\
++M1-M3 & STTC & mean over 3 fits & 2146 & 1249/3 & 1451 & 167 & 335/3 \\
++M1-M3 & CD & mean over 3 fits & 2146 & 1153/3 & 4613/3 & 340/3 & 332/3 \\
++M1-M3 & HYP & mean over 3 fits & 2146 & 161 & 1778 & 100 & 107 \\
++M1-M4 & NORM & mean over 3 fits & 2146 & 2585/3 & 3070/3 & 503/3 & 280/3 \\
++M1-M4 & MI & mean over 3 fits & 2146 & 1234/3 & 4381/3 & 437/3 & 386/3 \\
++M1-M4 & STTC & mean over 3 fits & 2146 & 1255/3 & 4328/3 & 526/3 & 329/3 \\
++M1-M4 & CD & mean over 3 fits & 2146 & 1147/3 & 1535 & 116 & 338/3 \\
++M1-M4 & HYP & mean over 3 fits & 2146 & 163 & 1772 & 106 & 105 \\
++M1-M5 & NORM & mean over 3 fits & 2146 & 864 & 3052/3 & 521/3 & 91 \\
++M1-M5 & MI & mean over 3 fits & 2146 & 1258/3 & 1454 & 152 & 362/3 \\
++M1-M5 & STTC & mean over 3 fits & 2146 & 1246/3 & 4363/3 & 491/3 & 338/3 \\
++M1-M5 & CD & mean over 3 fits & 2146 & 1133/3 & 4634/3 & 319/3 & 352/3 \\
++M1-M5 & HYP & mean over 3 fits & 2146 & 167 & 5339/3 & 295/3 & 101 \\
+\bottomrule
+\end{tabular}}
+\caption{Table3a — PTB fold9 ablation counts; validation, not test.}
+\end{table}

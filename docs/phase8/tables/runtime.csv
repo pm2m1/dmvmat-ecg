@@ -1,0 +1,21 @@
+model,seed,selected_epoch,runtime_seconds
+M4 E1 scratch,101,3,3914.39246
+M4 E1 scratch,202,5,5009.76597
+M4 E1 scratch,303,4,3926.0688
+M4 E1 P-patient,101,3,3272.11636
+M4 E1 P-patient,202,3,3425.1846
+M4 E1 P-patient,303,4,3703.73655
+M4 E2 scratch,101,6,4875.73035
+M4 E2 scratch,202,5,4104.67167
+M4 E2 scratch,303,4,5149.55062
+M4 E2 P-patient,101,5,5878.67167
+M4 E2 P-patient,202,6,4798.59555
+M4 E2 P-patient,303,5,4236.81551
+flat E2 scratch,101,5,2004.22995
+flat E2 scratch,202,5,2029.70188
+flat E2 scratch,303,5,2019.49461
+flat E2 P-patient,101,3,1550.96336
+flat E2 P-patient,202,7,2357.31884
+flat E2 P-patient,303,5,2002.00929
+B0,deterministic,N/A,0
+external_age_gap,deterministic,N/A,0

@@ -1,0 +1,4 @@
+partition,assigned_patients,eligible_first_exams,excluded,deaths
+ssl,163639,158887,4752,5762
+pool,23377,22706,671,772
+locked test,46754,NOT_ACCESSED,NOT_ACCESSED,NOT_ACCESSED

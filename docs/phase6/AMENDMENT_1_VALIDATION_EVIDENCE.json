@@ -1,0 +1,425 @@
+{
+  "schema": "phase6-amendment1-aggregate-evidence-v1",
+  "validation_only": true,
+  "original_M6_decision": "DO_NOT_INCLUDE",
+  "original_CPSC_A_delta": -0.005446,
+  "collapse_diagnostic": [
+    {
+      "architecture": "M4",
+      "seed": 15101,
+      "target": "CPSC",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8787954494983142,
+      "STTC_AUROC": 0.6054284545859734,
+      "macro_AUROC": 0.7421119520421438,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M4",
+      "seed": 15101,
+      "target": "Chapman-Ningbo",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8797039347505704,
+      "STTC_AUROC": 0.6095240720914453,
+      "macro_AUROC": 0.7446140034210078,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M4",
+      "seed": 15101,
+      "target": "Georgia",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8815814709385662,
+      "STTC_AUROC": 0.5945920694508902,
+      "macro_AUROC": 0.7380867701947282,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M4",
+      "seed": 15102,
+      "target": "Chapman-Ningbo",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8926977974279773,
+      "STTC_AUROC": 0.6052477205300103,
+      "macro_AUROC": 0.7489727589789938,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M4",
+      "seed": 15103,
+      "target": "CPSC",
+      "best_epoch": 10,
+      "CD_AUROC": 0.8848381382108895,
+      "STTC_AUROC": 0.6022319124266916,
+      "macro_AUROC": 0.7435350253187906,
+      "early_epoch_flag": false,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M4",
+      "seed": 15103,
+      "target": "Chapman-Ningbo",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8832413492015424,
+      "STTC_AUROC": 0.6246000493189543,
+      "macro_AUROC": 0.7539206992602483,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M4",
+      "seed": 15103,
+      "target": "Georgia",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8715389235459189,
+      "STTC_AUROC": 0.6182046675335775,
+      "macro_AUROC": 0.7448717955397481,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M5",
+      "seed": 15102,
+      "target": "Georgia",
+      "best_epoch": 35,
+      "CD_AUROC": 0.8577476127026427,
+      "STTC_AUROC": 0.8133400113035367,
+      "macro_AUROC": 0.8355438120030897,
+      "early_epoch_flag": false,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M5",
+      "seed": 15103,
+      "target": "CPSC",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8684740476046273,
+      "STTC_AUROC": 0.6454181619346507,
+      "macro_AUROC": 0.7569461047696391,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    },
+    {
+      "architecture": "M5",
+      "seed": 15103,
+      "target": "Chapman-Ningbo",
+      "best_epoch": 2,
+      "CD_AUROC": 0.8716884450770193,
+      "STTC_AUROC": 0.6312290068969953,
+      "macro_AUROC": 0.7514587259870074,
+      "early_epoch_flag": true,
+      "low_AUROC_flag": true
+    }
+  ],
+  "validation_128_mean_AB": [
+    {
+      "dataset": "CPSC",
+      "method": "Base/MAT",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.5599060626428167,
+      "macro_AUROC": 0.7880615783761171
+    },
+    {
+      "dataset": "CPSC",
+      "method": "M4 original full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6422152963904318,
+      "macro_AUROC": 0.8359205921851374
+    },
+    {
+      "dataset": "CPSC",
+      "method": "M4 aligned full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.5755314577231907,
+      "macro_AUROC": 0.7542120420312806
+    },
+    {
+      "dataset": "CPSC",
+      "method": "M5 aligned full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6228957174527315,
+      "macro_AUROC": 0.7958331113397785
+    },
+    {
+      "dataset": "CPSC",
+      "method": "M5 placebo full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6314498632584736,
+      "macro_AUROC": 0.8287031427882839
+    },
+    {
+      "dataset": "CPSC",
+      "method": "M4 placebo full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6605132386982996,
+      "macro_AUROC": 0.8437679009793878
+    },
+    {
+      "dataset": "CPSC",
+      "method": "Flat",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6475036714086034,
+      "macro_AUROC": 0.8337137671548874
+    },
+    {
+      "dataset": "Georgia",
+      "method": "Base/MAT",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6622761344778832,
+      "macro_AUROC": 0.8180744010692393
+    },
+    {
+      "dataset": "Georgia",
+      "method": "M4 original full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6674242346822583,
+      "macro_AUROC": 0.840246619638696
+    },
+    {
+      "dataset": "Georgia",
+      "method": "M4 aligned full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6000380262323863,
+      "macro_AUROC": 0.7542191890267284
+    },
+    {
+      "dataset": "Georgia",
+      "method": "M5 aligned full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.663054151706855,
+      "macro_AUROC": 0.8239725057306271
+    },
+    {
+      "dataset": "Georgia",
+      "method": "M5 placebo full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6807873905332411,
+      "macro_AUROC": 0.8405550182888653
+    },
+    {
+      "dataset": "Georgia",
+      "method": "M4 placebo full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.6853769994900608,
+      "macro_AUROC": 0.8439742945951038
+    },
+    {
+      "dataset": "Georgia",
+      "method": "Flat",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.7031255871738687,
+      "macro_AUROC": 0.8417714706348144
+    },
+    {
+      "dataset": "Chapman-Ningbo",
+      "method": "Base/MAT",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.514272974105,
+      "macro_AUROC": 0.8213544352269574
+    },
+    {
+      "dataset": "Chapman-Ningbo",
+      "method": "M4 original full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.5626949603597873,
+      "macro_AUROC": 0.8629564497218989
+    },
+    {
+      "dataset": "Chapman-Ningbo",
+      "method": "M4 aligned full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.44953567492046315,
+      "macro_AUROC": 0.7358502840223019
+    },
+    {
+      "dataset": "Chapman-Ningbo",
+      "method": "M5 aligned full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.5154051995192231,
+      "macro_AUROC": 0.8069485237090023
+    },
+    {
+      "dataset": "Chapman-Ningbo",
+      "method": "M5 placebo full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.5513782712701962,
+      "macro_AUROC": 0.8522553691968819
+    },
+    {
+      "dataset": "Chapman-Ningbo",
+      "method": "M4 placebo full",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.5753292494061072,
+      "macro_AUROC": 0.8704552830487606
+    },
+    {
+      "dataset": "Chapman-Ningbo",
+      "method": "Flat",
+      "budget": 128,
+      "episodes": 9,
+      "splits": [
+        "A",
+        "B"
+      ],
+      "macro_AP": 0.5891346948580934,
+      "macro_AUROC": 0.8636462170613233
+    }
+  ],
+  "replay_estimate": {
+    "methods": {
+      "Base": {
+        "fits": 81,
+        "recorded_timing_fits": 81,
+        "unrecorded_timing_fits": 0,
+        "recorded_worker_hours": 2.2715360469095565,
+        "estimated_worker_hours": 2.2715360469095565,
+        "donor_low_worker_hours": 2.2715360469095565,
+        "donor_high_worker_hours": 2.2715360469095565
+      },
+      "Flat CNN": {
+        "fits": 81,
+        "recorded_timing_fits": 81,
+        "unrecorded_timing_fits": 0,
+        "recorded_worker_hours": 0.22281630167789343,
+        "estimated_worker_hours": 0.22281630167789343,
+        "donor_low_worker_hours": 0.22281630167789343,
+        "donor_high_worker_hours": 0.22281630167789343
+      },
+      "Five-view": {
+        "fits": 81,
+        "recorded_timing_fits": 27,
+        "unrecorded_timing_fits": 54,
+        "recorded_worker_hours": 0.24172592840247994,
+        "estimated_worker_hours": 0.5763388600651848,
+        "donor_low_worker_hours": 0.44165083298783026,
+        "donor_high_worker_hours": 0.8307221334017555
+      },
+      "Transfer Proposed": {
+        "fits": 81,
+        "recorded_timing_fits": 54,
+        "unrecorded_timing_fits": 27,
+        "recorded_worker_hours": 0.3155996656125515,
+        "estimated_worker_hours": 0.4829061314439039,
+        "donor_low_worker_hours": 0.4155621179052266,
+        "donor_high_worker_hours": 0.6100977681121892
+      }
+    },
+    "source_training_fits": 0,
+    "source_checkpoints_to_authenticate": 31,
+    "target_replay_fits": 324,
+    "workers": 3,
+    "threads_per_worker": 4,
+    "estimated_target_wall_hours": 1.184532446698846,
+    "donor_range_target_wall_hours": [
+      1.117188433160169,
+      1.3117240833671315
+    ],
+    "overhead": "Hashing, source fold-9 prediction authentication, bundle I/O and bootstrap/reporting overhead not separately timed; add overhead. Not a guaranteed ETA or confidence interval.",
+    "imputation": "Missing runtimes estimated using median recorded same-architecture/same-budget validation fit; donor minimum/maximum give a sensitivity range. Reused fits are not zero-cost replays."
+  },
+  "collapse_diagnostic_does_not_exclude_fits": true
+}

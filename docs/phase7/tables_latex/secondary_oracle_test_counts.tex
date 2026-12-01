@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllllllll}
+\toprule
+dataset & model & budget & source\_seed & draw\_seed & aggregation & fits & physical\_N & label & TP & TN & FP & FN & N \\
+\midrule
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & 15101 & 16101 & per episode & 1 & 18025 & CD & 1052 & 15271 & 1056 & 646 & 18025 \\
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & 15101 & 16101 & per episode & 1 & 18025 & STTC & 2308 & 12356 & 1668 & 1693 & 18025 \\
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & 15102 & 16101 & per episode & 1 & 18025 & CD & 956 & 15627 & 700 & 742 & 18025 \\
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & 15102 & 16101 & per episode & 1 & 18025 & STTC & 2475 & 11825 & 2199 & 1526 & 18025 \\
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & 15103 & 16101 & per episode & 1 & 18025 & CD & 988 & 15574 & 753 & 710 & 18025 \\
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & 15103 & 16101 & per episode & 1 & 18025 & STTC & 2369 & 11999 & 2025 & 1632 & 18025 \\
+CODE-15\% & pretrained\_M4\_oracle\_A & 128 & 15101 & 16101 & per episode & 1 & 66746 & CD\_strict & 1192 & 61395 & 1403 & 2756 & 66746 \\
+CODE-15\% & pretrained\_M4\_oracle\_A & 128 & 15102 & 16101 & per episode & 1 & 66746 & CD\_strict & 1521 & 61079 & 1719 & 2427 & 66746 \\
+CODE-15\% & pretrained\_M4\_oracle\_A & 128 & 15103 & 16101 & per episode & 1 & 66746 & CD\_strict & 1542 & 60381 & 2417 & 2406 & 66746 \\
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & mean & 16101 & mean & 3 & 18025 & CD & 2996/3 & 46472/3 & 2509/3 & 2098/3 & 18025 \\
+Chapman-Ningbo & pretrained\_M4\_oracle\_A & 128 & mean & 16101 & mean & 3 & 18025 & STTC & 2384 & 12060 & 1964 & 1617 & 18025 \\
+CODE-15\% & pretrained\_M4\_oracle\_A & 128 & mean & 16101 & mean & 3 & 66746 & CD\_strict & 4255/3 & 182855/3 & 5539/3 & 7589/3 & 66746 \\
+\bottomrule
+\end{tabular}}
+\caption{S1/S2 count appendix: secondary, descriptive; three episodes only, not nine.}
+\end{table}
