@@ -1,0 +1,45 @@
+scope,model,seed,threshold,TP,TN,FP,FN,N,censored_before_3y
+TEST normal,M4 E1 P-patient,101,0.0334956477,118,6617,1254,120,8109,9756
+TEST normal,M4 E1 P-patient,202,0.0371004345,97,7021,850,141,8109,9756
+TEST normal,M4 E1 P-patient,303,0.0258554806,128,6451,1420,110,8109,9756
+TEST normal,M4 E1 P-patient,mean over seeds,per-fit validation thresholds,343/3,20089/3,3524/3,371/3,8109,9756
+TEST normal,M4 E2 scratch,101,0.027926801,142,6390,1481,96,8109,9756
+TEST normal,M4 E2 scratch,202,0.037748789,110,6938,933,128,8109,9756
+TEST normal,M4 E2 scratch,303,0.0391674196,117,6661,1210,121,8109,9756
+TEST normal,M4 E2 scratch,mean over seeds,per-fit validation thresholds,123,6663,1208,115,8109,9756
+TEST normal,M4 E2 P-patient,101,0.0237779114,127,6674,1197,111,8109,9756
+TEST normal,M4 E2 P-patient,202,0.019217152,147,6241,1630,91,8109,9756
+TEST normal,M4 E2 P-patient,303,0.0321572213,123,6736,1135,115,8109,9756
+TEST normal,M4 E2 P-patient,mean over seeds,per-fit validation thresholds,397/3,19651/3,3962/3,317/3,8109,9756
+TEST normal,flat E2 P-patient,101,0.0307963513,127,6605,1266,111,8109,9756
+TEST normal,flat E2 P-patient,202,0.0313275987,123,6695,1176,115,8109,9756
+TEST normal,flat E2 P-patient,303,0.0362471502,109,6915,956,129,8109,9756
+TEST normal,flat E2 P-patient,mean over seeds,per-fit validation thresholds,359/3,20215/3,3398/3,355/3,8109,9756
+TEST normal,B0,101,0.0316807844,162,6151,1720,76,8109,9756
+TEST normal,B0,202,0.0316807844,162,6151,1720,76,8109,9756
+TEST normal,B0,303,0.0316807844,162,6151,1720,76,8109,9756
+TEST normal,B0,deterministic,per-fit validation thresholds,162,6151,1720,76,8109,9756
+TEST normal,external_age_gap,deterministic,0.0300153151,145,3828,4043,93,8109,9756
+TEST normal,external_age_gap,deterministic,per-fit validation thresholds,145,3828,4043,93,8109,9756
+TEST abnormal,M4 E1 P-patient,101,0.0334956477,783,11998,6894,158,19833,7644
+TEST abnormal,M4 E1 P-patient,202,0.0371004345,736,13255,5637,205,19833,7644
+TEST abnormal,M4 E1 P-patient,303,0.0258554806,817,11557,7335,124,19833,7644
+TEST abnormal,M4 E1 P-patient,mean over seeds,per-fit validation thresholds,2336/3,12270,6622,487/3,19833,7644
+TEST abnormal,M4 E2 scratch,101,0.027926801,794,11835,7057,147,19833,7644
+TEST abnormal,M4 E2 scratch,202,0.037748789,755,13150,5742,186,19833,7644
+TEST abnormal,M4 E2 scratch,303,0.0391674196,782,12331,6561,159,19833,7644
+TEST abnormal,M4 E2 scratch,mean over seeds,per-fit validation thresholds,777,37316/3,19360/3,164,19833,7644
+TEST abnormal,M4 E2 P-patient,101,0.0237779114,790,12353,6539,151,19833,7644
+TEST abnormal,M4 E2 P-patient,202,0.019217152,815,11346,7546,126,19833,7644
+TEST abnormal,M4 E2 P-patient,303,0.0321572213,778,12629,6263,163,19833,7644
+TEST abnormal,M4 E2 P-patient,mean over seeds,per-fit validation thresholds,2383/3,36328/3,20348/3,440/3,19833,7644
+TEST abnormal,flat E2 P-patient,101,0.0307963513,788,12151,6741,153,19833,7644
+TEST abnormal,flat E2 P-patient,202,0.0313275987,767,12840,6052,174,19833,7644
+TEST abnormal,flat E2 P-patient,303,0.0362471502,739,13551,5341,202,19833,7644
+TEST abnormal,flat E2 P-patient,mean over seeds,per-fit validation thresholds,2294/3,38542/3,18134/3,529/3,19833,7644
+TEST abnormal,B0,101,0.0316807844,764,11860,7032,177,19833,7644
+TEST abnormal,B0,202,0.0316807844,764,11860,7032,177,19833,7644
+TEST abnormal,B0,303,0.0316807844,764,11860,7032,177,19833,7644
+TEST abnormal,B0,deterministic,per-fit validation thresholds,764,11860,7032,177,19833,7644
+TEST abnormal,external_age_gap,deterministic,0.0300153151,538,8969,9923,403,19833,7644
+TEST abnormal,external_age_gap,deterministic,per-fit validation thresholds,538,8969,9923,403,19833,7644

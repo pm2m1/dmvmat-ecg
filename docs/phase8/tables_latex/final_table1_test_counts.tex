@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllll}
+\toprule
+scope & model & seed & threshold & TP & TN & FP & FN & N & censored\_before\_3y \\
+\midrule
+TEST & M4 E1 P-patient & 101 & 0.0334956477 & 901 & 18615 & 8148 & 278 & 27942 & 17400 \\
+TEST & M4 E1 P-patient & 202 & 0.0371004345 & 833 & 20276 & 6487 & 346 & 27942 & 17400 \\
+TEST & M4 E1 P-patient & 303 & 0.0258554806 & 945 & 18008 & 8755 & 234 & 27942 & 17400 \\
+TEST & M4 E1 P-patient & mean over seeds & per-fit validation thresholds & 893 & 56899/3 & 23390/3 & 286 & 27942 & 17400 \\
+TEST & M4 E2 scratch & 101 & 0.027926801 & 936 & 18225 & 8538 & 243 & 27942 & 17400 \\
+TEST & M4 E2 scratch & 202 & 0.037748789 & 865 & 20088 & 6675 & 314 & 27942 & 17400 \\
+TEST & M4 E2 scratch & 303 & 0.0391674196 & 899 & 18992 & 7771 & 280 & 27942 & 17400 \\
+TEST & M4 E2 scratch & mean over seeds & per-fit validation thresholds & 900 & 57305/3 & 22984/3 & 279 & 27942 & 17400 \\
+TEST & M4 E2 P-patient & 101 & 0.0237779114 & 917 & 19027 & 7736 & 262 & 27942 & 17400 \\
+TEST & M4 E2 P-patient & 202 & 0.019217152 & 962 & 17587 & 9176 & 217 & 27942 & 17400 \\
+TEST & M4 E2 P-patient & 303 & 0.0321572213 & 901 & 19365 & 7398 & 278 & 27942 & 17400 \\
+TEST & M4 E2 P-patient & mean over seeds & per-fit validation thresholds & 2780/3 & 55979/3 & 24310/3 & 757/3 & 27942 & 17400 \\
+TEST & flat E2 P-patient & 101 & 0.0307963513 & 915 & 18756 & 8007 & 264 & 27942 & 17400 \\
+TEST & flat E2 P-patient & 202 & 0.0313275987 & 890 & 19535 & 7228 & 289 & 27942 & 17400 \\
+TEST & flat E2 P-patient & 303 & 0.0362471502 & 848 & 20466 & 6297 & 331 & 27942 & 17400 \\
+TEST & flat E2 P-patient & mean over seeds & per-fit validation thresholds & 2653/3 & 58757/3 & 21532/3 & 884/3 & 27942 & 17400 \\
+TEST & B0 & 101 & 0.0316807844 & 926 & 18011 & 8752 & 253 & 27942 & 17400 \\
+TEST & B0 & 202 & 0.0316807844 & 926 & 18011 & 8752 & 253 & 27942 & 17400 \\
+TEST & B0 & 303 & 0.0316807844 & 926 & 18011 & 8752 & 253 & 27942 & 17400 \\
+TEST & B0 & deterministic & per-fit validation thresholds & 926 & 18011 & 8752 & 253 & 27942 & 17400 \\
+TEST & external\_age\_gap & deterministic & 0.0300153151 & 683 & 12797 & 13966 & 496 & 27942 & 17400 \\
+TEST & external\_age\_gap & deterministic & per-fit validation thresholds & 683 & 12797 & 13966 & 496 & 27942 & 17400 \\
+\bottomrule
+\end{tabular}}
+\caption{TEST: 3-year mortality counts per model/seed and seed means.}
+\end{table}
