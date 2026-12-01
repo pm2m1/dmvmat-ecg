@@ -23,6 +23,7 @@ def roster():
                 ".csv",
                 ".tex",
                 ".svg",
+                ".patch",
             }:
                 if "__pycache__" not in p.parts and p != MANIFEST:
                     paths.add(p)
@@ -34,11 +35,13 @@ def roster():
 
 def write():
     previous_hashes()
+    recovery = (DOCS / "SCORING_RECOVERY_AMENDMENT.md").exists()
     data = dict(
-        schema="phase8-public-hashes-v1",
+        schema="phase8-public-hashes-v2-recovery" if recovery else "phase8-public-hashes-v1",
         files=roster(),
         self_hash_excluded=True,
-        test_outcomes_accessed=False,
+        test_outcomes_accessed=recovery,
+        scoring_recovery_authorized=False,
         part_b_authorized=False,
         author_commit_required=True,
         continuation="CONTINUE <40-character hash>",
