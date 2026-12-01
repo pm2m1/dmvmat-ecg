@@ -1,0 +1,57 @@
+model,seed,subgroup,threshold,TP,TN,FP,FN,N,censored_before_3y
+M4 E1 scratch,101,normal,0.0413131025,90,5371,813,91,6365,7909
+M4 E1 scratch,202,normal,0.0298640951,101,4989,1195,80,6365,7909
+M4 E1 scratch,303,normal,0.0393896693,85,5351,833,96,6365,7909
+M4 E1 scratch,101,abnormal,0.0413131025,628,10168,5047,183,16026,5994
+M4 E1 scratch,202,abnormal,0.0298640951,687,9012,6203,124,16026,5994
+M4 E1 scratch,303,abnormal,0.0393896693,618,10354,4861,193,16026,5994
+M4 E1 P-patient,101,normal,0.0334956477,105,5224,960,76,6365,7909
+M4 E1 P-patient,202,normal,0.0371004345,84,5539,645,97,6365,7909
+M4 E1 P-patient,303,normal,0.0258554806,106,5091,1093,75,6365,7909
+M4 E1 P-patient,101,abnormal,0.0334956477,660,9592,5623,151,16026,5994
+M4 E1 P-patient,202,abnormal,0.0371004345,620,10623,4592,191,16026,5994
+M4 E1 P-patient,303,abnormal,0.0258554806,690,9198,6017,121,16026,5994
+M4 E2 scratch,101,normal,0.027926801,113,5070,1114,68,6365,7909
+M4 E2 scratch,202,normal,0.037748789,87,5482,702,94,6365,7909
+M4 E2 scratch,303,normal,0.0391674196,106,5246,938,75,6365,7909
+M4 E2 scratch,101,abnormal,0.027926801,685,9571,5644,126,16026,5994
+M4 E2 scratch,202,abnormal,0.037748789,641,10516,4699,170,16026,5994
+M4 E2 scratch,303,abnormal,0.0391674196,659,9922,5293,152,16026,5994
+M4 E2 P-patient,101,normal,0.0237779114,105,5276,908,76,6365,7909
+M4 E2 P-patient,202,normal,0.019217152,132,4940,1244,49,6365,7909
+M4 E2 P-patient,303,normal,0.0321572213,107,5303,881,74,6365,7909
+M4 E2 P-patient,101,abnormal,0.0237779114,672,9934,5281,139,16026,5994
+M4 E2 P-patient,202,abnormal,0.019217152,714,9143,6072,97,16026,5994
+M4 E2 P-patient,303,abnormal,0.0321572213,669,10101,5114,142,16026,5994
+flat E2 scratch,101,normal,0.0283108118,95,5370,814,86,6365,7909
+flat E2 scratch,202,normal,0.0344091398,104,5234,950,77,6365,7909
+flat E2 scratch,303,normal,0.0323138584,106,5167,1017,75,6365,7909
+flat E2 scratch,101,abnormal,0.0283108118,650,10138,5077,161,16026,5994
+flat E2 scratch,202,abnormal,0.0344091398,689,9728,5487,122,16026,5994
+flat E2 scratch,303,abnormal,0.0323138584,665,9929,5286,146,16026,5994
+flat E2 P-patient,101,normal,0.0307963513,107,5223,961,74,6365,7909
+flat E2 P-patient,202,normal,0.0313275987,104,5314,870,77,6365,7909
+flat E2 P-patient,303,normal,0.0362471502,94,5476,708,87,6365,7909
+flat E2 P-patient,101,abnormal,0.0307963513,686,9667,5548,125,16026,5994
+flat E2 P-patient,202,abnormal,0.0313275987,667,10235,4980,144,16026,5994
+flat E2 P-patient,303,abnormal,0.0362471502,634,10864,4351,177,16026,5994
+B0,deterministic,normal,0.0316807844,120,4879,1305,61,6365,7909
+B0,deterministic,abnormal,0.0316807844,660,9621,5594,151,16026,5994
+external_age_gap,deterministic,normal,0.0300153151,101,3019,3165,80,6365,7909
+external_age_gap,deterministic,abnormal,0.0300153151,472,7338,7877,339,16026,5994
+M4 E1 scratch,mean over seeds,normal,per-fit validation thresholds,92,5237,947,89,6365,7909
+M4 E1 scratch,mean over seeds,abnormal,per-fit validation thresholds,1933/3,29534/3,16111/3,500/3,16026,5994
+M4 E1 P-patient,mean over seeds,normal,per-fit validation thresholds,295/3,15854/3,2698/3,248/3,6365,7909
+M4 E1 P-patient,mean over seeds,abnormal,per-fit validation thresholds,1970/3,29413/3,16232/3,463/3,16026,5994
+M4 E2 scratch,mean over seeds,normal,per-fit validation thresholds,102,5266,918,79,6365,7909
+M4 E2 scratch,mean over seeds,abnormal,per-fit validation thresholds,1985/3,10003,5212,448/3,16026,5994
+M4 E2 P-patient,mean over seeds,normal,per-fit validation thresholds,344/3,5173,1011,199/3,6365,7909
+M4 E2 P-patient,mean over seeds,abnormal,per-fit validation thresholds,685,9726,5489,126,16026,5994
+flat E2 scratch,mean over seeds,normal,per-fit validation thresholds,305/3,5257,927,238/3,6365,7909
+flat E2 scratch,mean over seeds,abnormal,per-fit validation thresholds,668,29795/3,15850/3,143,16026,5994
+flat E2 P-patient,mean over seeds,normal,per-fit validation thresholds,305/3,16013/3,2539/3,238/3,6365,7909
+flat E2 P-patient,mean over seeds,abnormal,per-fit validation thresholds,1987/3,30766/3,14879/3,446/3,16026,5994
+B0,deterministic,normal,per-fit validation thresholds,120,4879,1305,61,6365,7909
+B0,deterministic,abnormal,per-fit validation thresholds,660,9621,5594,151,16026,5994
+external_age_gap,deterministic,normal,per-fit validation thresholds,101,3019,3165,80,6365,7909
+external_age_gap,deterministic,abnormal,per-fit validation thresholds,472,7338,7877,339,16026,5994
