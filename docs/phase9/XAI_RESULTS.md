@@ -3541,3 +3541,19 @@ ST means sinus tachycardia. These are associations in a death-enriched validatio
 CD T-wave net IG mass is 0.003745269974 [0.002927733707, 0.004608026921] relative to the zero baseline. Its class-minus-NORM contrast is -0.002745693039 [-0.003746400698, -0.001692332864]. Signs and null intervals are retained; negative attribution is not a causal protective effect.
 
 Raw enrichment is not an independent clinical explanation. Consider class-vs-NORM differences only alongside sanity checks, uncertainty and the correction above. Validation refit C-indices do not correct optimism.
+
+## Phase 9d (illustrative figures)
+
+**Illustrative, validation only; specified after Phase 9/9b/9c results.**
+
+These triptychs reuse the original Phase 9 M5 seed101 Grad-CAM arrays and the exact fixed `confident_1` selection (stable highest-probability true positive; original case-selection seed99103). No model forward pass, attribution, training or test access was performed. All recorded seed101 array hashes, the source checkpoint and the fold9 signal/order hashes were verified before rendering. MI is omitted because its CAM sanity check failed.
+
+Each image shows the first four seconds of physical-mV ECG, its lead-group view CAM and a 50%-opacity overlay. The displayed four-second CAM is min-max scaled independently per case to 0–1; colours are not comparable attribution magnitudes between cases. Constant maps display zero. ECG diagnosis is multilabel: the title identifies the illustrated true/predicted output, not necessarily the only positive class. Probabilities are the original saved sigmoid scores, not new inference.
+
+The maps belong to limb (II), V1–V3 (V1) or V4–V6 (V5) views, not independently localised lead explanations. The footer's validated finding refers to the previously tested lead/view importance at its stated scope; it does not validate anatomical localisation, individual-case timing or causal mechanisms. Phase 9c's method-dependent timing and class-vs-NORM controls remain applicable.
+
+- NORM, lead II: [SVG](figures/triptych/diagnosis_NORM_confident_1_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_NORM_confident_1_triptych.png).
+- STTC, lead V5: [SVG](figures/triptych/diagnosis_STTC_confident_1_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_STTC_confident_1_triptych.png).
+- CD, lead V1: [SVG](figures/triptych/diagnosis_CD_confident_1_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_CD_confident_1_triptych.png).
+- HYP, lead V5: [SVG](figures/triptych/diagnosis_HYP_confident_1_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_HYP_confident_1_triptych.png).
+- Four-row report figure: [SVG](figures/triptych/diagnosis_four_class_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_four_class_triptych.png).

@@ -1,5 +1,5 @@
 {
-  "schema": "phase9-through-9c-public-only-v3",
+  "schema": "phase9-through-9d-public-only-v4",
   "author_commit_required": true,
   "publication_approval_claimed": false,
   "phase9_original_commit": "11a1e8e33383c139c66df839d07665c95a5c9909",
@@ -10,9 +10,10 @@
     "docs/phase9/PHASE9B_VALIDATION_REPORT.md": "67a8908ed28e1cb948fe1261eae738dcb946e698d8f17ab6312c493cdc46cf89",
     "docs/phase9/PHASE9C_ANALYSIS_PLAN.md": "78514158039008f36bc54987b2085da8d3e7f9e18cba696c5c0b5ebb612411f6",
     "docs/phase9/PHASE9C_VALIDATION_REPORT.md": "bad0be1bd663a451a51194b5c8e776eb757a603ce18266fb8271275feff53296",
+    "docs/phase9/PHASE9D_VALIDATION_REPORT.md": "f3f39781ab9d6f55bbf07353c62de5b7a01b8810764408206c2393d5af1001e7",
     "docs/phase9/VALIDATION_REPORT.md": "1c2a7415830f9310c20ad8ca9c4489d86718bc22274fece0a891dd7a208df388",
     "docs/phase9/XAI_ANALYSIS_PLAN.md": "68e22e979ea8ff1875630f921f84c128445932bdff79c8170ff2e6dd438bc1f0",
-    "docs/phase9/XAI_RESULTS.md": "3eec4d163f0a2b4425ba234743ccca5da0286a0c71b1666aea1e05ce24ef40fe",
+    "docs/phase9/XAI_RESULTS.md": "75f7b2f7eb324ee90a2b2f1367cba4a12f573b4edce0ed1db23158d1bd3452ae",
     "docs/phase9/figures/beat_averaged_saliency.svg": "68e1d398e382e3c5033e4dc311ad39e8c489ab20038a246d0d41d0ef62eada9f",
     "docs/phase9/figures/cases/README.md": "76ab880ad4a43ef41dfbeaa2f72156adee019a65f505fd8b3033c0d03f09e9af",
     "docs/phase9/figures/cases/diagnosis_CD_confident_1.svg": "a502a4455b6f3500fbcdbbc349d9edefb4f6c6a5cf7cd817dd3fcd7c27ff4a37",
@@ -27,6 +28,16 @@
     "docs/phase9/figures/prognosis_segment_enrichment.svg": "9373840ab3ff06726a4b69eb86ba0c69ca044a740a7fb418e2c75be1d5a6ff61",
     "docs/phase9/figures/prognosis_view_importance.svg": "b49450d11075cef99556ac44add93624372dff0f82d0b2dd16548308bece1239",
     "docs/phase9/figures/sanity_randomisation.svg": "26b0f613f5fb6eae3dc02f6ba992d80575b56330216d963703981110f7d30159",
+    "docs/phase9/figures/triptych/diagnosis_CD_confident_1_triptych.png": "a8136113201c1debe9e6760e4f714e0dd46463a76c54eb57e9c3d476cce1989c",
+    "docs/phase9/figures/triptych/diagnosis_CD_confident_1_triptych.svg": "9ef9b1110af0ed250f7416b0e45cb9aa387cb990d33dd260bb6ee7433f2097f2",
+    "docs/phase9/figures/triptych/diagnosis_HYP_confident_1_triptych.png": "d03c1244efc29199c86e09832d5d39af01f6deb2706bcae730e4cf29cc35a636",
+    "docs/phase9/figures/triptych/diagnosis_HYP_confident_1_triptych.svg": "749b9262e29e6ebc79449021cd008c3780ed68a449ac574681ec7233565f3000",
+    "docs/phase9/figures/triptych/diagnosis_NORM_confident_1_triptych.png": "7aa24aa8b66019985c639dc441967e6f6e24a86263233742faaf6b50d143c475",
+    "docs/phase9/figures/triptych/diagnosis_NORM_confident_1_triptych.svg": "3b87a3dd48065cc96015eb765a8f25acad8114cec504e114e9bcbf01df6578eb",
+    "docs/phase9/figures/triptych/diagnosis_STTC_confident_1_triptych.png": "618c0c9da5c9729d3958e4cc6fa723560c3a98d796354d913c175edd240cdb03",
+    "docs/phase9/figures/triptych/diagnosis_STTC_confident_1_triptych.svg": "42bf7c9ecde9be6076119525f1e34d59d99d1d5b41ed21e8b6eadaaca35db226",
+    "docs/phase9/figures/triptych/diagnosis_four_class_triptych.png": "a882a32aaf20ae2e04953f1803dde662737b2b5b90e1b78b939478df6b530706",
+    "docs/phase9/figures/triptych/diagnosis_four_class_triptych.svg": "45078f2385f7a4b69f90443b14baf9e907943e088b23b0e70bf140d02c53d0dd",
     "docs/phase9/tables/DELINEATION_COVERAGE.csv": "ab9816e2d2202682bb18ae5526c300a66ba29b6321482fea68c4c1ba065b1b02",
     "docs/phase9/tables/EXECUTION_SUMMARY.csv": "e0c3558e4352311ac64f8b83e80330034c1ebdd98ced123babe7b92479c491e0",
     "docs/phase9/tables/LOCAL_CASE_FIGURE_INDEX.csv": "7cf71818f29a87c565661b8cfc752a9e76c6cbf326461b9167a6c737450ad967",
@@ -86,6 +97,8 @@
     "src/dmvmat_ecg/phase9c/run.py": "736f57f743f2cc175cbf4d1992248acbb017cba235590a3b8d5c5ed94b7beab4",
     "src/dmvmat_ecg/phase9c/selection.py": "bb33f652ca847a63d566d8ac59425f424bfba53dfc1fb404a117e151a998e15d",
     "src/dmvmat_ecg/phase9c/statistics.py": "6e0c66d4959c05b1cfe3873471c9a5fdf352fc37720a6aa560d49fbb880e55fe",
+    "src/dmvmat_ecg/phase9d/__init__.py": "e1e01e91747f0406736ae7e688d417cabd6187cdc6eed029030c3db65c35068b",
+    "src/dmvmat_ecg/phase9d/triptych.py": "a3fbb13fb67b25c4b3039daddc0e76db8179c01d53adc99f15ec47e34423d0b2",
     "tests/phase9/test_phase9_reporting.py": "a2954a18a9444644ed89bc65e671c48ef3d524bc841d9f26feb20ff08b69a317",
     "tests/phase9/test_xai.py": "6d6bf735a0735d7ef60eba906f624b72891a9a00e3b18431dd310ac8a9d04b8d",
     "tests/phase9b/test_phase9b_figures.py": "843777e639f202f751a26a518eb51bd15671afa62ff26d5d9a1c40dcb06f4481",
@@ -93,6 +106,9 @@
     "tests/phase9c/test_phase9c_controls.py": "5d289213dca9e7887eaa0f20b1354191764b983a2e4033c6b1368316cbb5a2be",
     "tests/phase9c/test_phase9c_native.py": "c1a9364746650f8f69e47912557d7bf3652895ba967ec7e17c2918feefa480a0",
     "tests/phase9c/test_phase9c_reporting.py": "628cf05b1d2acddb48ec5ac006fcd07937417c34715ed10493785afb1438768d",
-    "tests/phase9c/test_phase9c_statistics.py": "461ecb8476eb31186a428da8582bdf350fb883ca52c540ed13f45ce17b322413"
-  }
+    "tests/phase9c/test_phase9c_statistics.py": "461ecb8476eb31186a428da8582bdf350fb883ca52c540ed13f45ce17b322413",
+    "tests/phase9d/test_triptych.py": "240cb3f83c764618ac1c52b90a5e1112f57ef8093a0ea0185a697c7089df7802"
+  },
+  "phase9d": "illustrative, validation only; specified after Phase 9/9b/9c results",
+  "phase9d_base_commit": "089cfbe02f9e4e6f0e862fe15db0adf312705f2d"
 }
