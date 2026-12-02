@@ -1,0 +1,40 @@
+asset,model,seed,selection,location,sanity
+diagnosis_NORM_confident_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_NORM_confident_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_NORM_confident_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_NORM_random_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_NORM_random_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_NORM_random_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_MI_confident_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,FAIL/UNSUPPORTED: do not interpret map
+diagnosis_MI_confident_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,FAIL/UNSUPPORTED: do not interpret map
+diagnosis_MI_confident_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,FAIL/UNSUPPORTED: do not interpret map
+diagnosis_MI_random_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,FAIL/UNSUPPORTED: do not interpret map
+diagnosis_MI_random_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,FAIL/UNSUPPORTED: do not interpret map
+diagnosis_MI_random_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,FAIL/UNSUPPORTED: do not interpret map
+diagnosis_STTC_confident_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_STTC_confident_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_STTC_confident_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_STTC_random_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_STTC_random_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_STTC_random_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_CD_confident_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_CD_confident_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_CD_confident_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_CD_random_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_CD_random_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_CD_random_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_HYP_confident_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_HYP_confident_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_HYP_confident_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_HYP_random_1.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_HYP_random_2.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+diagnosis_HYP_random_3.svg,M5,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_high_risk_death_1.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_high_risk_death_2.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_high_risk_death_3.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_low_risk_survivor_1.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_low_risk_survivor_2.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_low_risk_survivor_3.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_high_risk_normal_ECG_1.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_high_risk_normal_ECG_2.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
+prognosis_high_risk_normal_ECG_3.svg,E2,101,fixed rule seed99103,gitignored local case figures,PASS
