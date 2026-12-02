@@ -1,0 +1,3 @@
+group,survival_N,observed_deaths,known_3y_N,deaths_by_3y,negative_3y,censored_before_3y
+padded,28024,1000,18171,703,17468,9853
+unpadded,17318,609,9771,476,9295,7547

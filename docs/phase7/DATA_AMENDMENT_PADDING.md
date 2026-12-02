@@ -1,0 +1,9 @@
+# CODE padding data amendment — disclosed, no historical recomputation
+
+The [label-blind audit](PADDING_AUDIT.md) found that the centred-length shortcut could retain raw joint-zero margins inside a nominal 4,000-sample window. The maximal joint exact-zero rule can therefore identify original model inputs with less than ten seconds of observed native signal. The original [draft](DATA_AMENDMENT_PADDING_DRAFT.md), audit, preprocessing, caches, models and Phase 7-8 primary results are preserved unchanged. No corrected signals, models or predictions are substituted.
+
+Phase 7-8 comparisons used identical original inputs across the compared models. The scope includes the audited SSL/pool/development data and the now-authorized Phase 8 test signal flags; no other locked test signals were opened for this sensitivity.
+
+The author committed the post-hoc secondary protocol at `3d65756dac9685df6e482df15113d7e170fe89e6` after the padding audit and known mortality results. The sealed flag-manifest hash is `66ae11ce53c7c05f8a67f7dffb2ca911571db4dddeab7490e4847f040d06cfe6`; the original prediction-manifest hash is `7aaf1af07cd5640ea4a76ed44d78591fcb5d2f4fde73b9e63f266ac353ab7af3`.
+
+Fixed secondary verdict: **not shown in unpadded ECGs**. Unpadded P1 difference 0.012831699, 95% CI [-0.00278997098532682, 0.028559520612376793], adjusted 98.75% CI [-0.00793039674642645, 0.032817639372514855]. All P1-P4 subgroup estimates, descriptive interactions and saved validation frequency-ablation results, including null findings, are in [PADDING_SENSITIVITY_RESULTS.md](../phase8/PADDING_SENSITIVITY_RESULTS.md). This is subgroup scoring of unchanged sealed predictions, not a rerun or revision of the historical primary evaluation. It does not identify a causal padding effect or establish how retraining on corrected data would perform.

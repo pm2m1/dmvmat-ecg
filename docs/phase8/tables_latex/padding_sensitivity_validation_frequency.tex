@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllll}
+\toprule
+group & seed & N & deaths & baseline\_C & frequency\_ablated\_C & delta\_C & lower95 & upper95 & valid \\
+\midrule
+padded & 101 & 3258 & 826 & 0.774049176 & 0.759275871 & 0.0147733045 & N/A & N/A & N/A \\
+padded & 202 & 3258 & 826 & 0.77332829 & 0.761611456 & 0.0117168333 & N/A & N/A & N/A \\
+padded & 303 & 3258 & 826 & 0.778541475 & 0.759703323 & 0.0188381519 & N/A & N/A & N/A \\
+padded & mean over seeds & 3258 & 826 & 0.775306314 & 0.760196884 & 0.0151094299 & 0.00706874125 & 0.023175814 & 10000 \\
+unpadded & 101 & 2068 & 500 & 0.766153709 & 0.716013805 & 0.0501399037 & N/A & N/A & N/A \\
+unpadded & 202 & 2068 & 500 & 0.773651681 & 0.726174873 & 0.0474768076 & N/A & N/A & N/A \\
+unpadded & 303 & 2068 & 500 & 0.765936396 & 0.716650897 & 0.0492854993 & N/A & N/A & N/A \\
+unpadded & mean over seeds & 2068 & 500 & 0.768580595 & 0.719613192 & 0.0489674035 & 0.0373359698 & 0.0608291547 & 10000 \\
+\bottomrule
+\end{tabular}}
+\caption{VALIDATION ONLY: original death-enriched sample, saved E2 frequency-embedding ablation; 95\% paired intervals.}
+\end{table}

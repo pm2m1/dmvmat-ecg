@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllllll}
+\toprule
+group & contrast & left & right & difference & lower95 & upper95 & lower9875 & upper9875 & valid & requested & interpretation \\
+\midrule
+padded & P1 & M4 E2 P-patient & B0 & 0.0222994644 & 0.0104864111 & 0.0341252112 & 0.00745184763 & 0.0376408221 & 10000 & 10000 & post-hoc secondary; no new confirmatory claim \\
+padded & P2 & M4 E1 P-patient & B0 & 0.00895453322 & -0.00449442837 & 0.0224917925 & -0.007801245 & 0.0262871969 & 10000 & 10000 & post-hoc secondary; no new confirmatory claim \\
+padded & P3 & M4 E2 P-patient & M4 E2 scratch & 0.00809426129 & 0.00279495325 & 0.0133517153 & 0.00144071638 & 0.0146977676 & 10000 & 10000 & post-hoc secondary; no new confirmatory claim \\
+padded & P4 & M4 E2 P-patient & flat E2 P-patient & 0.00429055551 & -0.00144905085 & 0.00998374764 & -0.00316335913 & 0.0114315449 & 10000 & 10000 & post-hoc secondary; no new confirmatory claim \\
+unpadded & P1 & M4 E2 P-patient & B0 & 0.0128316995 & -0.00278997099 & 0.0285595206 & -0.00793039675 & 0.0328176394 & 10000 & 10000 & not shown in unpadded ECGs \\
+unpadded & P2 & M4 E1 P-patient & B0 & 0.00525885906 & -0.0119972408 & 0.0227061244 & -0.0168888193 & 0.0276833126 & 10000 & 10000 & post-hoc secondary; no new confirmatory claim \\
+unpadded & P3 & M4 E2 P-patient & M4 E2 scratch & 0.0090127904 & 0.00222259775 & 0.015987493 & 0.000334442272 & 0.0178344664 & 10000 & 10000 & post-hoc secondary; no new confirmatory claim \\
+unpadded & P4 & M4 E2 P-patient & flat E2 P-patient & -0.00156948446 & -0.011007468 & 0.00783911268 & -0.0139169405 & 0.0103411269 & 10000 & 10000 & post-hoc secondary; no new confirmatory claim \\
+padded\_minus\_unpadded & P1 & M4 E2 P-patient & B0 & 0.00946776493 & -0.0106228324 & 0.0289177527 & -0.015182834 & 0.034374016 & 10000 & 10000 & descriptive interaction \\
+padded\_minus\_unpadded & P2 & M4 E1 P-patient & B0 & 0.00369567416 & -0.0186801439 & 0.0257541827 & -0.0243395256 & 0.0316915391 & 10000 & 10000 & descriptive interaction \\
+padded\_minus\_unpadded & P3 & M4 E2 P-patient & M4 E2 scratch & -0.000918529109 & -0.00966958011 & 0.00771874037 & -0.0120633475 & 0.0101618023 & 10000 & 10000 & descriptive interaction \\
+padded\_minus\_unpadded & P4 & M4 E2 P-patient & flat E2 P-patient & 0.00586003997 & -0.00513477888 & 0.0170479156 & -0.00833693082 & 0.0204273293 & 10000 & 10000 & descriptive interaction \\
+\bottomrule
+\end{tabular}}
+\caption{Original P1-P4 within subgroups and padded-minus-unpadded interactions; 95\% and 98.75\% intervals.}
+\end{table}
