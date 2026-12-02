@@ -3557,3 +3557,34 @@ The maps belong to limb (II), V1–V3 (V1) or V4–V6 (V5) views, not independen
 - CD, lead V1: [SVG](figures/triptych/diagnosis_CD_confident_1_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_CD_confident_1_triptych.png).
 - HYP, lead V5: [SVG](figures/triptych/diagnosis_HYP_confident_1_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_HYP_confident_1_triptych.png).
 - Four-row report figure: [SVG](figures/triptych/diagnosis_four_class_triptych.svg) · [300-dpi PNG](figures/triptych/diagnosis_four_class_triptych.png).
+
+## Phase 9e (illustrative prognosis figures)
+
+**Illustrative, validation only; specified after Phase 9/9b/9c results.**
+
+Three fixed first cases from the original Phase 9 groups are shown for E2 P-patient seed 101: Top third of predicted risk (≥ 0.033093) death case, Bottom third (≤ 0.005933) survivor case and Top third of predicted risk (≥ 0.033093) normal-ECG case. The original seed 99103 stream is replayed, including the preceding diagnosis random selections, to retain the exact cases. The tertiles come from the death-enriched validation sample: all 1,326 validation deaths plus 4,000 sampled survivors. The displayed cut-offs are saved 3-year probability quantiles; their memberships were checked to be identical to the original saved log-risk tertiles. These relative ranks are not clinical risk categories. No replacement cases are selected.
+
+Time panels show physical-mV V5 for the first 4 seconds with the original V4–V6-view CAM. Frequency panels show the actual input spectrum (mean of 12 source-normalised, Hann-windowed log1p amplitude spectra, 0.5–40 Hz), not raw power or mV/Hz. This spectrum and its existing 396-bin CAM describe the full original 10-second input, not a new FFT of the cropped trace. The dashed marker is the previously saved NeuroKit2 heart rate divided by 60, not a harmonic or a newly detected peak. Each displayed time/frequency map is independently min-max scaled to 0–1 per case; constant maps display zero. Colour magnitudes cannot be compared across cases or rows.
+
+Title probabilities are the existing hash-verified Phase 8 development-validation 3-year mortality predictions from the same E2 checkpoint, aligned by original validation indices; log-risk is not passed through a sigmoid. Outcomes are projected only for the existing Phase 9 validation sample. A censored observation is never relabelled as a confirmed 3-year survivor. Titles omit age, sex, identifiers and dates.
+
+All 472 original M5/E2 seed 101 saved-array hashes were verified before use (M5 outputs are needed only to replay the preceding selection RNG), together with both checkpoint hashes, the original development inputs, the selected cohort binding, the saved validation-prediction file and heart-rate cache. No checkpoint was instantiated as a model. No forward pass, attribution, training, fitting, test data or test scoring was used. The existing E2 time-CAM sanity gate passes. Frequency CAM has incomplete randomisation support: only 67.1875% of final-stage record/seed correlations are defined (the defined subset has median absolute correlation 0.1602, 95% CI 0.1390–0.2045). Frequency panels are explicitly marked and must not be treated as separately validated explanations. The footer's frequency-importance statement refers to Phase 9's aggregate embedding-ablation evidence, not a conclusion from these three examples. None establishes causal or individual-lead explanations.
+
+Time-domain Grad-CAM is zero (no positive evidence in the V4–V6 view); kept under the fixed selection rule. This describes the displayed first four seconds of the fixed death case.
+
+- Top third of predicted risk (≥ 0.033093), death case: [SVG](figures/triptych/prognosis_high_risk_death_1_triptych.svg) · [300-dpi PNG](figures/triptych/prognosis_high_risk_death_1_triptych.png).
+- Bottom third (≤ 0.005933), survivor case: [SVG](figures/triptych/prognosis_low_risk_survivor_1_triptych.svg) · [300-dpi PNG](figures/triptych/prognosis_low_risk_survivor_1_triptych.png).
+- Top third of predicted risk (≥ 0.033093), normal ECG: [SVG](figures/triptych/prognosis_high_risk_normal_ECG_1_triptych.svg) · [300-dpi PNG](figures/triptych/prognosis_high_risk_normal_ECG_1_triptych.png).
+- Combined three-case figure: [SVG](figures/triptych/prognosis_three_case_triptych.svg) · [300-dpi PNG](figures/triptych/prognosis_three_case_triptych.png).
+
+### Phase 9e label correction
+
+Observed 3-year mortality in Phase 8 development data is **4.33%**: 4,840/111,898 participants with known 3-year status across the published development train and validation cohorts. The 69,695 participants censored before 3 years are excluded from this descriptive denominator. This is a crude known-status proportion, not a censoring-adjusted Kaplan–Meier estimate or a population baseline. Source: [published development follow-up counts](../phase8/tables/development_followup.csv).
+
+Each footer's risk ratio is the illustrated case's saved predicted 3-year risk divided by the bottom-third case's saved predicted risk; it is not an observed cohort relative risk. Cut-offs and displayed probabilities are rounded. Historical filenames retain the original group names to preserve links; no cases, signals, maps or predictions were changed.
+
+| Fixed case | Predicted risk ratio vs bottom-third case shown |
+|---|---:|
+| Top third of predicted risk (≥ 0.033093), death | 12.40× |
+| Bottom third (≤ 0.005933), survivor | 1.00× |
+| Top third of predicted risk (≥ 0.033093), normal ECG | 11.70× |
