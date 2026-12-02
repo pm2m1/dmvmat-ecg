@@ -1,0 +1,63 @@
+% Aggregate validation-only results; booktabs and longtable required.
+\begin{longtable}{lllllllllllll}
+\toprule
+section & subset & N & events\_n & flag & flagged\_n & value & unit & CI95\_low & CI95\_high & finite\_bootstrap & detail & seed \\
+\midrule
+\endhead
+sample\_accounting & all & 5326 & 1326 & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A \\
+sample\_accounting & died\_by\_3y & 992 & 992 & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A \\
+sample\_accounting & alive\_at\_3y & 2781 & 334 & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A \\
+sample\_accounting & censored\_before\_3y & 1553 & 0 & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A \\
+sample\_accounting & finite\_age\_sex & 5326 & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A & N/A \\
+quality\_summary & all & 5326 & N/A & any\_lead\_flat & 3294 & 0.6184754037 & proportion & N/A & N/A & N/A & N/A & N/A \\
+quality\_summary & all & 5326 & N/A & at\_least\_3\_leads\_flat & 3261 & 0.6122793842 & proportion & N/A & N/A & N/A & N/A & N/A \\
+quality\_summary & start\_edge & 5326 & N/A & any\_lead\_flat & 3273 & 0.6145324822 & proportion & N/A & N/A & N/A & N/A & N/A \\
+quality\_summary & end\_edge & 5326 & N/A & any\_lead\_flat & 3273 & 0.6145324822 & proportion & N/A & N/A & N/A & N/A & N/A \\
+quality\_summary & any\_edge & 5326 & N/A & any\_lead\_flat & 3273 & 0.6145324822 & proportion & N/A & N/A & N/A & N/A & N/A \\
+quality\_summary & any\_internal & 5326 & N/A & any\_lead\_flat & 74 & 0.01389410439 & proportion & N/A & N/A & N/A & N/A & N/A \\
+quality\_summary & edge\_and\_internal & 5326 & N/A & any\_lead\_flat & 53 & 0.009951182876 & proportion & N/A & N/A & N/A & N/A & N/A \\
+longest\_flat\_run & mean & 5326 & N/A & N/A & N/A & 0.8221273 & seconds & N/A & N/A & N/A & N/A & N/A \\
+longest\_flat\_run & median & 5326 & N/A & N/A & N/A & 1.24 & seconds & N/A & N/A & N/A & N/A & N/A \\
+longest\_flat\_run & maximum & 5326 & N/A & N/A & N/A & 10 & seconds & N/A & N/A & N/A & N/A & N/A \\
+prevalence & died\_by\_3y & 992 & N/A & any\_lead\_flat & 589 & 0.59375 & proportion & 0.563281972 & 0.6250032451 & 1000 & N/A & N/A \\
+prevalence & alive\_at\_3y & 2781 & N/A & any\_lead\_flat & 1829 & 0.6576770946 & proportion & 0.6400811559 & 0.6745892431 & 1000 & N/A & N/A \\
+death\_minus\_alive\_prevalence & N/A & N/A & N/A & any\_lead\_flat & N/A & -0.06392709457 & proportion\_difference & -0.1007498863 & -0.02873590749 & 1000 & deaths\_N=992;alive\_N=2781 & N/A \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & any\_lead\_flat & N/A & 0.02193005277 & logrisk\_difference & -0.03814691797 & 0.0780021902 & 1000 & N/A & 101 \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & any\_lead\_flat & N/A & -0.221976942 & logrisk\_difference & -0.278746257 & -0.1659895561 & 1000 & N/A & 202 \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & any\_lead\_flat & N/A & -0.1205015971 & logrisk\_difference & -0.1726261071 & -0.06858078632 & 1000 & N/A & 303 \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & any\_lead\_flat & N/A & -0.1068494954 & logrisk\_difference & -0.1610933538 & -0.05454165464 & 1000 & N/A & mean over seeds \\
+prevalence & died\_by\_3y & 992 & N/A & at\_least\_3\_leads\_flat & 580 & 0.5846774194 & proportion & 0.5534838077 & 0.615795883 & 1000 & N/A & N/A \\
+prevalence & alive\_at\_3y & 2781 & N/A & at\_least\_3\_leads\_flat & 1814 & 0.6522833513 & proportion & 0.6348507534 & 0.6690233474 & 1000 & N/A & N/A \\
+death\_minus\_alive\_prevalence & N/A & N/A & N/A & at\_least\_3\_leads\_flat & N/A & -0.06760593196 & proportion\_difference & -0.1040428916 & -0.03350213873 & 1000 & deaths\_N=992;alive\_N=2781 & N/A \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & at\_least\_3\_leads\_flat & N/A & 0.01497240201 & logrisk\_difference & -0.04375539134 & 0.07186925539 & 1000 & N/A & 101 \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & at\_least\_3\_leads\_flat & N/A & -0.2287140223 & logrisk\_difference & -0.2879854027 & -0.1714603095 & 1000 & N/A & 202 \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & at\_least\_3\_leads\_flat & N/A & -0.1294695247 & logrisk\_difference & -0.1822405072 & -0.0759586318 & 1000 & N/A & 303 \\
+adjusted\_logrisk\_association & N/A & 5326 & N/A & at\_least\_3\_leads\_flat & N/A & -0.114403715 & logrisk\_difference & -0.1692177379 & -0.06139534487 & 1000 & N/A & mean over seeds \\
+descriptive\_concordance & all & 5326 & 1326 & N/A & N/A & 0.7703361269 & Harrell\_C & 0.7577760609 & 0.7825170524 & 1000 & N/A & 101 \\
+descriptive\_concordance & excluding\_any\_lead\_flag & 2032 & 488 & N/A & N/A & 0.7678280869 & Harrell\_C & 0.7472714411 & 0.7891280929 & 1000 & N/A & 101 \\
+descriptive\_concordance & excluding\_minus\_all & 2032 & 488 & N/A & N/A & -0.002508039947 & C\_difference & -0.0176769029 & 0.0132464509 & 1000 & N/A & 101 \\
+descriptive\_concordance & all & 5326 & 1326 & N/A & N/A & 0.774124163 & Harrell\_C & 0.7624765282 & 0.7856235345 & 1000 & N/A & 202 \\
+descriptive\_concordance & excluding\_any\_lead\_flag & 2032 & 488 & N/A & N/A & 0.775147371 & Harrell\_C & 0.7540432274 & 0.7960947009 & 1000 & N/A & 202 \\
+descriptive\_concordance & excluding\_minus\_all & 2032 & 488 & N/A & N/A & 0.001023207946 & C\_difference & -0.01426364878 & 0.01678114645 & 1000 & N/A & 202 \\
+descriptive\_concordance & all & 5326 & 1326 & N/A & N/A & 0.7738070507 & Harrell\_C & 0.7620387537 & 0.785138425 & 1000 & N/A & 303 \\
+descriptive\_concordance & excluding\_any\_lead\_flag & 2032 & 488 & N/A & N/A & 0.7676619955 & Harrell\_C & 0.7469003775 & 0.7873362326 & 1000 & N/A & 303 \\
+descriptive\_concordance & excluding\_minus\_all & 2032 & 488 & N/A & N/A & -0.006145055226 & C\_difference & -0.02193379553 & 0.009616288474 & 1000 & N/A & 303 \\
+descriptive\_concordance & all & 5326 & 1326 & N/A & N/A & 0.7727557802 & Harrell\_C & 0.761193615 & 0.7843522442 & 1000 & N/A & mean over seeds \\
+descriptive\_concordance & excluding\_any\_lead\_flag & 2032 & 488 & N/A & N/A & 0.7702124844 & Harrell\_C & 0.7505027614 & 0.7899870339 & 1000 & N/A & mean over seeds \\
+descriptive\_concordance & excluding\_minus\_all & 2032 & 488 & N/A & N/A & -0.002543295742 & C\_difference & -0.01757174953 & 0.01249150017 & 1000 & N/A & mean over seeds \\
+fixed\_9e\_normal\_ECG\_case & I & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & II & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & III & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & aVR & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & aVL & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & aVF & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & V1 & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & V2 & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & V3 & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & V4 & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & V5 & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+fixed\_9e\_normal\_ECG\_case & V6 & 1 & N/A & N/A & 1 & 1.24 & longest\_seconds & N/A & N/A & N/A & start\_edge=True;end\_edge=True;internal=False;qualifying\_runs=2 & N/A \\
+predeclared\_interpretation & N/A & N/A & N/A & any\_lead\_flat & N/A & N/A & N/A & N/A & N/A & N/A & no evidence of shortcut & N/A \\
+interpretation\_amendment & N/A & N/A & N/A & any\_lead\_flat & N/A & N/A & N/A & N/A & N/A & N/A & The pre-stated rule was one-directional (author's specification error). The observed association was in the opposite direction (-0.107 log-risk, |effect| > 0.1) and the flag was less common among deaths; this is a possible recording-quality association in the risk-lowering direction. Excluding flagged records did not change C (-0.0025, CI incl. 0). & N/A \\
+\bottomrule
+\end{longtable}

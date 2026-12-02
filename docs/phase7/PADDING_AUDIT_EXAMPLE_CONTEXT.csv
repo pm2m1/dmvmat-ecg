@@ -1,0 +1,6 @@
+example,role,development_split,finite,zero_left,nonzero_left,ulp_left,nominal_low_left,nominal_high_left,zero_right,nonzero_right,ulp_right,nominal_low_right,nominal_high_right,native_zero,native_constant,native_ulp,native_nominal_low,native_nominal_high,legacy_native,legacy_eligible
+E1,ssl,validation,True,581,0,581,581,581,581,0,581,581,581,2934,2934,2934,2934,2934,4000,True
+E2,ssl,validation,True,581,0,581,581,581,581,0,581,581,581,2934,2934,2934,2934,2934,4000,True
+E3,ssl,train,True,581,0,581,581,581,581,0,581,581,581,2934,2934,2934,2934,2934,4000,True
+E4,ssl,train,True,581,0,581,581,581,581,0,581,581,581,2934,2934,2934,2934,2934,4000,True
+E5,ssl,train,True,581,0,581,581,581,581,0,581,581,581,2934,2934,2934,2934,2934,4000,True

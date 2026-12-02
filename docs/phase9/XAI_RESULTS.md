@@ -3588,3 +3588,99 @@ Each footer's risk ratio is the illustrated case's saved predicted 3-year risk d
 | Top third of predicted risk (≥ 0.033093), death | 12.40× |
 | Bottom third (≤ 0.005933), survivor | 1.00× |
 | Top third of predicted risk (≥ 0.033093), normal ECG | 11.70× |
+
+## Phase 9f — recording-quality shortcut check
+
+**Exploratory, specified after Phase 9/9b/9c/9e results; validation only.**
+
+[Detection and interpretation rules](PHASE9F_ANALYSIS_PLAN.md) were written before computing this check. The exact source-normalised float32 wave input was scanned for maximal runs of exactly equal samples, including zeros: at least 50 samples at 100 Hz, no epsilon or signal manipulation. Each qualifying lead is counted once. Edge and internal run flags may coexist; constant nonzero padding after standardisation is detected too. Longest runs are measured by sample occupancy (50 samples = 0.5 s; 49 equal-value transitions). Flags do not establish a physical cause.
+
+The fixed sample contains **5,326** unique validation patients: all 1,326 deaths over follow-up plus 4,000 sampled survivors. Known 3-year comparisons include **992 deaths by 3 years** and **2,781 alive at 3 years**; **1,553 early-censored patients** are excluded only from these horizon comparisons. Later deaths belong to the group alive at 3 years. Prevalences describe this death-enriched sample, not population prevalence. Regression and survival C retain the full eligible sample.
+
+CIs are pointwise percentile intervals from 1,000 shared patient-bootstrap resamples, seed 99102, conditional on the three saved E2 P-patient models (101/202/303). No source-seed resampling, model loading, inference, attribution, neural training or test access. OLS below is only the explicitly requested descriptive association, not a new prediction model.
+
+### Input-quality summary
+
+| Flag or location | Records | Proportion |
+|---|---:|---:|
+| any_lead_flat | 3294 | 0.618475 |
+| at_least_3_leads_flat | 3261 | 0.612279 |
+| start_edge | 3273 | 0.614532 |
+| end_edge | 3273 | 0.614532 |
+| any_edge | 3273 | 0.614532 |
+| any_internal | 74 | 0.013894 |
+| edge_and_internal | 53 | 0.009951 |
+
+Locations overlap: a record may have edge and internal runs. The median longest repeated-value/zero run is 1.24 s, mean 0.8221273 s and maximum 10 s across all records. These are exact-input descriptions; no records are removed before the requested comparisons.
+
+### Flat-run prevalence by known 3-year outcome
+
+| flag | subset | N | flagged_n | value | CI95_low | CI95_high |
+|---|---|---|---|---|---|---|
+| any_lead_flat | died_by_3y | 992 | 589 | 0.593750 | 0.563282 | 0.625003 |
+| any_lead_flat | alive_at_3y | 2781 | 1829 | 0.657677 | 0.640081 | 0.674589 |
+| at_least_3_leads_flat | died_by_3y | 992 | 580 | 0.584677 | 0.553484 | 0.615796 |
+| at_least_3_leads_flat | alive_at_3y | 2781 | 1814 | 0.652283 | 0.634851 | 0.669023 |
+
+Values and CIs are proportions. Death-minus-alive differences, edge/internal breakdowns and longest-run summaries are also in T12.
+
+### Age/sex-adjusted association with saved log-risk
+
+OLS includes an intercept, flag, centred age in decades and sex. The flag coefficient is an unstandardised log-risk difference. The mean coefficient equals the fit to mean-seed log-risk; bootstrap CIs refit only this fixed descriptive equation. No mortality model was refit.
+
+| flag | seed | N | value | CI95_low | CI95_high |
+|---|---|---|---|---|---|
+| any_lead_flat | 101 | 5326 | 0.021930 | -0.038147 | 0.078002 |
+| any_lead_flat | 202 | 5326 | -0.221977 | -0.278746 | -0.165990 |
+| any_lead_flat | 303 | 5326 | -0.120502 | -0.172626 | -0.068581 |
+| any_lead_flat | mean over seeds | 5326 | -0.106849 | -0.161093 | -0.054542 |
+| at_least_3_leads_flat | 101 | 5326 | 0.014972 | -0.043755 | 0.071869 |
+| at_least_3_leads_flat | 202 | 5326 | -0.228714 | -0.287985 | -0.171460 |
+| at_least_3_leads_flat | 303 | 5326 | -0.129470 | -0.182241 | -0.075959 |
+| at_least_3_leads_flat | mean over seeds | 5326 | -0.114404 | -0.169218 | -0.061395 |
+
+### Apparent concordance, all versus excluding the primary flag
+
+| seed | all_C | excluding_C | difference | CI95_low | CI95_high |
+|---|---|---|---|---|---|
+| 101 | 0.770336 | 0.767828 | -0.002508 | -0.017677 | 0.013246 |
+| 202 | 0.774124 | 0.775147 | 0.001023 | -0.014264 | 0.016781 |
+| 303 | 0.773807 | 0.767662 | -0.006145 | -0.021934 | 0.009616 |
+| mean over seeds | 0.772756 | 0.770212 | -0.002543 | -0.017572 | 0.012492 |
+
+All-record N=5,326; retained N=2,032, with 488 observed deaths over follow-up. This changes the evaluation population. A change in C is not evidence that filtering improves a trained model, an independent comparison or clinical validation.
+
+### Existing 9e normal-ECG illustrative case
+
+| lead | flagged | longest_seconds | start_edge | end_edge | internal |
+|---|---|---|---|---|---|
+| I | True | 1.240000 | True | True | False |
+| II | True | 1.240000 | True | True | False |
+| III | True | 1.240000 | True | True | False |
+| aVR | True | 1.240000 | True | True | False |
+| aVL | True | 1.240000 | True | True | False |
+| aVF | True | 1.240000 | True | True | False |
+| V1 | True | 1.240000 | True | True | False |
+| V2 | True | 1.240000 | True | True | False |
+| V3 | True | 1.240000 | True | True | False |
+| V4 | True | 1.240000 | True | True | False |
+| V5 | True | 1.240000 | True | True | False |
+| V6 | True | 1.240000 | True | True | False |
+
+This is the same fixed case, without reselection or a published record/patient identifier. Longest durations include repeated-value/zero runs shorter than the flag threshold. Start/end/internal columns refer only to qualifying runs.
+
+### Predeclared interpretation
+
+**no evidence of shortcut.** The primary any-lead flag has adjusted mean coefficient **-0.106849 log-risk**, versus the fixed >0.1 boundary; its prevalence is **0.593750 among deaths** and **0.657677 among those alive at 3 years**. The requested rule uses these point estimates; CIs quantify uncertainty but do not change the fixed rule. The three-lead flag is secondary and cannot substitute for the primary flag.
+
+A null or negative result does not prove the absence of shortcuts. This directional rule does not rule out use of recording quality to lower predicted risk. Exact flats may reflect acquisition length/padding, clipping, quantisation or true constant signal segments. These observational, validation-only associations are not causal and do not separate those mechanisms. Existing method-bias and death-enriched sampling limitations remain.
+
+Full aggregate outputs: [T12 CSV](tables/T12_recording_quality_shortcut.csv) · [T12 LaTeX](tables_latex/T12_recording_quality_shortcut.tex). Per-record/per-lead arrays, outcome/covariate values, IDs and working files remain gitignored.
+
+### Phase 9f interpretation amendment
+
+The pre-stated rule was one-directional (author's specification error). The observed association was in the opposite direction (-0.107 log-risk, |effect| > 0.1) and the flag was less common among deaths; this is a possible recording-quality association in the risk-lowering direction. Excluding flagged records did not change C (-0.0025, CI incl. 0).
+
+The original pre-stated verdict remains unchanged under its original directional rule; the amended wording does not recompute or replace any estimate. The C comparison is descriptive and changes the evaluated population; its interval includes zero.
+
+Label-blind follow-up: the [CODE padding audit](../phase7/PADDING_AUDIT.md) identifies premature acceptance by the centered 4,000-sample shortcut. The [data amendment remains a draft](../phase7/DATA_AMENDMENT_PADDING_DRAFT.md); no caches or Phase 7–8 results were changed.
