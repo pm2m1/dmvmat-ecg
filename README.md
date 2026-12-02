@@ -13,8 +13,16 @@ with pretrained encoders. This is an empirical conclusion about these tasks and
 budgets, not proof that every frozen mask is worse in every comparison. For
 **prognosis**, one ECG plus age and sex improved all-cause mortality discrimination
 on CODE-15%: test Harrell's C increased from **0.795** (age + sex) to **0.814**
-(pretrained Five-view + age + sex). These research results do not establish
-clinical deployment readiness.
+(pretrained Five-view + age + sex; [pre-registered Phase 8 result](docs/phase8/FINAL_RESULTS_TABLES.md)).
+A later-found preprocessing bug left zero padding in about 61% of CODE ECGs;
+in a post-hoc sensitivity analysis the ECG's added value was in the same
+direction but not statistically confirmed in correctly recorded ECGs, while the
+benefit of pretraining held in both groups
+([padding audit and split-specific scope](docs/phase7/PADDING_AUDIT.md),
+[Phase 8-S results](docs/phase8/PADDING_SENSITIVITY_RESULTS.md)). Here
+“correctly recorded” means unpadded under the audit's joint exact-zero rule,
+not a comprehensive recording-quality assessment. These research results do
+not establish clinical deployment readiness.
 
 ## Start here
 
@@ -23,6 +31,8 @@ clinical deployment readiness.
 - [Phase 6 complete comparison](docs/phase6/FINAL_RESULTS_TABLES.md)
 - [Phase 7 pretraining and transfer](docs/phase7/FINAL_RESULTS_TABLES.md)
 - [Phase 8 mortality prognosis](docs/phase8/FINAL_RESULTS_TABLES.md)
+- [Phase 8-S padding sensitivity](docs/phase8/PADDING_SENSITIVITY_RESULTS.md) · [padding data amendment](docs/phase7/DATA_AMENDMENT_PADDING.md)
+- [Phase 9 explainability (validation only)](docs/phase9/XAI_RESULTS.md)
 - [Per-seed / per-episode exports and provenance](docs/PER_SEED_RESULTS.md)
 - [Consolidated confusion counts](docs/CONFUSION_MATRICES.md)
 - [Reproducibility](docs/REPRODUCIBILITY.md) · [synthetic tests](tests/)
@@ -86,6 +96,8 @@ below are rounded from the committed results; cohorts and endpoints differ.
 | Phase 6: paper base, ablation, three hospitals | PTB Five-view+M5 AUROC **0.924171**; transfer Proposed − Five-view AP: CPSC **+0.031993**, Georgia **+0.013066**, Chapman **+0.002012** (Chapman 95% CI crosses zero) | [Tables and eight contrasts](docs/phase6/FINAL_RESULTS_TABLES.md) |
 | Phase 7: CODE pretraining | P-patient full − scratch AP: CODE **−0.035640**, Chapman **−0.009666**; pretrained head-only was worse than pretrained full FT. PTB AUROC Δ **+0.001960**, adjusted CI crosses zero | [Tables and seven contrasts](docs/phase7/FINAL_RESULTS_TABLES.md) |
 | Phase 8: mortality prognosis | Age+sex C **0.795312** → pretrained ECG+age+sex **0.814242**; Δ **+0.018930**, Bonferroni 98.75% CI **[+0.007282, +0.031160]** | [Survival and three-year tables](docs/phase8/FINAL_RESULTS_TABLES.md) |
+| Phase 8-S: padding sensitivity (post-hoc) | Unpadded P1 ΔC **+0.0128316995**, 98.75% CI **[-0.00793039675, +0.0328176394]**: **not shown in unpadded ECGs**. P3: padded **+0.00809426129 [0.00144071638, 0.0146977676]**; unpadded **+0.0090127904 [0.000334442272, 0.0178344664]**, both 98.75% CIs above zero | [Results](docs/phase8/PADDING_SENSITIVITY_RESULTS.md) · [Exact contrasts](docs/phase8/tables/padding_sensitivity_contrasts.csv) |
+| Phase 9: explainability (validation only) | Lead/view importance supported at the stated scope; beat timing remains method-dependent. MI lead-deletion faithfulness failed; prognosis associations and recording-quality checks are descriptive | [XAI results and corrections](docs/phase9/XAI_RESULTS.md) |
 
 ![Original PTB-XL comparison](docs/images/ptbxl_comparison.png)
 
@@ -106,16 +118,74 @@ Phase 6/7 table. Larger XResNet is not capacity-matched to the compact models.*
 - P-patient SSL did not improve the registered diagnostic transfer comparisons.
   It helped mortality prognosis relative to scratch (C difference **+0.008363**,
   adjusted 98.75% CI **[+0.002992, +0.013836]**). ECG alone versus age+sex and
-  Five-view versus Flat were inconclusive in Phase 8.
+  Five-view versus Flat were inconclusive in Phase 8
+  ([original contrasts](docs/phase8/FINAL_RESULTS_TABLES.md)). The P3 pretraining
+  benefit also held in both padded and unpadded subgroups: both 98.75% lower
+  bounds were above zero in the post-hoc sensitivity analysis
+  ([subgroup contrasts](docs/phase8/tables/padding_sensitivity_contrasts.csv)).
+
+## Explainability (Phase 9)
+
+View-ablation tests supported clinically expected lead-group importance: limb
+leads for inferior MI and precordial leads for anterior MI
+([MI territory ablation](docs/phase9/tables/T3_MI_territory.csv)). Lead-share and
+ablation/deletion evidence supported V1–V2 for conduction disturbances and
+V4–V6 for ST/T changes
+([view ablation](docs/phase9/tables/T1_view_importance.csv),
+[lead shares](docs/phase9/tables/T7_lead_territory_shares.csv),
+[deletion tests](docs/phase9/tables/T8_lead_deletion_faithfulness.csv)). MI's
+lead-wise IG deletion check failed faithfulness, so its lead heatmaps are not
+interpreted; MI view ablation and lead-wise saliency are distinct evidence.
+
+Where in the beat the model looks could not be reliably established: Grad-CAM
+and Integrated Gradients disagreed relative to normal ECGs, gradient alternatives
+failed some class-specific sanity checks, and both attribution methods can
+favour the QRS complex
+([Wagner et al., 2024 and the Phase 9c correction](docs/phase9/XAI_RESULTS.md#correction-to-earlier-overlap-interpretations),
+[method-bias controls](docs/phase9/tables/T10_method_comparison_and_signed_IG.csv)).
+Lead/view importance does not establish anatomical localisation or causal
+reasoning.
+
+For mortality, the frequency view and age contributed most
+([prognosis importance](docs/phase9/tables/T5_prognosis_importance.csv)). Predicted
+risk was associated with sinus tachycardia, AF, AV block and bundle-branch blocks,
+adjusted for age and sex. In a descriptive validation analysis, ECG risk added
+discrimination beyond age, sex and heart rate; this was an apparent validation
+refit, not independently evaluated performance
+([label associations and HR-adjusted comparisons](docs/phase9/tables/T11_prognosis_labels_and_HR_adjustment.csv)).
+Removing the frequency view hurt more in unpadded than padded validation ECGs
+(ΔC **0.0489674035** versus **0.0151094299**;
+[saved-ablation sensitivity](docs/phase8/tables/padding_sensitivity_validation_frequency.csv)).
+Its importance was therefore not confined to padded inputs; this comparison
+does not establish a causal explanation. Phase 9 was pre-specified but not
+pre-registered; 9b–9f are exploratory
+([fixed plan and execution disclosure](docs/phase9/XAI_RESULTS.md),
+[exploratory corrections](docs/phase9/XAI_RESULTS.md#phase-9c--explanation-corrections)).
+
+![Illustrative validation Grad-CAM triptychs for NORM, STTC, CD and HYP](docs/phase9/figures/triptych/diagnosis_four_class_triptych.png)
+
+*Fixed validation examples; view-level maps with per-case colour scaling.
+MI is omitted because its Grad-CAM sanity check failed. These panels illustrate
+the saved maps; they do not validate within-beat timing
+([figure scope](docs/phase9/XAI_RESULTS.md#phase-9d-illustrative-figures)).*
+
+See the [lead-importance contrasts](docs/phase9/figures/lead_importance_heatmap.svg)
+and [beat-averaged saliency with class-versus-NORM controls](docs/phase9/figures/beat_averaged_saliency.svg).
 
 ## Pre-registration, sealing and disclosed departures
 
-Protocols were committed before each phase's authorized test operation. This
-means one registered scoring operation **per study**, not that a cohort was
-used only once across the entire research history. PTB-XL fold 10, CPSC,
-Georgia and later Chapman were reused; they are not all pristine validations.
-Signals-only predictions were hashed before that operation's outcome access,
-with bitwise validation replay required for the registered roster.
+For the original Phase 6–8 primary evaluations, protocols were committed before
+each phase's authorized test operation. One registered primary scoring operation
+**per study**, with the disclosed recovery below, does not mean a cohort was
+used only once across the entire research history. Phase 8-S is an additional
+post-hoc secondary analysis specified after the original mortality results were
+known; Phase 9 is validation-only and does not claim committed pre-registration.
+PTB-XL fold 10, CPSC, Georgia and later Chapman were reused; they are not all
+pristine validations. For those primary evaluations, signals-only predictions
+were hashed before the operation's outcome access, with bitwise validation
+replay required for the registered roster. Phase 8-S reused the original sealed
+predictions and sealed signal-only padding flags before opening the outcome
+cache ([secondary protocol](docs/phase8/PADDING_SENSITIVITY_PROTOCOL.md)).
 
 | Phase | Protocol / amendment commit | Sealed prediction-manifest SHA-256 |
 |---|---|---|
@@ -140,6 +210,34 @@ Disclosures are part of the results, not removed after completion:
   preceded one disclosed scoring recovery using unchanged sealed predictions
   and the same cohort. This is **not** described as outcomes never having been
   read before the recovery.
+
+- CODE [padding data amendment](docs/phase7/DATA_AMENDMENT_PADDING.md) and
+  [label-blind audit](docs/phase7/PADDING_AUDIT.md): the centred 4,000-sample
+  check returned before maximal joint exact-zero trimming and could retain
+  padding inside the accepted window. Accepted model inputs are therefore not
+  guaranteed to contain ten real seconds of ECG. All compared models shared
+  identical original inputs. No historical primary result, pipeline, cache,
+  model or prediction was recomputed or replaced; Phase 8-S adds explicitly
+  labelled subgroup scoring of the original sealed predictions
+  ([secondary results](docs/phase8/PADDING_SENSITIVITY_RESULTS.md)).
+
+Scope under the maximal joint exact-zero rule (native interval below 4,000 samples):
+
+| Split / unit | Flagged among originally eligible | Eligible denominator | Source |
+|---|---:|---:|---|
+| SSL / exams | 141417 | 233917 | [Audit](docs/phase7/PADDING_AUDIT_SUMMARY.csv) |
+| Pool / exams | 19909 | 33327 | [Audit](docs/phase7/PADDING_AUDIT_SUMMARY.csv) |
+| Development train / first exams | 89207 | 145299 | [Audit](docs/phase7/PADDING_AUDIT_SUMMARY.csv) |
+| Development validation / first exams | 22277 | 36294 | [Audit](docs/phase7/PADDING_AUDIT_SUMMARY.csv) |
+| Phase 8 test / first exams | 28024 | 45342 | [Sensitivity subgroups](docs/phase8/tables/padding_sensitivity_subgroups.csv) |
+
+Development train/validation are overlapping first-exam subsets of the SSL/pool
+partitions, not additional independent records. The audit covered SSL/pool and
+development signals; the later Phase 8-S test flags were sealed signal-only
+before outcome-cache access. “Unpadded” is this exact-zero criterion, not a
+certificate of otherwise correct recording. The subgroup interaction was
+inconclusive; the analysis does not establish that padding caused the overall
+ECG benefit ([interpretation and limits](docs/phase8/PADDING_SENSITIVITY_RESULTS.md)).
 
 All 242/299/330 historical public bindings remain unchanged. See
 [hash verification semantics](docs/PER_SEED_RESULTS.md#verification-and-reproduction)
@@ -196,18 +294,21 @@ not part of the verification instructions.
 | `docs/phase2/`, `docs/phase3/` | Internal transfer, hospital survey and CPSC adaptation |
 | `docs/phase4/`, `docs/phase5/` | Mask oracles, matched pretraining controls and replication |
 | `docs/phase6/`, `docs/phase7/`, `docs/phase8/` | Protocols, amendments, final aggregate CSV/LaTeX tables and figures |
+| `docs/phase9/` | Validation-only explanations, exploratory corrections, aggregate tables and illustrative figures |
 | `figures/`, `docs/images/` | Public research visualizations |
 
 | Branch | Research record |
 |---|---|
 | `main` | Integrated public research history |
 | `final-integration` | Aggregate per-fit exports and final README integration |
+| `final-integration-2` | README integration of Phase 9 and Phase 8-S; author-controlled main integration |
 | `phase3-cross-hospital` | Earlier hospital-transfer development |
 | `phase4-oracle-masks`, `phase4b-adaptation`, `phase4c-confirm` | Oracle, validation controls and CPSC confirmation |
 | `phase5-replication` | Multi-seed Georgia replication |
 | `phase6-final` | Frozen full-comparison and ablation record |
 | `phase7-pretrain` | Frozen pretraining, label/signal analysis and diagnostic test record |
 | `phase8-prognosis` | Frozen mortality development, protocol, recovery and results record |
+| `phase9-xai` | Phase 9 explainability, padding audit and Phase 8-S sensitivity |
 
 Integration does not rewrite the frozen phase branches. Raw datasets,
 per-record labels/scores, checkpoints, operational manifests and academic
